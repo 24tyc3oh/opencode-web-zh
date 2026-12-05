@@ -783,7 +783,7 @@
    ```
 
 7. 验证：标题、`lang`、悬浮按钮、目标页面、菜单、抽屉、对话框、切回英文再切回中文。
-8. 更新 `audit/reports/01-bugs.md`、`04-translation-coverage.md`、`05-testing.md` 和版本快照。
+8. 更新 `CHANGELOG.md`；版本快照与真机回归证据本地留存，不随仓库公开。
 
 ## 10. 标签页标题
 

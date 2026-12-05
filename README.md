@@ -7,6 +7,7 @@
 
 - **Tampermonkey 用户脚本**：`dist/opencode-console-zh.user.js`（单文件，词库内置，无远程依赖）
 - **Chromium MV3 扩展**：`dist/opencode-console-zh-extension.zip`
+- **Chromium MV3 扩展（.crx）**：`dist/opencode-console-zh-extension.crx`（Chrome / Edge 直接安装）
 
 不是 OpenCode 官方项目，也不是 pooneyy 原版脚本的更新版：本项目有独立的脚本名、`@namespace` 与存储键，可与原版共存；中文词库与语料源自 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh) v1.3.0（AGPL-3.0），翻译引擎为独立实现，详见 [NOTICE](NOTICE)。
 
@@ -27,10 +28,9 @@
 
 ### 方式二：Chromium MV3 扩展
 
-1. 到 [Releases](https://github.com/24tyc3oh/opencode-web-zh/releases) 下载 `opencode-console-zh-extension.zip` 并解压。
-2. 打开 `chrome://extensions`（Edge 为 `edge://extensions`），打开右上角「开发者模式」。
-3. 点「加载已解压的扩展程序」，选择解压出的目录。
-4. 同样用页面右下角悬浮按钮切换中英文。
+1. 到 [Releases](https://github.com/24tyc3oh/opencode-web-zh/releases) 下载 `opencode-console-zh-extension.crx`（推荐，直接安装）或 `opencode-console-zh-extension.zip`（开发者模式加载）。
+2. `.crx`：打开 `chrome://extensions`（Edge 为 `edge://extensions`），开启「开发者模式」，把 `.crx` 拖进页面并按提示确认；`.zip`：解压后点「加载已解压的扩展程序」选择解压出的目录。
+3. 同样用页面右下角悬浮按钮切换中英文。
 
 ## 覆盖范围
 
@@ -73,7 +73,6 @@ audit/src/        引擎（main.user.js）、词库（dict.extra.json + local.js
 audit/scripts/    构建与测试脚本（build.js / build-all.js / test-all.js / …）
 audit/data/       CI 需要的固定数据集（词条统计、页面字符串、状态页快照）
 audit/tools/      采集与扫描工具（真机页面导出、未译清单、残留扫描）
-audit/reports/    每次排障的证据报告
 dist/             构建产物（已提交，CI 校验与源码同步）
 ```
 
@@ -84,14 +83,12 @@ dist/             构建产物（已提交，CI 校验与源码同步）
 | 文件 | 内容 |
 | --- | --- |
 | [CHANGELOG.md](CHANGELOG.md) | 逐版本变更记录（当前 0.2.23） |
-| [HANDOVER.md](HANDOVER.md) | 交接手册：环境、构建/测试命令、已知阻塞、记录维护规则 |
 | [audit/ARCHITECTURE.md](audit/ARCHITECTURE.md) | 构建与运行时数据流、文件职责、新增页面层步骤 |
 | [audit/LOCALIZATION-GUIDE.md](audit/LOCALIZATION-GUIDE.md) | 术语表、页面位置、易错点 |
-| [audit/REQUIREMENTS.md](audit/REQUIREMENTS.md) | 需求记录 |
-| [audit/ISSUES.md](audit/ISSUES.md) | 问题记录（含开放项） |
-| [audit/TASKS.md](audit/TASKS.md) | 当前优先级与验收条件 |
 | [audit/RESEARCH.md](audit/RESEARCH.md) | 同类项目对照（github-chinese 等）与取舍 |
-| [audit/reports/README.md](audit/reports/README.md) | 排障报告索引 |
+| [audit/VERSIONING.md](audit/VERSIONING.md) | 版本号规则与发布流程 |
+| [audit/README.md](audit/README.md) | 源码、脚本、数据与工具索引 |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | 贡献方式与词条/规则改法 |
 
 ## 版本与发布
 
@@ -99,10 +96,8 @@ dist/             构建产物（已提交，CI 校验与源码同步）
 
 1. 改源码与词条 → `npm run build && npm test && npm run check`；
 2. 重建 `dist/` 并随源码一起提交；
-3. 打 tag 并发 Release，附 `dist/opencode-console-zh.user.js` 与 `dist/opencode-console-zh-extension.zip`；
-4. Tampermonkey 用户通过 `@updateURL` 自动收到新版本。
-
-历史版本的详细快照与真机回归证据保存在本地 `versions/` 目录，不随仓库公开。
+3. 打 tag 并发 Release，附 `dist/opencode-console-zh.user.js`、`dist/opencode-console-zh-extension.crx` 与 `dist/opencode-console-zh-extension.zip`；
+4. 用户脚本通过 `@updateURL` 自动收到新版本。
 
 ## 贡献
 

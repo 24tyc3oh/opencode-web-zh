@@ -2,7 +2,7 @@
  * 统一测试入口：npm test
  *
  * 顺序执行 Node 侧测试；任何一步非零退出即停止。
- * 浏览器/DOM 回归不在本入口内，见 audit/TASKS.md 的 P2。
+ * 浏览器/DOM 回归不在本入口内，另行本地验证。
  */
 const fs = require("fs");
 const path = require("path");

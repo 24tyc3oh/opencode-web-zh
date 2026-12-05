@@ -17,8 +17,8 @@
 1. **保留当前引擎/词库分离**：`main.user.js` 只放引擎，词条和规则由 `build-dict.js` 生成 `local.js`。
 2. **加页面清单单一来源**：`audit/src/pages.json` 控制 `@match`、manifest 和页面词条层，`test-metadata.js` 防止漂移。
 3. **Status 用独立层**：`audit/src/status/dict.json`、`rules.json`、`status.js`，不污染 Console 词库；`enabled=false` 时不影响构建产物（2.4.0 已启用）。
-4. **测试分层**：Node 纯字符串/规则测试进 `npm test`；浏览器 DOM 回归留在 `audit/TASKS.md` P2，避免无浏览器环境失败。
-5. **文档分层**：`HANDOVER.md`（入口）→ `TASKS.md`（优先级）→ `ARCHITECTURE.md`（数据流）→ `REQUIREMENTS.md` / `ISSUES.md` / `CHANGELOG.md`（记录）→ `LOCALIZATION-GUIDE.md`（术语）。
+4. **测试分层**：Node 纯字符串/规则测试进 `npm test`；浏览器 DOM 回归另行本地留存，避免无浏览器环境失败。
+5. **文档分层**：`README.md`（入口）→ `ARCHITECTURE.md`（数据流）→ `LOCALIZATION-GUIDE.md`（术语）→ `CHANGELOG.md`（版本）。
 6. **暂不引入新依赖**：当前 Node 脚本足够；等需要 DOM 回归再评估 Playwright，不为了“像参考项目”而加构建链。
 7. **后续可评估**：页面级词库懒加载（当前 441KB 可接受）；未命中词条管理器（对 AI 补词有帮助）；性能基准台自动化。
 

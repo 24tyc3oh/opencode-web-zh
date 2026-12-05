@@ -5,7 +5,7 @@
  * 目的：给汉化质量分析提供结构化数据。输出 JSON：pages[].sections[].items[]，
  *       每个 item 带 tag/class/kind（prose|phrase|brand）与是否被译过（translated 节点不计入）。
  *
- * 依赖：本机常驻 CDP 桥 http://127.0.0.1:8797（/targets /attach /cdp），见 audit/ISSUES.md I-008。
+ * 依赖：本机常驻 CDP 桥 http://127.0.0.1:8797（/targets /attach /cdp）。
  *       只读：不点按钮、不改页面状态；每个路由开一个临时标签页，跑完关掉。
  *
  * 用法：

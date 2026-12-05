@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 把 dist/ 里的用户脚本覆盖安装到本机 Tampermonkey，并回读「已安装版本」核对。
 // 用法：node audit/tools/install-tm.js [--version 0.2.13]
-// 依赖：本机 Chrome 的常驻 CDP 桥 http://127.0.0.1:8797（见 ISSUES.md I-008）。
+// 依赖：本机 Chrome 的常驻 CDP 桥 http://127.0.0.1:8797（本机常驻桥）。
 // 行为：8798 起静态服务（端口被占用时直接复用）→ 开标签页到 .user.js → TM 拦截显示安装页
 //       → 读「已安装版本」，与 dist 的 @version 不同才点「更新 / 安装」，相同则报告已是最新。
 const http = require("http");
