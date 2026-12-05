@@ -8,7 +8,7 @@
 - **Tampermonkey 用户脚本**：`dist/opencode-console-zh.user.js`（单文件，词库内置，无远程依赖）
 - **Chromium MV3 扩展**：`dist/opencode-console-zh-extension.zip`
 
-不是 OpenCode 官方项目，也不是 pooneyy 原版脚本的更新版：本项目有独立的脚本名、`@namespace` 与存储键，可与原版共存；翻译引擎与基础词库基于 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh) v1.3.0（AGPL-3.0）重写，详见 [NOTICE](NOTICE)。
+不是 OpenCode 官方项目，也不是 pooneyy 原版脚本的更新版：本项目有独立的脚本名、`@namespace` 与存储键，可与原版共存；中文词库与语料源自 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh) v1.3.0（AGPL-3.0），翻译引擎为独立实现，详见 [NOTICE](NOTICE)。
 
 **当前版本 0.2.23** — 词条 5,244 条、规则 1,030 条；用户脚本 544,297 字节，SHA-256 `F1C11F767DDABD3C0307C71690270668F61DE9294499212F74FA772680DCEA55`。
 
@@ -69,7 +69,7 @@ npm run check        # 语法检查 + 元数据校验
 目录结构：
 
 ```text
-audit/src/        引擎（main.user.js）、基础词库（dict.base.json）、增补词条/规则、页面清单 pages.json
+audit/src/        引擎（main.user.js）、词库（dict.extra.json + local.js）、增补规则（rules.extra.json）、页面清单 pages.json
 audit/scripts/    构建与测试脚本（build.js / build-all.js / test-all.js / …）
 audit/data/       CI 需要的固定数据集（词条统计、页面字符串、状态页快照）
 audit/tools/      采集与扫描工具（真机页面导出、未译清单、残留扫描）
@@ -110,6 +110,8 @@ dist/             构建产物（已提交，CI 校验与源码同步）
 
 ## License
 
-[AGPL-3.0](LICENSE)。本项目基于 pooneyy/opencode-console-zh v1.3.0（AGPL-3.0）重写，沿用同一许可证；分发或修改后提供网络服务时，请按 AGPL-3.0 开放对应源码。
+[AGPL-3.0](LICENSE)。本项目中文词库与语料源自 pooneyy/opencode-console-zh v1.3.0（AGPL-3.0），沿用同一许可证；分发或修改后提供网络服务时，请按 AGPL-3.0 开放对应源码。
 
 **免责声明**：本项目为第三方非官方汉化，与 OpenCode 官方无隶属关系，不包含 OpenCode 的源代码或素材；「OpenCode」等名称与商标归其权利人所有。使用本脚本造成的任何问题由使用者自行承担。
+
+
