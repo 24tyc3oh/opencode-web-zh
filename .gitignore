@@ -21,6 +21,9 @@ audit/data/captures/*
 !audit/data/captures/status-page-*.html
 audit/data/catalog-*.json
 
+# 扩展 ZIP 走 Release 附件，不进 git（打包时间戳会让哈希不稳定）
+dist/*.zip
+
 # 本机与编辑器
 .vscode/
 .idea/

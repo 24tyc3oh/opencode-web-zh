@@ -2,7 +2,11 @@
 // @name         OpenCode Console 中文界面（独立版）
 // @name:en      OpenCode Console Chinese UI (Standalone)
 // @namespace    oc-zh-web-standalone
-// @version      0.2.22
+// @homepageURL  https://github.com/24tyc3oh/opencode-web-zh
+// @supportURL   https://github.com/24tyc3oh/opencode-web-zh/issues
+// @updateURL    https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js
+// @downloadURL  https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js
+// @version      0.2.23
 // @description    独立重写版（非原版更新）：将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示与报错信息，支持 SPA 动态渲染，可随时一键切换中英文。opencode.ai/changelog（含版本页）只翻译站壳与日期，正文保持英文。词库已内置，无远程依赖。
 // @description:en Standalone rewrite, not an update of the original: translate the opencode.ai/console and opencode.ai/status UI into Simplified Chinese automatically, with SPA support and a one-key toggle. On opencode.ai/changelog (list and version pages) only the site chrome and dates are translated; the English body is kept. The dictionary is bundled; no remote dependency.
 // @author       op-zh-web contributors

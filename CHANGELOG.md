@@ -2,9 +2,23 @@
 
 格式：版本（日期）— 变更摘要。详细证据见对应 `versions/v*/VERSION.md` 和 `audit/reports/`。
 
-> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.22`。规则见 [`audit/VERSIONING.md`](audit/VERSIONING.md)。
+> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.23`。规则见 [`audit/VERSIONING.md`](audit/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
 
 > 版本号规则：`0.<major>.<minor>`，小改动加 `minor`，大改动才动 `major`。
+
+## 0.2.23（2026-12-06）
+
+- 开源准备版：仓库门面与分发链路就绪（README 重写为对外门面、新增 CONTRIBUTING / NOTICE / LICENSE / CI，隐私清洗，元数据补齐），翻译行为本身不变。
+  - 用户脚本头部新增 `@homepageURL` / `@supportURL` / `@updateURL` / `@downloadURL`（指向本仓库 `main` 分支的 raw 产物），Tampermonkey「检查更新」从此可用；`@namespace` 仍保留 `oc-zh-web-standalone`，已安装用户按原脚本身份升级，不会变成新脚本。
+  - 新增 `.github/workflows/ci.yml`：push / PR 跑 `npm test`、`npm run build`、`git diff --exit-code dist/`（源码改了没重建就红）、`npm run check`。
+  - 新增 `LICENSE`（AGPL-3.0 全文，661 行）与 `NOTICE`（声明基于 pooney/opencode-console-zh v1.3.0 重写、与 OpenCode 官方无隶属关系、不含 github-chinese 的任何文件）。
+  - 隐私清洗：org ID、本机用户名与路径、「默认项目」「用户 m#####」等内部标识共 30 个文件 58 处替换；复扫 0 命中。采集数据只保留 CI 必需的 17 个 `final8-*.json` 与 `status-page-2026-11-21.html`。
+  - 删除无引用的 `audit/scripts/__coverage-probe.js`。
+  - `test-guards.js` 的「槽位 组织 ID」用例把假 ID 从 `org_EXAMPLE` 换成 `org_0123456789`（匿名化后的 7 位字符不再符合 `org_*` 值的形态），断言与产品行为不变。
+- `build-dict.js` 的词典排序从 `localeCompare` 改为码点序（跨平台稳定），`audit/src/local.js` 随之重排；CI 在 Linux 上重建的 `dist/` 与提交一致。
+- 词条 5,244、规则 1,030 不变；`dictBytes 405,093`、`totalBytes 544,297`；用户脚本 544,297 字节（SHA-256 `F1C11F767DDABD3C0307C71690270668F61DE9294499212F74FA772680DCEA55`）。
+- 产物：`content.js` 540,831 字节（`7DBEB23725FFDE4AED894F68F4BB56B0ACB0FBF19552C0C95F6E76B44A62242E`）、`manifest.json` 2,138（`EF677795ACCDD10BF738A3A1B82F8E4A93179A28109CE2B3B0CD91FBFA9D59F3`，version 0.2.23、matches 38）、`extension.zip` 164,973（`13821E08559801213456107224F59FDA99945161E00BCB92EB849A47B7797CCC`）。
+- 测试 7 个脚本全绿：`[validate-rules] rules 1030 issues 0`、`[test-rules] cases=9`、`[test-rule-index] rules 1030 / corpus 6010 / checks 6190300 / matches 988 / failures []`、`[metadata] version=0.2.23 pages=console,changelog,status,site matches=38 excludes=0 scopes=1`、`[guards] cases=114`、`[terms] terms=231 dictHits=188 violations=0`、`[status] cases=37 rules=2 coverage=218`。
 
 ## 0.2.22（2026-11-25）
 
