@@ -6,7 +6,7 @@
 // @supportURL   https://github.com/24tyc3oh/opencode-web-zh/issues
 // @updateURL    https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js
 // @downloadURL  https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js
-// @version      0.2.23
+// @version      0.2.24
 // @description    独立重写版（非原版更新）：将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示与报错信息，支持 SPA 动态渲染，可随时一键切换中英文。opencode.ai/changelog（含版本页）只翻译站壳与日期，正文保持英文。词库已内置，无远程依赖。
 // @description:en Standalone rewrite, not an update of the original: translate the opencode.ai/console and opencode.ai/status UI into Simplified Chinese automatically, with SPA support and a one-key toggle. On opencode.ai/changelog (list and version pages) only the site chrome and dates are translated; the English body is kept. The dictionary is bundled; no remote dependency.
 // @author       op-zh-web contributors
@@ -59,7 +59,7 @@
 // ==/UserScript==
 
 /*!
- * OpenCode Console 中文界面（独立版） v0.2.23
+ * OpenCode Console 中文界面（独立版） v0.2.24
  * 独立重写版，不是 pooneyy 原版的更新。
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
@@ -69,7 +69,7 @@
 /**
  * OpenCode Console 中文界面（独立版）词库
  *
- * 该文件由 audit/scripts/build-dict.js 生成：
+ * 该文件由 scripts/build-dict.js 生成：
  *   - 保留 pooneyy 原版 v1.3.0 词库与规则（AGPL-3.0）
  *   - 合并 Console 自带的 zh-CN 官方词条（无占位符）
  *   - 从官方带占位符词条生成动态内容规则
@@ -7142,7 +7142,7 @@ globalThis.OPENCODE_ZH_SCOPES = [
 
   // ── 翻译主链：trCore（只取文本）→ trCoreEx（带缓存与字母预判）→ trCoreUncached。
   // trCoreUncached 的顺序是刻意的：预翻译层（页面层，可认领）→ 单字母跳过 → 词库 →
-  // 分隔符递归 → 值守卫 → 规则。任何改动都要重跑 audit/scripts/test-guards.js。
+  // 分隔符递归 → 值守卫 → 规则。任何改动都要重跑 scripts/test-guards.js。
   function trCore(text) {
     var r = trCoreEx(text);
     return r ? r.text : null;

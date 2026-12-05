@@ -2,9 +2,15 @@
 
 格式：版本（日期）— 变更摘要。历史版本的快照与真机回归记录在本地留存，不随仓库公开。
 
-> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.23`。规则见 [`audit/VERSIONING.md`](audit/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
+> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.24`。规则见 [`docs/VERSIONING.md`](docs/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
 
 > 版本号规则：`0.<major>.<minor>`，小改动加 `minor`，大改动才动 `major`。
+
+## 0.2.24
+
+- 仓库结构整理：`audit/` 拆分为根级 `src/`、`scripts/`、`test/`、`data/`、`tools/`、`docs/`，构建与测试路径同步更新。
+- 新增 `.editorconfig`、Issue 模板与 PR 模板；`docs/README.md` 改为开发索引。
+- 产物按 0.2.24 重建（`@version` 与 manifest 同步），功能不变。
 
 ## 0.2.23（2026-12-06）
 
@@ -13,9 +19,9 @@
   - 新增 `.github/workflows/ci.yml`：push / PR 跑 `npm test`、`npm run build`、`git diff --exit-code dist/`（源码改了没重建就红）、`npm run check`。
   - 新增 `LICENSE`（AGPL-3.0 全文，661 行）与 `NOTICE`（声明基于 pooney/opencode-console-zh v1.3.0 重写、与 OpenCode 官方无隶属关系、不含 github-chinese 的任何文件）。
   - 隐私清洗：org ID、本机用户名与路径、「默认项目」「用户 m#####」等内部标识共 30 个文件 58 处替换；复扫 0 命中。采集数据只保留 CI 必需的 17 个 `final8-*.json` 与 `status-page-2026-11-21.html`。
-  - 删除无引用的 `audit/scripts/__coverage-probe.js`。
+  - 删除无引用的 `scripts/__coverage-probe.js`。
   - `test-guards.js` 的「槽位 组织 ID」用例把假 ID 从 `org_EXAMPLE` 换成 `org_0123456789`（匿名化后的 7 位字符不再符合 `org_*` 值的形态），断言与产品行为不变。
-- `build-dict.js` 的词典排序从 `localeCompare` 改为码点序（跨平台稳定），`audit/src/local.js` 随之重排；CI 在 Linux 上重建的 `dist/` 与提交一致。
+- `build-dict.js` 的词典排序从 `localeCompare` 改为码点序（跨平台稳定），`src/local.js` 随之重排；CI 在 Linux 上重建的 `dist/` 与提交一致。
 - 词条 5,244、规则 1,030 不变；`dictBytes 405,093`、`totalBytes 544,297`；用户脚本 544,297 字节（SHA-256 `F1C11F767DDABD3C0307C71690270668F61DE9294499212F74FA772680DCEA55`）。
 - 产物：`content.js` 540,831 字节（`7DBEB23725FFDE4AED894F68F4BB56B0ACB0FBF19552C0C95F6E76B44A62242E`）、`manifest.json` 2,138（`EF677795ACCDD10BF738A3A1B82F8E4A93179A28109CE2B3B0CD91FBFA9D59F3`，version 0.2.23、matches 38）、`extension.zip` 164,973（`13821E08559801213456107224F59FDA99945161E00BCB92EB849A47B7797CCC`）。
 - 测试 7 个脚本全绿：`[validate-rules] rules 1030 issues 0`、`[test-rules] cases=9`、`[test-rule-index] rules 1030 / corpus 6010 / checks 6190300 / matches 988 / failures []`、`[metadata] version=0.2.23 pages=console,changelog,status,site matches=38 excludes=0 scopes=1`、`[guards] cases=114`、`[terms] terms=231 dictHits=188 violations=0`、`[status] cases=37 rules=2 coverage=218`。
@@ -35,7 +41,7 @@
 ## 0.2.21（2026-11-23）
 
 - `/console/changelog` 从**作用域白名单**改为**整页翻译**（用户要求「汉化 Console 的 Changelog 页」）：
-  - `audit/src/pages.json` 删掉 scope `changelog`（原 4 个根：`header.console-landing-nav`、`footer.console-landing-footer`、`time.console-changelog-date`、`a.console-changelog-back`），`scopes` 2 → 1（只剩营销版 `changelog-marketing`）。该页随之恢复「翻译后改标题、改 `<html lang>`」，标签页标题从站点默认的 `Changelog | OpenCode Console` 变为「更新日志 | OpenCode 控制台」。
+  - `src/pages.json` 删掉 scope `changelog`（原 4 个根：`header.console-landing-nav`、`footer.console-landing-footer`、`time.console-changelog-date`、`a.console-changelog-back`），`scopes` 2 → 1（只剩营销版 `changelog-marketing`）。该页随之恢复「翻译后改标题、改 `<html lang>`」，标签页标题从站点默认的 `Changelog | OpenCode Console` 变为「更新日志 | OpenCode 控制台」。
   - 正文 12 条发布说明（标题 + 摘要 + `Read more`）与 5 条图片 `alt` 早就在 `dict.extra.json` 里（0.2.12–0.2.15 采集时一并写入），这次只是解除作用域限制；另外补 10 条此前缺的词条（`Skip to content`→跳到主要内容、`Create your own API keys`、`Members and service accounts are now in Settings`、`See your workspace at a glance with Activity`、`Go Teams subscription in the Anomaly workspace, …` 等）。
   - 词条 5,238 → 5,241、规则 1,030 不变；`dictBytes 404,996`、用户脚本 543,843 字节。
   - 已知边界：站点以后新增的更新日志条目不在词库里，会保持英文，需要按新词条补；`/changelog` 营销版仍是站壳作用域（用户此前定「量大只译必要内容」）。
@@ -43,37 +49,37 @@
 ## 0.2.20（2026-11-23）
 
 - 修「中文模式下首页 / 控制台仍显示英文、按钮是 `EN`」的存储读取优先级缺陷（需求记录 前后反馈）：
-  - 根因在 `audit/src/main.user.js` 的 `gmGet()`（约 2336 行）：旧实现**优先读 Tampermonkey 的 GM 存储**，只要 GM 里存的是 `false`（历史上某次只写了 GM 或只写了页面 localStorage），即使 `localStorage['oc-zh-web-enabled']` 是 `true`，引擎也按 disabled 启动，界面长期英文，用户只能点一次悬浮开关救回来。
+  - 根因在 `src/main.user.js` 的 `gmGet()`（约 2336 行）：旧实现**优先读 Tampermonkey 的 GM 存储**，只要 GM 里存的是 `false`（历史上某次只写了 GM 或只写了页面 localStorage），即使 `localStorage['oc-zh-web-enabled']` 是 `true`，引擎也按 disabled 启动，界面长期英文，用户只能点一次悬浮开关救回来。
   - 改为**以页面 `localStorage` 为准**，仅当它为 `null` 时回退 `GM_getValue`；两边不一致时把 localStorage 的值回写 GM（`if (typeof GM_getValue === "function" && GM_getValue(key, null) !== ls) GM_setValue(key, ls);`），两个存储不再分叉。
   - 词条 5,238 / 规则 1,030 不变；用户脚本 542,979 → 543,499 字节（+520）。
   - 真机（TM 0.2.20，冷启动新标签，未点开关）：`https://opencode.ai/` → `/zh`（`lang=zh-Hans`、h1「开源编程代理」、按钮「中」）。
 - 交付**英文原文 / 译文双语导出**工具链（需求记录 要「把英文原文导出成表格」）：
-  - `audit/tools/collect-page-text.js`：注入页面的采集器 `globalThis.__ocCollectPageText()`，利用引擎写在每个文本节点上的 `__ocEn`/`__ocZh`，**一次加载即得 en↔zh 配对**（不需要中英各加载一次）；按最近前置 h1–h3 分板块、按 landmark 分组，另采 `title`/`placeholder`/`aria-label`/`alt` 属性（属性源存在引擎 IIFE 的 WeakMap 里，页面读不到，故属性的 en 由词库反查补）。
-  - `audit/tools/export-source-text.js`：把采集 JSON 转成 Markdown 表格（总览 + 未译清单 + 每页全量对照）与 CSV（UTF-8 BOM，Excel 直接可开）。
-  - 落盘 `audit/data/captures/source-text-2026-11-23.json` / `.md` / `.csv`：22 页、3,106 条 en/zh 配对、未译 643 条。其中 498 条是产品名/模型名/型号 ID/邮箱/价格串（应保留）、99 条是 `/changelog` 营销正文（按设计保留）、22 条是 `/console/changelog` 发布说明（0.2.21 已解决）、其余为 `exceptions` 这类零散单词。
+  - `tools/collect-page-text.js`：注入页面的采集器 `globalThis.__ocCollectPageText()`，利用引擎写在每个文本节点上的 `__ocEn`/`__ocZh`，**一次加载即得 en↔zh 配对**（不需要中英各加载一次）；按最近前置 h1–h3 分板块、按 landmark 分组，另采 `title`/`placeholder`/`aria-label`/`alt` 属性（属性源存在引擎 IIFE 的 WeakMap 里，页面读不到，故属性的 en 由词库反查补）。
+  - `tools/export-source-text.js`：把采集 JSON 转成 Markdown 表格（总览 + 未译清单 + 每页全量对照）与 CSV（UTF-8 BOM，Excel 直接可开）。
+  - 落盘 `data/captures/source-text-2026-11-23.json` / `.md` / `.csv`：22 页、3,106 条 en/zh 配对、未译 643 条。其中 498 条是产品名/模型名/型号 ID/邮箱/价格串（应保留）、99 条是 `/changelog` 营销正文（按设计保留）、22 条是 `/console/changelog` 发布说明（0.2.21 已解决）、其余为 `exceptions` 这类零散单词。
 - 阻塞记录：本机 Chrome 是 portable 版且**没有 `--remote-debugging-port`**，`D:\Program Files\Chrome\x64\Data\DevToolsActivePort` 里的端口是旧值，`/json/version` 404；CDP 常驻桥 `/targets` 503，`install-tm.js` 与 CDP 注入全部不可用。改用 `dsh-chrome-use` 插件桥（`chrome_*`）读写页面；安装改为「本机 HTTP 供 `dist` + 手动点 TM 安装页」。
 
 ## 0.2.19（2026-11-23）
 
 - 新增**官方中文站语言路由**（用户报「https://opencode.ai/ 首页没有汉化」的根治方式）。站点自带 `/zh`、`/zh/data`、`/zh/product` 等官方中文页，正确做法不是翻译而是**换页面**：
-  - `audit/src/pages.json` 新增 page `site`（营销站，dict/rules/pre 均 `null`）+ 顶层 `zhRoutes` 11 条：`/`↔`/zh`、`/brand`↔`/zh/brand`、`/desktop`↔`/zh/desktop`、`/mini`↔`/zh/mini`、`/mobile`↔`/zh/mobile`、`/press`↔`/zh/press`、`/sdk`↔`/zh/sdk`、`/terminal`↔`/zh/terminal`、`/legal`↔`/zh/legal`（精确），`/product`↔`/zh/product`、`/data`↔`/zh/data`（prefix，保留子路径）；`@match` 12 → 38 条（13 条路径 × opencode.ai / www 两台主机，由脚本从 `pages.json` 生成，勿手写真值）。
-  - 引擎新增「站点语言路由」模块（`audit/src/main.user.js`，插在启动段之前）：`routeHits`/`isZhPath`/`hasNativeZh`/`nativeZhPage`/`siteLangTarget`/`routeSiteLanguage`。中文模式 ↓ 英文页且站点自带中文 → **解析期** `location.replace` 到官方 `/zh…`，保留 `search` 与 `hash`（不会先闪英文再跳）；英文模式仅在**用户点开关**时回英文页（站点自带语言选择器把用户送到 `/zh` 时 `if (!explicit && isZhPath(path)) return false;` 不弹回）。
+  - `src/pages.json` 新增 page `site`（营销站，dict/rules/pre 均 `null`）+ 顶层 `zhRoutes` 11 条：`/`↔`/zh`、`/brand`↔`/zh/brand`、`/desktop`↔`/zh/desktop`、`/mini`↔`/zh/mini`、`/mobile`↔`/zh/mobile`、`/press`↔`/zh/press`、`/sdk`↔`/zh/sdk`、`/terminal`↔`/zh/terminal`、`/legal`↔`/zh/legal`（精确），`/product`↔`/zh/product`、`/data`↔`/zh/data`（prefix，保留子路径）；`@match` 12 → 38 条（13 条路径 × opencode.ai / www 两台主机，由脚本从 `pages.json` 生成，勿手写真值）。
+  - 引擎新增「站点语言路由」模块（`src/main.user.js`，插在启动段之前）：`routeHits`/`isZhPath`/`hasNativeZh`/`nativeZhPage`/`siteLangTarget`/`routeSiteLanguage`。中文模式 ↓ 英文页且站点自带中文 → **解析期** `location.replace` 到官方 `/zh…`，保留 `search` 与 `hash`（不会先闪英文再跳）；英文模式仅在**用户点开关**时回英文页（站点自带语言选择器把用户送到 `/zh` 时 `if (!explicit && isZhPath(path)) return false;` 不弹回）。
   - 官方中文页**不翻译**：`boot()` 里 `if (nativeZhPage(location.pathname)) { showBtn(); registerMenu(); return; }`，解析期观察器、`startEarlyTitle`、`installTitleBridge`、`fullPass`、`scheduleScopeSettle`、keydown/click 监听与 `pushState` 包装全部跳过——否则 `<html lang>` 会被从 `zh-Hans` 改成 `zh-CN`、官方标题会被写成占位「OpenCode 控制台」。
-  - `audit/scripts/build-all.js` 新增 `routeBundle`（生成 `globalThis.OPENCODE_ZH_ROUTES`，插在 `local.js` 之后、`scopeBundle` 之前；build 日志新增 `routes: 11`）；`test-metadata.js` 的 `NATIVE_ZH_SAMPLES` 硬断言改为「命中时 `isZhPath || routedPath`」，并校验每条 `zhRoutes` 的两侧都在 `@match` 覆盖内。
-- `audit/scripts/test-guards.js` 新增 `/*@@ROUTES_BEGIN@@*/`~`/*@@ROUTES_END@@*/` 区间，把路由纯函数抽到 vm 里跑 **21 条**断言（反向映射、深子路径、`/zht` 不算 `/zh`、`/database` 不误伤、`/legal/privacy-policy` 不在表内等）+ 4 条静态接线检查；case 89 → 114。**这组用例当场抓到一个真 bug**：`/zh/data/x` 回英文被截成 `/data`（用了 `rest.slice(r.zh.length)` 而非 `path.slice(r.zh.length)`），已修。
+  - `scripts/build-all.js` 新增 `routeBundle`（生成 `globalThis.OPENCODE_ZH_ROUTES`，插在 `local.js` 之后、`scopeBundle` 之前；build 日志新增 `routes: 11`）；`test-metadata.js` 的 `NATIVE_ZH_SAMPLES` 硬断言改为「命中时 `isZhPath || routedPath`」，并校验每条 `zhRoutes` 的两侧都在 `@match` 覆盖内。
+- `scripts/test-guards.js` 新增 `/*@@ROUTES_BEGIN@@*/`~`/*@@ROUTES_END@@*/` 区间，把路由纯函数抽到 vm 里跑 **21 条**断言（反向映射、深子路径、`/zht` 不算 `/zh`、`/database` 不误伤、`/legal/privacy-policy` 不在表内等）+ 4 条静态接线检查；case 89 → 114。**这组用例当场抓到一个真 bug**：`/zh/data/x` 回英文被截成 `/data`（用了 `rest.slice(r.zh.length)` 而非 `path.slice(r.zh.length)`），已修。
 - 词条 5,238 / 规则 1,030 不变；用户脚本 536,156 → 542,979 字节（+6,823，全是路由模块与接线）；manifest 1,130 → 2,138 字节（matches 38）。
 - 真机（TM 已装 0.2.19）：`/` → `/zh`（`lang=zh-Hans`、h1「开源编程代理」、CJK 846）；`/data#geo-breakdown` → `/zh/data#geo-breakdown`（hash 保留、h1「模型数据」）；`/zh/data/reflection/beam-1-0-501b-a23b` ↔ `/data/reflection/beam-1-0-501b-a23b` 双向正确；`/zh/product` 中文态原地不动、点开关去 `/product`（h1 `Product`）再点回 `/zh/product`（h1「产品」）；英文模式下直接打开 `/zh/product` **不被弹走**；`/changelog` 与 `/console/models` 回归正常。
 - `/console/login` **登出态**已用 CDP 隐身上下文验证（未登出、未碰密码）：`lang=zh-CN`、标题「OpenCode 控制台」、正文「登录 OpenCode 控制台 / 使用 Google 继续 / 使用 GitHub 继续 / 使用电子邮箱继续 / 还没有账户？/ 创建账户」→ 完整汉化，无缺陷；另注未登录 SSR 壳只有 7,513 字节、可见文本仅 `OpenCode Console`，表单是客户端渲染的。
 - 0.2.17 时序修复用截图复核（`shot-activity-0219.png`，1521×881）：顶部导航「动态 Go 模型 提供商 控制 设置」全中文，指示条 `transform: translateX(16px) scaleX(25.9271)` 与「动态」标签 `lx=16 / lw=25.9` 完全一致，像素扫描白条 52 设备像素（dpr=2 → 26 CSS px）吻合。
 - 测试：7 个脚本全绿（`[metadata] ok: version=0.2.19, pages=console,changelog,status,site, matches=38, excludes=0, scopes=2`、`[guards] cases=114`、`[terms] terms=231 violations=0`、`[test-rule-index] failures []`、`[status] cases=37`）。
 - 产物：用户脚本 `DFE60DDD8BE5F8D35D329ECF65620B2531DD46DEFBF74C619ECF21ABFED11FF3`（542,979 字节）、content.js `C5399916AD2684297A1984E5BA7573E27E4606219FDC0822EE2A9B5921B56736`（539,870）、manifest `58BDD9C558CE14092FABF431518C9517E23C5AECBCD0BF2E52DAE6A91D79EFEE`（2,138）、extension.zip `86F0E9A22287C0AF304436AF14330B5B3F4C8301C10606028C5221C950F402F2`（164,484）。
-- 安装：`node audit/tools/install-tm.js --force` → 回读 `verifiedInstalled: 0.2.19`（同版本号改了 dist 必须 `--force`）。
+- 安装：`node tools/install-tm.js --force` → 回读 `verifiedInstalled: 0.2.19`（同版本号改了 dist 必须 `--force`）。
 - 快照：`versions/v0.2.19-site-routing/`（398 个文件，`SHA256SUMS.txt` 399 条）、ZIP `1C3ECCA2D90489C6330F5F258FDFEFE4EB118F3ECED077CD2968CA80735B8B0C`（2,939,029 字节，400 条目）。
 
 ## 0.2.18（2026-11-23）
 
 - 新增**营销版更新日志**（`https://opencode.ai/changelog` 及 206 个 `/changelog/*` 版本页）的站壳作用域汉化，按用户取舍只译必要内容、正文保持英文：
-  - `audit/src/pages.json` 新增 page `changelog`（4 条 matches：http/https 与 www 变体）与 scope `changelog-marketing`（10 个根：`header[data-component="topbar"]`、`header[data-component="sidebar"]`、`[data-component="site-menu-sheet"]`、`div[data-component="changelog-toolbar"]`、`nav[data-slot="entry-nav"]`、`nav[data-component="changelog-neighbours"]`、`footer[data-slot="meta"]`、`footer[data-component="site-footer"]`、`time[datetime]`、`nav[data-component="changelog-pages"]`）；正文 `div[data-component="changelog-entry"]`、h1、`<html lang>` 与标签页标题保持英文。
+  - `src/pages.json` 新增 page `changelog`（4 条 matches：http/https 与 www 变体）与 scope `changelog-marketing`（10 个根：`header[data-component="topbar"]`、`header[data-component="sidebar"]`、`[data-component="site-menu-sheet"]`、`div[data-component="changelog-toolbar"]`、`nav[data-slot="entry-nav"]`、`nav[data-component="changelog-neighbours"]`、`footer[data-slot="meta"]`、`footer[data-component="site-footer"]`、`time[datetime]`、`nav[data-component="changelog-pages"]`）；正文 `div[data-component="changelog-entry"]`、h1、`<html lang>` 与标签页标题保持英文。
   - 词条 `dict.extra.json` 新增 23 条：`Open menu`、`Secondary`、`More updates`、`Filter by area`、`All areas`、`Core`、`RSS feed`、`Watch releases on GitHub`、`Follow @opencode on X`、`Press`、`Brand`→品牌、`release on GitHub`（含前导空格变体）、`Share on X`、`Older updates`→较早的更新、`Newer updates`→较新的更新、`Theme and view`、`Language`、`View this page as Markdown`、`OpenCode wordmark letters`、四条 `Status: …` 整句、字标拖拽说明长句。
   - 规则 `rules.extra.json` 新增 19 条：12 条缩写月份日期（`^NOV (\d{1,2}), (\d{4})$` → `$2 年 11 月 $1 日`，靠 `RULES_CI` 命中 `Nov 23, 2026`）、`^(v[\d.]+) · Older$`/`Newer$`、`^Language: (?<p0>.+)$`、主题循环三条、`^([a-z]), position (\d+) of (\d+)$`、`^Page (\d+) of (\d+)$` → `第 $1 页，共 $2 页`。
   - 引擎：新增 `scheduleScopeSettle()`（只在 `SCOPE_SEL` 存在时，`load` 后 800ms 执行 `restoreAll()` + `fullPass()` 一次，清掉与水合写入交错的槽位；同任务同步执行不绘制中间态）。
@@ -92,7 +98,7 @@
 - 词条 5,215 / 规则 1,011 不变；用户脚本 529,291 → 531,698 字节（+2,407，全是引擎补丁）。
 - 测试：7 个脚本全绿（`[metadata] version=0.2.17 … scopes=1`、`[guards] cases=89`、`[terms] terms=231 violations=0`、`[test-rule-index] rules 1011 matches 988 failures []`、`[status] cases=37`）；`node --check` 通过。
 - 产物：用户脚本 `40C14703A237F8E047B0375E8E28968DD1DE89E96ACA2B8320660C14EBD62AF1`（531,698 字节）、content.js `AA574FBCCCBA5A5610760F472C5C3EED8A401ACA54F51F2E0BF3BB048F6132D2`（530,163）、manifest `A03C2B6FD40CC196E9A77951AADD7E27BC62DABCA756C387256917B060E239EF`（954 字节）、扩展 ZIP `F709E23691155DABB0F579F1219931CEACD57ABBC941CE1266C0B1B4603A187C`（161,193 字节）。构建统计：`finalDict 5215`、`finalRules 1011`、`dictBytes 401,946`、`totalBytes 531,698`。
-- 安装：`node audit/tools/install-tm.js --context C39F65AC2513F72093758FD1D4CD8FA8` → 点「更新」→ 回读「已安装版本 0.2.17」。
+- 安装：`node tools/install-tm.js --context C39F65AC2513F72093758FD1D4CD8FA8` → 点「更新」→ 回读「已安装版本 0.2.17」。
 - 快照：`versions/v0.2.17-timing/`（398 个文件，`SHA256SUMS.txt` 399 条）、ZIP `07E952099EDA5E52DA066179C98FDB9FAABA2DE179686C4514DF136081302CF0`（400 条目，2,921,461 字节）。
 
 ## 0.2.16（2026-11-23）
@@ -102,18 +108,18 @@
 - 规则 `rules.extra.json` 132 → 134：`^Expires (.+)$` 由 `$1 到期` 改 `有效期至 $1`（原来产出「11 月 2 日 到期」这种夹生串）；新增月支出整句 `^Spending grows to (\$[\d,.]+), then a month-end forecast crosses the (\$[\d,.]+) workspace budget on (.+)\.$`；新增型号元信息 preserve 规则 `^([A-Z][A-Za-z0-9 .\-]{1,40}): limited regions$` → `$1：仅限部分地区`。
 - 未译清单工具的**判定口径**修正（都是扫描器自身假阳性，不是页面问题）：`KEEP` 增补集成/供应商品牌 `alibaba baseten chutes cohere nvidia z.ai datadog figma gmail linear notion sentry zai ai-sdk hy4 hy`；`cjk-spaced` 不再对含数字的串报警（`11 月 2 日`、`$6,516.17` 本来就该有空格）；新增 `pkgLike = /^@[\w.-]+\/?$/`（`@ai-sdk/` 这类包名 scope 前缀原样保留，曾让 teams 页多出 18 条假 actionable）；文本与属性两处都加 `modelMeta`（`X: limited regions` 归品牌级）。
 - 复扫收敛（三轮）：营销四页 actionable 257 → 0，可疑译文 11 → 0；`/console/go` 1 → 0、`/console/<org>/go` 2 → 0。全量 21 页：未译 389 条、品牌/型号 346、需处理 **43**（全部是 `/console/changelog` 正文，scope 按设计保留）、可疑译文 1（`user agent` 技术词，可接受）。
-- **窗口归属根因**（用户两次反馈「搞错窗口了」）：`Target.createTarget` 不带 `browserContextId` 会落到**最后聚焦**的 Chrome 窗口，用户同时开两个配置时安装页/扫描标签会开错地方（那边 TM 里存着旧脚本 2.6.0，所以被判「即将降级」）。`audit/tools/install-tm.js` 与 `audit/tools/inventory-untranslated.js` 新增 `pickContext()`（按「opencode.ai/console + 中文标题」打分，`--context` 可覆盖），扫描器另加 `navigateTab()`，一次扫描只开 1 个标签、逐路由导航。
+- **窗口归属根因**（用户两次反馈「搞错窗口了」）：`Target.createTarget` 不带 `browserContextId` 会落到**最后聚焦**的 Chrome 窗口，用户同时开两个配置时安装页/扫描标签会开错地方（那边 TM 里存着旧脚本 2.6.0，所以被判「即将降级」）。`tools/install-tm.js` 与 `tools/inventory-untranslated.js` 新增 `pickContext()`（按「opencode.ai/console + 中文标题」打分，`--context` 可覆盖），扫描器另加 `navigateTab()`，一次扫描只开 1 个标签、逐路由导航。
 - 安装脚本护栏：读到目标 TM 里「已安装版本」比 dist 新（如 2.6.0）且没给 `--allow-downgrade` 时**不点降级**、直接报错退出，避免把用户的旧环境降级。
-- I-007「首次打开 1–8 s」结案（`audit/reports/15-first-paint-i007.md`）：开/关翻译的 FCP 差只有 ±50 ms；同一页面把汉化关掉后仍能从 1384 ms 漂到 6860 ms（DCL 9069 ms、`title` 还是英文）；中文出现在 FCP **之前**。结论是站点 SPA 启动 + 网络抖动，不是脚本；不拆词库。
+- I-007「首次打开 1–8 s」结案（15-first-paint-i007 记录）：开/关翻译的 FCP 差只有 ±50 ms；同一页面把汉化关掉后仍能从 1384 ms 漂到 6860 ms（DCL 9069 ms、`title` 还是英文）；中文出现在 FCP **之前**。结论是站点 SPA 启动 + 网络抖动，不是脚本；不拆词库。
 - 测试：7 个脚本全绿（`[metadata] version=0.2.16 … excludes=0, scopes=1`、`[guards] cases=89`、`[terms] terms=231 violations=0`、`[test-rule-index] rules 1011 matches 988 failures []`、`[status] cases=37`）。
 - 产物：用户脚本 `4F911AFB4394F215F00E4C9576A45C629360F1164D9CF832CD7044ECB96911E7`（529,291 字节）、content.js `19ED2F21ED008A50A35BF6D96255661CD5BC7889E0478333B9CF16E452743309`（527,756）、manifest `EF4841558DA6AA9FCAD6728B775BB1964BC4275F8AA553B4596BE1DAAB145DBA`（954 字节）、扩展 ZIP `102CFB5FCD686AE82D07479DE61B27CAEEA965B84D51D098B5203F7706DB9FFE`（160,300 字节）。
-- 安装：`node audit/tools/install-tm.js --force` 装进用户正在用的窗口（`browserContextId=C39F65AC…`），回读「已安装版本 0.2.16」。
-- 交付件：`audit/data/captures/untranslated-0.2.16-full.json` + `.md`（21 页，按页面/板块分级）。
+- 安装：`node tools/install-tm.js --force` 装进用户正在用的窗口（`browserContextId=C39F65AC…`），回读「已安装版本 0.2.16」。
+- 交付件：`data/captures/untranslated-0.2.16-full.json` + `.md`（21 页，按页面/板块分级）。
 - 快照：`versions/v0.2.16-marketing-full/`（398 个文件，`SHA256SUMS.txt` 399 条）、ZIP `ADB3E5CF525E1768C664FE04AD5353A9883DAF36B73A1FB6D205CCD6D05E6CEC`（400 条目，2,918,396 字节）。
 
 ## 0.2.15（2026-11-23）
 
-- 交付**未译清单工具** `audit/tools/inventory-untranslated.js`（用户要求「所有没翻译的英文原文，按页面分板块，JSON 输出」）：走 CDP 常驻桥逐路由开临时标签页，导出可见文本节点与 `placeholder`/`aria-label`/`title`/`alt`，按最近的 `h1/h2/h3` 归板块，落盘 `audit/data/captures/untranslated-<日期>.json` + `.md`；`kind` 三分 `brand`（型号/品牌，有意保留）/`prose`/`phrase`，并给出每页 `brandCount`/`actionable` 与全局 `totals`；`scope` 路由正文不计缺陷；另带 `qualityIssues` 体检（汉字被空格拆开、译文残留原文实词）。支持 `--route`（可多次）、`--org`、`--wait`、`--out`、`--merge`。
+- 交付**未译清单工具** `tools/inventory-untranslated.js`（用户要求「所有没翻译的英文原文，按页面分板块，JSON 输出」）：走 CDP 常驻桥逐路由开临时标签页，导出可见文本节点与 `placeholder`/`aria-label`/`title`/`alt`，按最近的 `h1/h2/h3` 归板块，落盘 `data/captures/untranslated-<日期>.json` + `.md`；`kind` 三分 `brand`（型号/品牌，有意保留）/`prose`/`phrase`，并给出每页 `brandCount`/`actionable` 与全局 `totals`；`scope` 路由正文不计缺陷；另带 `qualityIssues` 体检（汉字被空格拆开、译文残留原文实词）。支持 `--route`（可多次）、`--org`、`--wait`、`--out`、`--merge`。
 - `/console/models` 与 `/console/go` 两张功能性页面补齐中文（用户明确要求，不收进 scope）：`dict.extra.json` 854 → 865 键，覆盖 hero（`The cheapest inference`/`on the planet`）、三卡片（`Our industry-leading scale…`/`Plug every model into any SDK…`/`Choose which regions…`）、模型目录脚注、`Not listed`、`. All rights reserved`、`aria`「Benefits of models in Console」「Example model usage for October 2026」、`alt`「Tool use」「Image input」、Go 的说明段与 FAQ 六问六答、`Start your subscription`、`Plans start at $10 a month…`，以及 `/console/go` 那条半中半英的 FAQ 整段（站点只把末句做成链接，前面整段是一个文本节点，旧词条只覆盖了半句）。
 - 型号 + 状态不译的通用修法：`rules.extra.json` 顶部新增两条 **preserve 规则** `^((?=[A-Za-z .\-]*[A-Z])[\w.\- ]*\d[\w.\- ]*) enabled$` → `$1 已启用`（`disabled` 同）——`applyRuleWithResidual` 把捕获段交给残句翻译，型号译不动就记 `uncovered`、整条规则被调用方拒掉，于是 `/console/<org>/models` 上 60 余条读屏标签 `GPT-5 Codex enabled` 一直英文（同一张表里 `Beam enabled` 能译，只因 `Beam` 在词库）。带数字 + 至少一个大写字母才算型号，普通句子不受影响。
 - 长句夹生守卫误判：`hasUntranslatedEnglish` 新增 `isMidSentenceProperNoun(word, source)`——句中首字母大写、且不是 `-ed/-ing/-ly` 屈折形态的词（`Benefits of models in Console` 里的 `Console`）在译文里原样保留不算没译完。`test-guards.js` 4 条新断言，`cases=85 → 89`。
@@ -121,7 +127,7 @@
 - 真机验证（TM 0.2.15，20 条 org/landing 路由逐页扫）：`/console/go` FAQ 段落变成「可以。Go 适用于 OpenCode，以及其他会发送典型编码智能体流量、以自身 user agent 标识自己并发送会话 ID 的编码智能体。……见 客户端配置要求.」；`/console/<org>/models` 的 `GPT-5 Codex enabled` 变「GPT-5 Codex 已启用」。全量 21 页结果：未译 649 条（品牌/型号 344 条、需处理 305 条），其中 5 条 scope 路由占 300 条（按设计保留），非 scope 页面只剩 5 条型号/供应商 `aria-label`/`alt`。
 - 测试：7 个脚本全绿（`[metadata] version=0.2.15 … scopes=2`、`[guards] cases=89`、`[terms] terms=231 violations=0`、`[test-rule-index] rules 1009 failures []`）。
 - 产物：用户脚本 `697EC01B25D5F3CA41718DFE2B983362A635B6CA328A43399C45C5E52EF95976`（513,575 字节）、content.js `8273E4DA9906228BC8087FBEA67C12445329E8ACBDE2EFA7AA1D3EC13E900604`（512,040）、manifest.json `C6157D373EC46B6F952C99F898C72D14DDCC489CE94582497C7F05223422A0D1`（954）、扩展 ZIP `6D121D68F21756D61EBF43D91431DE658296B2D3E6BAF543A55048432EB42984`（154,191）。构建统计：词条 5,104、规则 1,009、`dictBytes` 385,851、`totalBytes` 513,575。
-- 安装：本机 Tampermonkey 已覆盖安装 0.2.15（`node audit/tools/install-tm.js --force`，回读「已安装版本 0.2.15」）。
+- 安装：本机 Tampermonkey 已覆盖安装 0.2.15（`node tools/install-tm.js --force`，回读「已安装版本 0.2.15」）。
 - 报告：`audit/reports/14-untranslated-inventory.md`。
 - 快照：`versions/v0.2.15-inventory/`（385 个文件，`SHA256SUMS.txt` 386 条）、ZIP `E9AFDEDDD4E7A15AA58BA9A8D36AC7BDD37C980627B5588717EA11A0D7AA0E05`（387 个条目，2,837,399 字节）。
 
@@ -156,7 +162,7 @@
 
 ## 0.2.11（2026-11-22）
 
-- 新增**作用域白名单**（引擎 scope 机制，`ISSUES.md` I-026 结案）：`audit/src/pages.json` 顶层加 `scopes`，声明「路径 + 选择器」；`main.user.js` 加纯函数 `scopePathMatches`/`activeScope`、`refreshScope`/`walkScope`/`walkScopeRoot`/`inScope`，`fullPass` 在作用域页只走 `walkScope(null)`、不调 `updateTitle()`、不改 `<html lang>`，`flush` 里把作用域外节点过滤掉（只下探命中选择器的子树）。当前一条：`changelog` → `header.console-landing-nav`、`footer.console-landing-footer`、`time.console-changelog-date`、`a.console-changelog-back`。
+- 新增**作用域白名单**（引擎 scope 机制，`ISSUES.md` I-026 结案）：`src/pages.json` 顶层加 `scopes`，声明「路径 + 选择器」；`main.user.js` 加纯函数 `scopePathMatches`/`activeScope`、`refreshScope`/`walkScope`/`walkScopeRoot`/`inScope`，`fullPass` 在作用域页只走 `walkScope(null)`、不调 `updateTitle()`、不改 `<html lang>`，`flush` 里把作用域外节点过滤掉（只下探命中选择器的子树）。当前一条：`changelog` → `header.console-landing-nav`、`footer.console-landing-footer`、`time.console-changelog-date`、`a.console-changelog-back`。
 - `/console/changelog*` 从 `@exclude` 放开（`excludes` 10 → 8，`main.user.js` 头部删掉两行 `// @exclude`）：只译导航、页脚、日期与「← 全部更新」返回链接，正文（含 `Read more`）、hero 标题、标签页标题按设计保持英文。
 - 构建/测试接线：`lib/pages.js` 导出 `scopeEntries`；`build-all.js` 产出 `globalThis.OPENCODE_ZH_SCOPES` 并打印 `scopes: ['changelog']`；`test-metadata.js` 校验 scope 的 label 唯一、paths 以 `/` 开头、必须被 `@match` 覆盖且不被 `@exclude` 吃掉、`dist` 里含该全局，指标行加 `scopes=1`；`test-guards.js` 新增 11 条 `scopePathMatches`/`activeScope` 断言（`/console/changelogs` 不误伤）与 4 条接线断言，`cases=70 → 85`。
 - 词条（503 → 512 键）：`All updates`、`Console docs`、`Privacy policy`、`Subscriptions`、`Terms of service`、`Console home`、`Menu`、`Site navigation`，以及页脚品牌长句 `Everything you need to work with AI, in one place. …`。`Teams` 仍按既有口径译「工作区」（`terms.json` 记「产品已把 Team 改称工作区」）。
@@ -166,7 +172,7 @@
 
 ## 0.2.10（2026-11-22）
 
-- 术语议题纠偏：所谓"8 条术语漂移"在 0.2.6 复核时已被判成合法语境变体（写进 `audit/data/terms.json` 的 `also`、清空 `terms-baseline.json`），`check-terms` 现在是 `terms=228 dictHits=183 violations=0 baseline=0 new=0`。本版改的是文档表述（`TASKS.md`/`PLAN.md` 里"存量 8 条漂移待修"已过期），不是词库。
+- 术语议题纠偏：所谓"8 条术语漂移"在 0.2.6 复核时已被判成合法语境变体（写进 `data/terms.json` 的 `also`、清空 `terms-baseline.json`），`check-terms` 现在是 `terms=228 dictHits=183 violations=0 baseline=0 new=0`。本版改的是文档表述（`TASKS.md`/`PLAN.md` 里"存量 8 条漂移待修"已过期），不是词库。
 - 未覆盖术语核查：45 条里 2 条有覆盖，其余按页面归组用真机扫描逐条确认——多数要账单/发票/服务账号/模型详情数据才渲染，当前免费 Personal 工作区看不到；只补有证据的 `Chart grouping` → 图表分组，其余在 `audit/reports/10-term-consistency.md` 写明"无法在当前账号验证"。
 - 面包屑路径列表：新增引擎函数 `translatePathList`（含 `›` 时按顶层逗号切列表、逐段 `trCore`、译不出的句子段让整串放弃、用"、"连接），修掉 `Models › gemini-decision-1 › Enabled` 只译开头一段的夹生串；同时删除 `^Models › (.+)$`、`^Providers › (.+)$` 两条只换开头的规则。
 - 审计日志整行 `aria-label`：两条规则（含/不含 `and N more`）放到 `rules.extra.json` 最前面，避开通用 `^Updated (.+)$`/`^Created (.+)$` 抢先；夹生守卫新增 `isPreservedIdentifier`，原文里原样保留的型号名（`gemini-decision-1`、`big-pickle`）不再让整句退回英文。
@@ -183,7 +189,7 @@
 - 词条：`List price` → 标价、`Model type` → 模型类型（模型表表头与 aria-label），词条 4,740 → 4,742。
 - 名字槽：`nameLikeSlot` 允许"数字 + 1–3 个字母"的参数量写法（`40B`、`70B`），修掉 `Flint 40B enabled` 保留英文。
 - 测试：`test-guards.js` 增加 7 条（GET/POST/BYOK 不算夹生、小写散文仍拦截、`Flint 40B`/`Llama 70B`/`40B` 算名字），`cases=57 → 64`。
-- 工具：新增 `audit/tools/scan-residue.js`，用常驻 CDP 桥逐路由采样，只统计**可见**英文残留（`checkVisibility()` 为假的隐藏 tab 面板不计），结果落盘 `audit/data/captures/app-residue-*.json`。
+- 工具：新增 `tools/scan-residue.js`，用常驻 CDP 桥逐路由采样，只统计**可见**英文残留（`checkVisibility()` 为假的隐藏 tab 面板不计），结果落盘 `data/captures/app-residue-*.json`。
 - 评估过但未采用：Console 整句预翻译层（`src/console.js` + `pages.json` 的 `console.pre`）建好后回退——根因是白名单而不是缺层，多一层只会多一份维护面。
 - 真机回归（TM 0.2.9，真实账号）：`/console/<org>/activity` 可见残留 25 → 11 条（余下全是工作区名 `Personal`、命令 `/models`、中文句里保留的品牌名与邮箱日期），工作区用量卡片 tooltip 变中文；`/console/<org>/models` 残留 105 → 5 条非模型名（`List price`/`Model type`/`Flint 40B` 全部修好）；`/status` 回归通过（title「性能下降 · OpenCode 状态」、lang=zh-CN、CJK 434）。
 - 产物：用户脚本 `3F87BA18EBFC1FC78F8D2AF3DF9EC4B9B5382231B7A222EDC195FC8E94E4E070`（479,631 字节）、content.js `EF0A0BBCBFCD2A36F4B56504F2FD635C1A5E09AD094C068DAB88C6FB8563DF29`（477,521）、manifest `A0E2E49EBB3411B064C35448E984962AA7A39EB43BD8A8226AD90E1398615E72`（1,504，matches 8 + exclude_matches 10）、扩展 ZIP `4CCAD1B666B1CBE464B6372413FBA5533701679880F4948234F47501A974831D`（140,642）。
@@ -214,7 +220,7 @@
 
 - 夹生守卫放宽：新增 `nameLikeSlot`——整段都是“大写开头或版本号”的词按模型名/产品名放行（`Big Pickle enabled`、`Claude Fable 5 enabled`、`Claude Fable 5.1 enabled`、`Claude Haiku 4.5 enabled`、`V2 Turbo` 均可译），`-ed/-ing/-ly` 屈折形态与含连字符/斜杠的仍判不安全，`Included Models`、`Low-cost`、`lower case` 继续放弃整条规则。
 - 版本号 token：`nameLikeSlot` 允许 `5`、`5.1`、`4.5.2` 这类纯数字/版本号 token。
-- 术语门禁收口：`audit/data/terms.json` 为 8 条“漂移”补 `also` 语境变体并清掉过度 `forbid`（Switch team / Paid / Capabilities / Total / No requests / System / Expires / Loading...），`check-terms` 从 `violations=8` 变 `violations=0`，基线清零（棘轮保留，只拦新增）。
+- 术语门禁收口：`data/terms.json` 为 8 条“漂移”补 `also` 语境变体并清掉过度 `forbid`（Switch team / Paid / Capabilities / Total / No requests / System / Expires / Loading...），`check-terms` 从 `violations=8` 变 `violations=0`，基线清零（棘轮保留，只拦新增）。
 - 注释：`src/main.user.js` 补 15 个段首注释（全局状态/规则索引/词库/翻译主链/残句/遍历/分段/整句槽位/属性/标题/开关存储/观察/按钮/启动），`src/status.js` 补归一化、日期分支与分派优先级注释。
 - 测试：`test-guards.js` 39 → 46 条（新增 `Big Pickle`、`Claude Fable 5`、`Claude Fable 5.1`、`Claude Haiku 4.5`、`V2 Turbo` 与两条负例）。
 - 真机回归（TM 0.2.6）：`/console/*/models` CJK 233，读屏标签 50 条全中文（`Beam 已启用`、`Big Pickle 已启用`、`Claude Fable 5.1 已启用`）；`/status` CJK 436；`/console/teams`、`/console/changelog` 不翻译。
@@ -233,19 +239,19 @@
 - 产品侧：`@exclude` 10 条（`/console/changelog*`、`/console/teams*`、`/console/enterprise*`、`/console/support*`、`/console/integrations*`，含 www），营销长页与每周变动内容保持英文；manifest 同步写 `exclude_matches`。
 - 词条：新增 `Personal`→个人、`Embeddings`→嵌入（按 `terms.json`，禁用“向量”）；词条 4,740、规则 982。
 - 修复：`gmSet` 同时写 GM 存储与 localStorage，修掉“Tampermonkey 与 MV3 扩展并存时关闭汉化后 localStorage 仍为 true”的真实缺陷。
-- 测试：新增 `audit/scripts/test-guards.js`（39 条断言，含接线检查：值守卫位置、槽标记、长句守卫、预翻译接入、存储双写）；`test-metadata.js` 比对 `@exclude` 与 `exclude_matches`。测试脚本 6 → 7 个。
+- 测试：新增 `scripts/test-guards.js`（39 条断言，含接线检查：值守卫位置、槽标记、长句守卫、预翻译接入、存储双写）；`test-metadata.js` 比对 `@exclude` 与 `exclude_matches`。测试脚本 6 → 7 个。
 - 真机回归（TM 2.5.0）：`/status` 全中文；`/console/*/models`（`Beam 已启用`、`嵌入`）与 `/go` 中文；`/console/teams`、`/console/changelog` 语言为 `en`、无开关、CJK 0 → `@exclude` 生效。
 - 真机回归（MV3 侧载 2.5.0，TM 关闭单实例）：`/models` CJK 141、`/status` CJK 436、两处 `@exclude` 页面 `lang=en`、CJK 0、无开关（manifest `exclude_matches` 生效）；开关关 → CJK 0、图例回英文、`oc-zh-web-enabled=false`，再开恢复；35 秒重建仍中文。证据 `audit/reports/06-install-regression.md`。
 - 已知使用约束：Tampermonkey 与扩展**同时启用**会双实例注入（两个开关、状态分裂、关不彻底），同一时间只启用一种形态（`ISSUES.md` I-021）。
 - 产物：用户脚本 `8EC11FD344D4CAEAD9F8AEF87AD21C9569832920CE14C91DB6D6BC3CE40CC500`（472,607 字节）；快照 `versions/v2.5.0-guards/`，ZIP `B44B6BBB9EA315204D9D61A6AED3554FFE5E3540733003B78A95D3421D852725`。
 - 随本版一并交付的工程侧改动：
-  - 新增术语门禁：`audit/data/terms.json`（228 条，来自 `LOCALIZATION-GUIDE.md`）、`audit/scripts/check-terms.js`、`audit/data/terms-baseline.json`（存量 8 条漂移，只拦新增）。已接入 `test-all.js`，测试脚本由 5 个增至 6 个。
+  - 新增术语门禁：`data/terms.json`（228 条，来自 `LOCALIZATION-GUIDE.md`）、`scripts/check-terms.js`、`data/terms-baseline.json`（存量 8 条漂移，只拦新增）。已接入 `test-all.js`，测试脚本由 5 个增至 6 个。
   - 新增 `audit/PLAN.md`（第 2 版）：四项任务对照表（1 ✅ / 4 🟡 / 2 ✅ / 3 🟡 待拍板）、六处记录维护规则、A–E 五阶段（A 收口 / B 敢装 / C 全站范围 / D 2.5.0 / E 之后）与风险回退表。
   - `build-dict.js`、`build-all.js`、`pages.json` 补输入/输出与预翻译语义注释（不影响产物字节）。
-  - 新增 `audit/scripts/snapshot-version.js`（`--init` / `--finish`），快照流程写入 `versions/README.md`。
+  - 新增 `scripts/snapshot-version.js`（`--init` / `--finish`），快照流程写入 `versions/README.md`。
   - 产物哈希不变：用户脚本仍 `5D6D5941A78318DDFB0B076B8B2650913FCE392732FAA441B55B55C4DDCD2D1B`。
   - 首屏成本实测（`audit/reports/07-first-load-cost.md`）：热缓存 Console 首屏 0.6–0.8 s，冷缓存 FCP 7.5 s / LCP 11 s，翻译在 DCL 后 +19 ms——I-007 归因网络与页面 JS 体积，不是脚本。
-  - 全站汉化范围分析（`audit/reports/08-site-scope.md`）：sitemap 2040 条 URL 归组 + 29 页抽样 + 13 页浏览器实测。结论：官方 `/zh` 已覆盖首页/产品/品牌/数据等，不需再译；Console 营销页 27 路由已 `@match` 但半译（残留 22–124 条/页，含 `Low-cost 模型` 类碎片），需在补全与 `@exclude` 之间定方案；`/zh/changelog`、`/zh/font` 官方回退英文。证据在 `audit/data/captures/site-scan-2026-11-22/`。
+  - 全站汉化范围分析（`audit/reports/08-site-scope.md`）：sitemap 2040 条 URL 归组 + 29 页抽样 + 13 页浏览器实测。结论：官方 `/zh` 已覆盖首页/产品/品牌/数据等，不需再译；Console 营销页 27 路由已 `@match` 但半译（残留 22–124 条/页，含 `Low-cost 模型` 类碎片），需在补全与 `@exclude` 之间定方案；`/zh/changelog`、`/zh/font` 官方回退英文。证据在 `data/captures/site-scan-2026-11-22/`。
   - `audit/REQUIREMENTS.md` 新增 R-020：按「1 上个版本收口 → 4 工程结构与同类项目参考 → 2 Status 汉化 → 3 全站必要汉化」推进并持续维护版本/要求/问题三类记录；R-007、R-009、R-015、R-016 状态更新为已完成并附证据，R-017 改为基本完成。
   - 调试链路打通：Chrome DevTools MCP 改为桥脚本 + `--wsEndpoint`（适配 `--portable` Chrome 只有 WS 没有 `/json/*` 的情况），`list_pages` / `evaluate_script` 实测可用。
   - Tampermonkey 测试版 v5.6.6242 真实安装 2.4.0（更新页点击“更新”），`GM_*` 分支验证通过；MV3 侧载在真实 Chrome 154 完成回归（CDP `Extensions.loadUnpacked`）：Status 全中文、40 秒重建、开关、Console 回归通过，见 `audit/reports/06-install-regression.md`。
@@ -258,8 +264,8 @@
 
 - 新增 `https://opencode.ai/status/` 汉化：标题、状态、事件、服务行、日期区间、时长、速度、图例、aria-label、关于本页问答。
 - 引擎新增页面预翻译层接入：`trCoreUncached` 在词库查询前遍历 `OPENCODE_ZH_PRE`，返回字符串即采用；`status.js` 只在 `/status` 注册，其他页面零开销。
-- 新增 `audit/src/status/dict.json`（43 条静态词条）与 `audit/src/status/rules.json`（2 条全锚定兜底规则）。
-- 新增 `audit/scripts/test-status.js`：37 条固定用例 + 3 条负向用例 + 规则格式校验 + 实页快照覆盖率（218 条）。
+- 新增 `src/status/dict.json`（43 条静态词条）与 `src/status/rules.json`（2 条全锚定兜底规则）。
+- 新增 `scripts/test-status.js`：37 条固定用例 + 3 条负向用例 + 规则格式校验 + 实页快照覆盖率（218 条）。
 - `pages.json` 启用 status；`@match` 由 4 条增至 8 条；manifest matches 由页面清单生成。
 - 版本号同步：`package.json`、`@version`、manifest 均为 2.4.0；描述补 Status。
 - 词条 4,739、规则 982；用户脚本 466,546 字节。
@@ -321,7 +327,7 @@
 
 ## 历史基线
 
-- 1.3.0：pooneyy 原版，其 `local.js` 词库/规则基线保留在 `audit/src/base/local.js`（原版引擎代码未随仓库分发），不再作为运行版本。
+- 1.3.0：pooneyy 原版，其 `local.js` 词库/规则基线保留在 `src/base/local.js`（原版引擎代码未随仓库分发），不再作为运行版本。
 - 2.3.6–2.3.8：标题钩子试验，汇总在 2.3.9 快照。
 
 

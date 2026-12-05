@@ -1,7 +1,8 @@
 # opencode-web-zh
 
 [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![version](https://img.shields.io/badge/version-0.2.23-informational.svg)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.2.24-informational.svg)](CHANGELOG.md)
+[![ci](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml/badge.svg)](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml)
 
 把 **opencode.ai 网页界面**（Console 控制台、Status 状态页、更新日志、官网营销页）自动翻译成简体中文的浏览器端汉化层。产物有两种形态，功能一致：
 
@@ -11,7 +12,7 @@
 
 不是 OpenCode 官方项目，也不是 pooneyy 原版脚本的更新版：本项目有独立的脚本名、`@namespace` 与存储键，可与原版共存；中文词库与语料源自 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh) v1.3.0（AGPL-3.0），翻译引擎为独立实现，详见 [NOTICE](NOTICE)。
 
-**当前版本 0.2.23** — 词条 5,244 条、规则 1,030 条；用户脚本 544,297 字节，SHA-256 `F1C11F767DDABD3C0307C71690270668F61DE9294499212F74FA772680DCEA55`。
+**当前版本 0.2.24** — 词条 5,244 条、规则 1,030 条；用户脚本 544,285 字节，SHA-256 `AEA298D423522D032E1281105B3B21D9689DADCBBBCF7486EF615B462A707D57`。
 
 ## 安装
 
@@ -52,7 +53,7 @@
 - **一键中英切换**：悬浮按钮，状态存 `localStorage`（与 Tampermonkey 存储双向同步），刷新后保持。
 - **词库内置**：单文件零依赖，不请求任何远程词库；整句模板 + 词条替换两层，译文不会「夹生」。
 - **三道守卫**：值守卫（纯数字/日期/价格/ID 不译）、夹生守卫（模板槽像散文就放弃整条规则）、残留英文守卫（整句仍含未译英文则回退原文）。
-- **页面作用域**：`audit/src/pages.json` 声明哪些页面整页翻译、哪些只译站壳、哪些走语言路由；新增页面只改这一处。
+- **页面作用域**：`src/pages.json` 声明哪些页面整页翻译、哪些只译站壳、哪些走语言路由；新增页面只改这一处。
 - **顶部标签指示条自愈**：站点按英文宽度写死的下划线，会在译文变窄或 SPA 换页后由脚本重算（含双 rAF 与 `transitionend` 复核）。
 
 ## 开发
@@ -60,7 +61,7 @@
 零运行时依赖，只需要 Node.js ≥ 18（无 `npm install` 步骤）：
 
 ```bash
-npm run build        # 由 audit/src 生成 dist/opencode-console-zh.user.js 与 dist/extension/content.js
+npm run build        # 由 src 生成 dist/opencode-console-zh.user.js 与 dist/extension/content.js
 npm run build:package # 重新打包 dist/opencode-console-zh-extension.zip 与 manifest.json
 npm test             # 7 个测试脚本：规则校验、回归用例、规则索引、元数据、守卫、术语门禁、状态页
 npm run check        # 语法检查 + 元数据校验
@@ -69,30 +70,30 @@ npm run check        # 语法检查 + 元数据校验
 目录结构：
 
 ```text
-audit/src/        引擎（main.user.js）、词库（dict.extra.json + local.js）、增补规则（rules.extra.json）、页面清单 pages.json
-audit/scripts/    构建与测试脚本（build.js / build-all.js / test-all.js / …）
-audit/data/       CI 需要的固定数据集（词条统计、页面字符串、状态页快照）
-audit/tools/      采集与扫描工具（真机页面导出、未译清单、残留扫描）
+src/        引擎（main.user.js）、词库（dict.extra.json + local.js）、增补规则（rules.extra.json）、页面清单 pages.json
+scripts/    构建与测试脚本（build.js / build-all.js / test-all.js / …）
+data/       CI 需要的固定数据集（词条统计、页面字符串、状态页快照）
+tools/      采集与扫描工具（真机页面导出、未译清单、残留扫描）
 dist/             构建产物（已提交，CI 校验与源码同步）
 ```
 
-想加词条或规则：先读 [audit/LOCALIZATION-GUIDE.md](audit/LOCALIZATION-GUIDE.md)，词条进 `audit/src/dict.extra.json`，整句模板进 `audit/src/rules.extra.json`，然后 `npm run build && npm test`；新增页面改 `audit/src/pages.json`。提交前请确认 `dist/` 与源码一致（CI 会跑 `git diff --exit-code dist/`）。
+想加词条或规则：先读 [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md)，词条进 `src/dict.extra.json`，整句模板进 `src/rules.extra.json`，然后 `npm run build && npm test`；新增页面改 `src/pages.json`。提交前请确认 `dist/` 与源码一致（CI 会跑 `git diff --exit-code dist/`）。
 
 ## 文档
 
 | 文件 | 内容 |
 | --- | --- |
-| [CHANGELOG.md](CHANGELOG.md) | 逐版本变更记录（当前 0.2.23） |
-| [audit/ARCHITECTURE.md](audit/ARCHITECTURE.md) | 构建与运行时数据流、文件职责、新增页面层步骤 |
-| [audit/LOCALIZATION-GUIDE.md](audit/LOCALIZATION-GUIDE.md) | 术语表、页面位置、易错点 |
-| [audit/RESEARCH.md](audit/RESEARCH.md) | 同类项目对照（github-chinese 等）与取舍 |
-| [audit/VERSIONING.md](audit/VERSIONING.md) | 版本号规则与发布流程 |
-| [audit/README.md](audit/README.md) | 源码、脚本、数据与工具索引 |
+| [CHANGELOG.md](CHANGELOG.md) | 逐版本变更记录（当前 0.2.24） |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | 构建与运行时数据流、文件职责、新增页面层步骤 |
+| [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md) | 术语表、页面位置、易错点 |
+| [docs/RESEARCH.md](docs/RESEARCH.md) | 同类项目对照（github-chinese 等）与取舍 |
+| [docs/VERSIONING.md](docs/VERSIONING.md) | 版本号规则与发布流程 |
+| [docs/README.md](docs/README.md) | 源码、脚本、数据与工具索引 |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 贡献方式与词条/规则改法 |
 
 ## 版本与发布
 
-版本号规则 `0.<major>.<minor>`，小改动加 minor（见 [audit/VERSIONING.md](audit/VERSIONING.md)）。每个版本：
+版本号规则 `0.<major>.<minor>`，小改动加 minor（见 [docs/VERSIONING.md](docs/VERSIONING.md)）。每个版本：
 
 1. 改源码与词条 → `npm run build && npm test && npm run check`；
 2. 重建 `dist/` 并随源码一起提交；

@@ -1,0 +1,22 @@
+name: 请求新增翻译 / 词条修正
+description: 指出未翻译的界面、术语或错误译法
+labels: ["translation"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 页面 URL
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 原文与建议译文
+      description: 原文、当前译文、建议译文；术语请附出处
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 上下文
+      description: 截图、所在区块、是否整句或短语

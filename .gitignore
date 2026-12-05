@@ -6,7 +6,7 @@ package-lock.json
 .ai/
 
 # 构建中间产物
-audit/build/
+build/
 .tmp/
 %SystemDrive%/
 
@@ -16,10 +16,10 @@ canko2 github/
 mok-script/
 
 # 采集数据：只保留 CI 必需的最小集
-audit/data/captures/*
-!audit/data/captures/final8-*.json
-!audit/data/captures/status-page-*.html
-audit/data/catalog-*.json
+data/captures/*
+!data/captures/final8-*.json
+!data/captures/status-page-*.html
+data/catalog-*.json
 
 # 扩展 ZIP 走 Release 附件，不进 git（打包时间戳会让哈希不稳定）
 dist/*.zip
@@ -32,4 +32,3 @@ Thumbs.db
 .DS_Store
 dist/*.crx
 dist/*.pem
-*.pem

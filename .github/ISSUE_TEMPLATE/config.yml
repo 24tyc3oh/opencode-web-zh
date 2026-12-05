@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用与安装说明
+    url: https://github.com/24tyc3oh/opencode-web-zh#安装
+    about: 先读安装与覆盖范围，再决定是否提 Issue。

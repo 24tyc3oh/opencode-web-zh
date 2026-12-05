@@ -1,6 +1,6 @@
 {
   "name": "op-zh-web",
-  "version": "0.2.23",
+  "version": "0.2.24",
   "private": true,
   "description": "OpenCode 网页界面简体中文（独立版）：Tampermonkey 用户脚本与 Chromium MV3 扩展",
   "license": "AGPL-3.0",
@@ -10,14 +10,14 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "node audit/scripts/build.js",
-    "build:dict": "node audit/scripts/build-dict.js",
-    "build:package": "node audit/scripts/build-all.js",
-    "test": "node audit/scripts/test-all.js",
-    "validate": "node audit/scripts/validate-rules.js",
-    "test:metadata": "node audit/scripts/test-metadata.js",
-    "test:rules": "node audit/scripts/test-rules.js",
-    "test:rule-index": "node audit/scripts/test-rule-index.js",
-    "check": "node --check dist/opencode-console-zh.user.js && node --check dist/extension/content.js && node audit/scripts/test-metadata.js"
+    "build": "node scripts/build.js",
+    "build:dict": "node scripts/build-dict.js",
+    "build:package": "node scripts/build-all.js",
+    "test": "node test/test-all.js",
+    "validate": "node scripts/validate-rules.js",
+    "test:metadata": "node test/test-metadata.js",
+    "test:rules": "node test/test-rules.js",
+    "test:rule-index": "node test/test-rule-index.js",
+    "check": "node --check dist/opencode-console-zh.user.js && node --check dist/extension/content.js && node test/test-metadata.js"
   }
 }
