@@ -10,7 +10,7 @@
 - **Chromium MV3 扩展**：`dist/opencode-console-zh-extension.zip`
 - **Chromium MV3 扩展（.crx）**：`dist/opencode-console-zh-extension.crx`（Chrome / Edge 直接安装）
 
-不是 OpenCode 官方项目，也不是 pooneyy 原版脚本的更新版：本项目有独立的脚本名、`@namespace` 与存储键，可与原版共存；中文词库与语料源自 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh) v1.3.0（AGPL-3.0），翻译引擎为独立实现，详见 [NOTICE](NOTICE)。
+非 OpenCode 官方项目，也非 pooneyy 原版更新；词库与语料源自 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh) v1.3.0（AGPL-3.0），翻译引擎独立实现，详见 [NOTICE](NOTICE)。
 
 **当前版本 0.2.23** — 词条 5,244 条、规则 1,030 条；用户脚本 544,297 字节，SHA-256 `f1c11f767ddabd3c0307c71690270668f61de9294499212f74fa772680dcea55`。
 
@@ -99,7 +99,6 @@ dist/       构建产物（已提交，CI 校验与源码同步）
 | [CHANGELOG.md](CHANGELOG.md) | 逐版本变更记录（当前 0.2.23） |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | 构建与运行时数据流、文件职责、新增页面层步骤 |
 | [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md) | 术语表、页面位置、易错点 |
-| [docs/RESEARCH.md](docs/RESEARCH.md) | 同类项目对照（github-chinese 等）与取舍 |
 | [docs/VERSIONING.md](docs/VERSIONING.md) | 版本号规则与发布流程 |
 | [docs/README.md](docs/README.md) | 源码、脚本、数据与工具索引 |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 贡献方式与词条/规则改法 |

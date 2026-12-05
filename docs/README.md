@@ -20,7 +20,6 @@
 | --- | --- |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | 构建/运行时数据流、文件职责、新增页面层步骤 |
 | [LOCALIZATION-GUIDE.md](LOCALIZATION-GUIDE.md) | 术语表、页面位置、易错点 |
-| [RESEARCH.md](RESEARCH.md) | 同类项目对照与取舍 |
 | [VERSIONING.md](VERSIONING.md) | 版本号规则与发布流程 |
 
 ## 常用命令
