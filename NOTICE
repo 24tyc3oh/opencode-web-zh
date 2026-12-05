@@ -1,12 +1,9 @@
-opencode-web-zh  —  OpenCode 网页界面简体中文（独立版）
+opencode-web-zh  —  OpenCode 网页界面简体中文
 Copyright (C) 2026 opencode-web-zh contributors
 
-本项目的翻译引擎为独立实现；中文词库与规则基线取自
-pooneyy/opencode-console-zh v1.3.0 的 `local.js`（Copyright (C) 2026 pooneyy，AGPL-3.0）：
+翻译引擎为独立实现；中文词库与规则基线取自 pooneyy/opencode-console-zh v1.3.0 的 local.js
+（Copyright (C) 2026 pooneyy，AGPL-3.0）：
 https://github.com/pooneyy/opencode-console-zh
 
 本项目与 OpenCode 官方无隶属关系，不包含其源代码或素材。
 OpenCode 等名称与商标归其权利人所有。
-
-本仓库内不含第三方项目 github-chinese（GPL-3.0）的任何文件。
-

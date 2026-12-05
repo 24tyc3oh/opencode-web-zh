@@ -2,7 +2,7 @@
   "name": "op-zh-web",
   "version": "0.2.23",
   "private": true,
-  "description": "OpenCode 网页界面简体中文（独立版）：Tampermonkey 用户脚本与 Chromium MV3 扩展",
+  "description": "OpenCode 网页界面简体中文：Tampermonkey 用户脚本与 Chromium MV3 扩展",
   "license": "AGPL-3.0",
   "author": "op-zh-web contributors",
   "type": "commonjs",
