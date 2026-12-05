@@ -1,0 +1,1920 @@
+{
+  "$comment": "术语表（唯一数据源）：由 audit/LOCALIZATION-GUIDE.md 的“统一译法/不要用”两列生成。zh 是首选译法，also 是允许的语境变体，keep 表示保留原文，forbid 是明确禁止的译法。改术语只改本文件或 guide，然后运行 node audit/scripts/check-terms.js --update-baseline 收缩基线。",
+  "terms": [
+    {
+      "en": "Activity",
+      "zh": "动态",
+      "forbid": [
+        "活动"
+      ],
+      "note": "旧版页面名；官方新版用“活动”，不要混用",
+      "ctx": "导航/页面"
+    },
+    {
+      "en": "Go",
+      "zh": "Go",
+      "forbid": [
+        "去",
+        "围棋"
+      ],
+      "note": "产品名不译",
+      "ctx": "产品名/导航"
+    },
+    {
+      "en": "Models",
+      "zh": "模型",
+      "note": "模型名/ID 仍保留英文",
+      "ctx": "导航/页面标题"
+    },
+    {
+      "en": "Providers",
+      "zh": "提供商",
+      "forbid": [
+        "服务商"
+      ],
+      "note": "旧版统一“提供商”；官方新版用“服务商”",
+      "ctx": "导航/页面"
+    },
+    {
+      "en": "Controls",
+      "zh": "控制",
+      "forbid": [
+        "管控",
+        "控件"
+      ],
+      "note": "页面名，不是 UI 控件",
+      "ctx": "导航/页面"
+    },
+    {
+      "en": "Settings",
+      "zh": "设置",
+      "forbid": [
+        "设定"
+      ],
+      "ctx": "导航/页面"
+    },
+    {
+      "en": "General",
+      "zh": "常规",
+      "forbid": [
+        "通用"
+      ],
+      "note": "模型分类里的 General 可用“通用”",
+      "ctx": "设置标签"
+    },
+    {
+      "en": "Members",
+      "zh": "成员",
+      "forbid": [
+        "用户"
+      ],
+      "ctx": "设置标签"
+    },
+    {
+      "en": "Service accounts",
+      "zh": "服务账号",
+      "forbid": [
+        "服务帐户"
+      ],
+      "ctx": "设置标签"
+    },
+    {
+      "en": "Billing",
+      "zh": "账单",
+      "forbid": [
+        "计费"
+      ],
+      "ctx": "设置标签/页面"
+    },
+    {
+      "en": "Security",
+      "zh": "安全",
+      "forbid": [
+        "安全性"
+      ],
+      "ctx": "设置标签"
+    },
+    {
+      "en": "Privacy",
+      "zh": "隐私",
+      "forbid": [
+        "私隐"
+      ],
+      "ctx": "设置标签"
+    },
+    {
+      "en": "Account",
+      "zh": "账户",
+      "forbid": [
+        "账号"
+      ],
+      "note": "登录凭据语境才用“账号”",
+      "ctx": "设置/页面"
+    },
+    {
+      "en": "Profile",
+      "zh": "个人资料",
+      "forbid": [
+        "配置文件"
+      ],
+      "ctx": "账户页"
+    },
+    {
+      "en": "Usage",
+      "zh": "用量",
+      "forbid": [
+        "使用量"
+      ],
+      "ctx": "动态/用量页"
+    },
+    {
+      "en": "Leaderboard",
+      "zh": "排行榜",
+      "ctx": "动态页"
+    },
+    {
+      "en": "Audit",
+      "zh": "审计",
+      "forbid": [
+        "审核"
+      ],
+      "ctx": "动态页"
+    },
+    {
+      "en": "Logs",
+      "zh": "日志",
+      "forbid": [
+        "记录"
+      ],
+      "ctx": "动态页"
+    },
+    {
+      "en": "Changelog",
+      "zh": "更新日志",
+      "forbid": [
+        "变更日志"
+      ],
+      "ctx": "菜单/页面"
+    },
+    {
+      "en": "What's new",
+      "zh": "新功能",
+      "forbid": [
+        "新内容"
+      ],
+      "ctx": "更新日志"
+    },
+    {
+      "en": "Read more",
+      "zh": "阅读更多",
+      "forbid": [
+        "了解更多"
+      ],
+      "note": "`Learn more` 才用“了解更多”",
+      "ctx": "更新日志/提示"
+    },
+    {
+      "en": "Dismiss",
+      "zh": "忽略",
+      "forbid": [
+        "关闭"
+      ],
+      "note": "不是关闭弹窗",
+      "ctx": "提示条"
+    },
+    {
+      "en": "System status",
+      "zh": "系统状态",
+      "forbid": [
+        "系统情况"
+      ],
+      "ctx": "状态菜单"
+    },
+    {
+      "en": "Performance degraded",
+      "zh": "性能下降",
+      "forbid": [
+        "性能退化"
+      ],
+      "ctx": "状态菜单"
+    },
+    {
+      "en": "Workspace",
+      "zh": "工作区",
+      "forbid": [
+        "团队"
+      ],
+      "note": "旧版统一“工作区”；官方新版用“团队”",
+      "ctx": "全站"
+    },
+    {
+      "en": "Workspace name",
+      "zh": "工作区名称",
+      "forbid": [
+        "团队名称"
+      ],
+      "ctx": "设置"
+    },
+    {
+      "en": "Personal",
+      "zh": "个人",
+      "note": "这是 UI 分区，不是工作区名",
+      "ctx": "设置分区标题"
+    },
+    {
+      "en": "Personal (workspace name)",
+      "zh": "保留原文",
+      "forbid": [
+        "个人"
+      ],
+      "note": "用户数据，必须与名称输入框一致",
+      "ctx": "团队切换器/菜单/名称输入框"
+    },
+    {
+      "en": "Create new workspace...",
+      "zh": "新建工作区…",
+      "forbid": [
+        "创建工作区..."
+      ],
+      "note": "中文省略号",
+      "ctx": "团队菜单"
+    },
+    {
+      "en": "Create workspace",
+      "zh": "创建工作区",
+      "forbid": [
+        "新建工作区"
+      ],
+      "note": "创建资源用“创建”",
+      "ctx": "按钮"
+    },
+    {
+      "en": "Switch workspace",
+      "zh": "切换工作区",
+      "forbid": [
+        "切换团队"
+      ],
+      "note": "只译前缀，工作区名保留；当前线上原文是 `Switch workspace: Personal`",
+      "ctx": "顶部团队切换器 `title`"
+    },
+    {
+      "en": "Switch team",
+      "zh": "切换团队",
+      "forbid": [],
+      "note": "产品已把 Team 改称“工作区”（build-dict 的 normalizeOfficial 把 团队→工作区）；裸键 Switch team 落词库时用“切换工作区”",
+      "ctx": "其他团队切换语境",
+      "also": [
+        "切换工作区"
+      ]
+    },
+    {
+      "en": "Owner",
+      "zh": "所有者",
+      "forbid": [
+        "拥有者"
+      ],
+      "ctx": "角色"
+    },
+    {
+      "en": "Admin",
+      "zh": "管理员",
+      "forbid": [
+        "管理者"
+      ],
+      "ctx": "角色"
+    },
+    {
+      "en": "Invite",
+      "zh": "邀请",
+      "forbid": [
+        "邀请加入"
+      ],
+      "note": "按钮简洁",
+      "ctx": "成员页"
+    },
+    {
+      "en": "Join",
+      "zh": "加入",
+      "forbid": [
+        "参加"
+      ],
+      "ctx": "成员/工作区"
+    },
+    {
+      "en": "Leave",
+      "zh": "离开",
+      "forbid": [
+        "退出"
+      ],
+      "note": "退出登录才用“退出”",
+      "ctx": "工作区"
+    },
+    {
+      "en": "Credits",
+      "zh": "额度",
+      "forbid": [
+        "积分",
+        "点数"
+      ],
+      "note": "项目统一“额度”",
+      "ctx": "账单/Go"
+    },
+    {
+      "en": "Credit",
+      "zh": "额度",
+      "forbid": [
+        "信用"
+      ],
+      "note": "现金余额才用“余额”",
+      "ctx": "账单"
+    },
+    {
+      "en": "Balance",
+      "zh": "余额",
+      "forbid": [
+        "额度"
+      ],
+      "ctx": "账单/Go"
+    },
+    {
+      "en": "Available credits",
+      "zh": "可用额度",
+      "forbid": [
+        "可用余额"
+      ],
+      "ctx": "账单"
+    },
+    {
+      "en": "Add credits",
+      "zh": "充值额度",
+      "forbid": [
+        "添加额度"
+      ],
+      "note": "动作是“充值”",
+      "ctx": "账单按钮"
+    },
+    {
+      "en": "One-time credits",
+      "zh": "一次性额度",
+      "forbid": [
+        "一次性积分"
+      ],
+      "ctx": "账单"
+    },
+    {
+      "en": "Auto top-up",
+      "zh": "自动充值",
+      "forbid": [
+        "自动续费"
+      ],
+      "note": "续费是 subscription renew",
+      "ctx": "账单"
+    },
+    {
+      "en": "Top up",
+      "zh": "充值",
+      "forbid": [
+        "充值额度"
+      ],
+      "note": "动词",
+      "ctx": "账单"
+    },
+    {
+      "en": "Pay as you go",
+      "zh": "按量付费",
+      "forbid": [
+        "随用随付"
+      ],
+      "ctx": "账单/Go"
+    },
+    {
+      "en": "Flat-rate",
+      "zh": "固定费率",
+      "forbid": [
+        "包月"
+      ],
+      "ctx": "Go Teams"
+    },
+    {
+      "en": "Spend limit",
+      "zh": "消费上限",
+      "forbid": [
+        "支出限制"
+      ],
+      "note": "邀请框里的 Spend limit 也用“消费上限”",
+      "ctx": "成员/策略"
+    },
+    {
+      "en": "Budget",
+      "zh": "预算",
+      "forbid": [
+        "预算额度"
+      ],
+      "ctx": "控制/Go"
+    },
+    {
+      "en": "Limit",
+      "zh": "限额",
+      "also": [
+        "上限"
+      ],
+      "forbid": [
+        "限制"
+      ],
+      "note": "配额用“限额”；最大值用“上限”",
+      "ctx": "Go/策略"
+    },
+    {
+      "en": "Subscription",
+      "zh": "订阅",
+      "forbid": [
+        "订购"
+      ],
+      "ctx": "Go/账单"
+    },
+    {
+      "en": "Renew",
+      "zh": "续订",
+      "forbid": [
+        "续费"
+      ],
+      "note": "自动续订",
+      "ctx": "Go/账单"
+    },
+    {
+      "en": "Invoice",
+      "zh": "发票",
+      "forbid": [
+        "账单"
+      ],
+      "note": "`Billing` 才是账单",
+      "ctx": "账单"
+    },
+    {
+      "en": "Receipt",
+      "zh": "收据",
+      "forbid": [
+        "发票"
+      ],
+      "ctx": "账单"
+    },
+    {
+      "en": "Payment method",
+      "zh": "支付方式",
+      "forbid": [
+        "付款方式"
+      ],
+      "note": "旧版统一“支付方式”",
+      "ctx": "账单"
+    },
+    {
+      "en": "Card",
+      "zh": "银行卡",
+      "forbid": [
+        "卡片"
+      ],
+      "ctx": "账单"
+    },
+    {
+      "en": "Add card",
+      "zh": "添加银行卡",
+      "forbid": [
+        "添加 银行卡"
+      ],
+      "note": "去掉模板产生的空格",
+      "ctx": "账单按钮"
+    },
+    {
+      "en": "Add card & buy",
+      "zh": "添加银行卡并购买",
+      "forbid": [
+        "添加银行卡和购买"
+      ],
+      "ctx": "账单按钮"
+    },
+    {
+      "en": "Processing fee",
+      "zh": "手续费",
+      "forbid": [
+        "处理费"
+      ],
+      "ctx": "账单"
+    },
+    {
+      "en": "Before tax",
+      "zh": "不含税",
+      "forbid": [
+        "税前"
+      ],
+      "ctx": "账单"
+    },
+    {
+      "en": "Tax ID",
+      "zh": "税号",
+      "forbid": [
+        "税务 ID"
+      ],
+      "ctx": "账单详情"
+    },
+    {
+      "en": "Tax",
+      "zh": "税费",
+      "forbid": [
+        "税"
+      ],
+      "ctx": "账单"
+    },
+    {
+      "en": "Refund",
+      "zh": "退款",
+      "forbid": [
+        "退还"
+      ],
+      "ctx": "账单"
+    },
+    {
+      "en": "Upgrade",
+      "zh": "升级",
+      "forbid": [
+        "提升"
+      ],
+      "ctx": "Go/套餐"
+    },
+    {
+      "en": "Downgrade",
+      "zh": "降级",
+      "forbid": [
+        "降低"
+      ],
+      "ctx": "Go/套餐"
+    },
+    {
+      "en": "Trial",
+      "zh": "试用",
+      "forbid": [
+        "体验"
+      ],
+      "ctx": "套餐"
+    },
+    {
+      "en": "Free",
+      "zh": "免费",
+      "forbid": [
+        "自由"
+      ],
+      "ctx": "模型/套餐"
+    },
+    {
+      "en": "Paid",
+      "zh": "付费",
+      "forbid": [
+        "已付"
+      ],
+      "ctx": "模型/套餐；账单状态用“已支付”",
+      "also": [
+        "已支付"
+      ]
+    },
+    {
+      "en": "Model",
+      "zh": "模型",
+      "forbid": [
+        "型号"
+      ],
+      "ctx": "模型页/表头"
+    },
+    {
+      "en": "Model ID",
+      "zh": "模型 ID",
+      "forbid": [
+        "模型编号"
+      ],
+      "note": "ID 保留",
+      "ctx": "模型页"
+    },
+    {
+      "en": "Provider",
+      "zh": "提供商",
+      "forbid": [
+        "提供者"
+      ],
+      "ctx": "提供商页"
+    },
+    {
+      "en": "Model vendor",
+      "zh": "模型提供商",
+      "forbid": [
+        "模型厂商"
+      ],
+      "ctx": "模型页"
+    },
+    {
+      "en": "Context",
+      "zh": "上下文",
+      "forbid": [
+        "语境"
+      ],
+      "ctx": "模型能力"
+    },
+    {
+      "en": "Context size",
+      "zh": "上下文大小",
+      "forbid": [
+        "上下文长度"
+      ],
+      "ctx": "模型"
+    },
+    {
+      "en": "Input",
+      "zh": "输入",
+      "forbid": [
+        "输入量"
+      ],
+      "ctx": "价格表"
+    },
+    {
+      "en": "Output",
+      "zh": "输出",
+      "forbid": [
+        "输出量"
+      ],
+      "ctx": "价格表"
+    },
+    {
+      "en": "Cache read",
+      "zh": "缓存读取",
+      "forbid": [
+        "缓存读"
+      ],
+      "ctx": "价格表"
+    },
+    {
+      "en": "Cache write",
+      "zh": "缓存写入",
+      "forbid": [
+        "缓存写"
+      ],
+      "ctx": "价格表"
+    },
+    {
+      "en": "Price per 1M tokens",
+      "zh": "每 100 万 Token 的价格",
+      "forbid": [
+        "每百万令牌价格"
+      ],
+      "note": "Token 保留",
+      "ctx": "模型页"
+    },
+    {
+      "en": "Per 1M tokens",
+      "zh": "每 100 万 Token",
+      "forbid": [
+        "每百万令牌"
+      ],
+      "ctx": "模型页"
+    },
+    {
+      "en": "Enabled",
+      "zh": "已启用",
+      "forbid": [
+        "启用"
+      ],
+      "note": "状态",
+      "ctx": "模型/开关"
+    },
+    {
+      "en": "Disabled",
+      "zh": "已禁用",
+      "forbid": [
+        "禁用"
+      ],
+      "note": "凭据/账号用“已停用”",
+      "ctx": "模型/开关"
+    },
+    {
+      "en": "Reserved",
+      "zh": "已预留",
+      "ctx": "模型筛选"
+    },
+    {
+      "en": "Capabilities",
+      "zh": "功能",
+      "forbid": [],
+      "ctx": "模型表头；裸键落词库用“能力”",
+      "also": [
+        "能力"
+      ]
+    },
+    {
+      "en": "Chat",
+      "zh": "对话",
+      "forbid": [
+        "聊天"
+      ],
+      "ctx": "模型分类"
+    },
+    {
+      "en": "Images",
+      "zh": "图像",
+      "forbid": [
+        "图片"
+      ],
+      "ctx": "模型分类"
+    },
+    {
+      "en": "Voice",
+      "zh": "语音",
+      "forbid": [
+        "声音"
+      ],
+      "ctx": "模型分类"
+    },
+    {
+      "en": "Decisions",
+      "zh": "决策",
+      "forbid": [
+        "决定"
+      ],
+      "ctx": "模型分类"
+    },
+    {
+      "en": "Reasoning",
+      "zh": "推理",
+      "ctx": "模型能力"
+    },
+    {
+      "en": "Tool use",
+      "zh": "工具调用",
+      "forbid": [
+        "工具使用"
+      ],
+      "ctx": "模型能力"
+    },
+    {
+      "en": "Vision",
+      "zh": "视觉",
+      "forbid": [
+        "视觉能力"
+      ],
+      "ctx": "模型能力"
+    },
+    {
+      "en": "Embeddings",
+      "zh": "嵌入",
+      "forbid": [
+        "向量"
+      ],
+      "ctx": "模型能力"
+    },
+    {
+      "en": "Fine-tuning",
+      "zh": "微调",
+      "forbid": [
+        "微调训练"
+      ],
+      "ctx": "模型能力"
+    },
+    {
+      "en": "Requests",
+      "zh": "请求",
+      "forbid": [
+        "请求数"
+      ],
+      "note": "计数时加量词",
+      "ctx": "用量/日志"
+    },
+    {
+      "en": "Tokens",
+      "zh": "Token",
+      "forbid": [
+        "令牌"
+      ],
+      "note": "认证语境才用“令牌”",
+      "ctx": "用量/价格"
+    },
+    {
+      "en": "Cost",
+      "zh": "成本",
+      "forbid": [
+        "费用"
+      ],
+      "ctx": "用量"
+    },
+    {
+      "en": "Spend",
+      "zh": "支出",
+      "also": [
+        "花费"
+      ],
+      "forbid": [
+        "消费"
+      ],
+      "note": "名词“支出”，动词“花费”",
+      "ctx": "用量"
+    },
+    {
+      "en": "Forecast",
+      "zh": "预计",
+      "forbid": [
+        "预测"
+      ],
+      "ctx": "用量"
+    },
+    {
+      "en": "Average",
+      "zh": "平均",
+      "forbid": [
+        "平均值"
+      ],
+      "ctx": "排行榜"
+    },
+    {
+      "en": "Total",
+      "zh": "总计",
+      "forbid": [],
+      "ctx": "用量；表格合计列用“合计”",
+      "also": [
+        "合计"
+      ]
+    },
+    {
+      "en": "Today",
+      "zh": "今天",
+      "forbid": [
+        "今日"
+      ],
+      "ctx": "日期筛选"
+    },
+    {
+      "en": "This week",
+      "zh": "本周",
+      "forbid": [
+        "这周"
+      ],
+      "ctx": "日期筛选"
+    },
+    {
+      "en": "This month",
+      "zh": "本月",
+      "forbid": [
+        "这个月"
+      ],
+      "ctx": "日期筛选"
+    },
+    {
+      "en": "Last 7 days",
+      "zh": "最近 7 天",
+      "forbid": [
+        "过去 7 天"
+      ],
+      "ctx": "日期筛选"
+    },
+    {
+      "en": "Last 30 days",
+      "zh": "最近 30 天",
+      "forbid": [
+        "过去 30 天"
+      ],
+      "ctx": "日期筛选"
+    },
+    {
+      "en": "Last 6 months",
+      "zh": "近 6 个月",
+      "forbid": [
+        "过去 6 个月"
+      ],
+      "ctx": "日期筛选"
+    },
+    {
+      "en": "All time",
+      "zh": "全部时间",
+      "forbid": [
+        "所有时间"
+      ],
+      "ctx": "日期筛选"
+    },
+    {
+      "en": "UTC",
+      "zh": "UTC",
+      "forbid": [
+        "协调世界时"
+      ],
+      "note": "保留缩写",
+      "ctx": "日期/用量"
+    },
+    {
+      "en": "Days in UTC",
+      "zh": "按 UTC 计算的天数",
+      "forbid": [
+        "UTC 中的天数"
+      ],
+      "ctx": "日期选择器"
+    },
+    {
+      "en": "Selected",
+      "zh": "已选择",
+      "forbid": [
+        "选择"
+      ],
+      "ctx": "日期选择器"
+    },
+    {
+      "en": "No usage",
+      "zh": "暂无用量",
+      "forbid": [
+        "没有用量"
+      ],
+      "ctx": "空状态"
+    },
+    {
+      "en": "No requests",
+      "zh": "暂无请求",
+      "forbid": [],
+      "ctx": "空状态",
+      "also": [
+        "无请求"
+      ]
+    },
+    {
+      "en": "No data",
+      "zh": "暂无数据",
+      "forbid": [
+        "没有数据"
+      ],
+      "ctx": "空状态"
+    },
+    {
+      "en": "Model usage",
+      "zh": "模型使用情况",
+      "forbid": [
+        "模型用量"
+      ],
+      "ctx": "用量页"
+    },
+    {
+      "en": "User usage",
+      "zh": "用户使用情况",
+      "forbid": [
+        "用户用量"
+      ],
+      "ctx": "用量页"
+    },
+    {
+      "en": "Most active members",
+      "zh": "最活跃成员",
+      "forbid": [
+        "最活跃的用户"
+      ],
+      "ctx": "排行榜"
+    },
+    {
+      "en": "Rank",
+      "zh": "排名",
+      "forbid": [
+        "名次"
+      ],
+      "ctx": "排行榜"
+    },
+    {
+      "en": "Change",
+      "zh": "更改",
+      "forbid": [
+        "变更"
+      ],
+      "ctx": "审计"
+    },
+    {
+      "en": "Changed by",
+      "zh": "更改人",
+      "forbid": [
+        "修改人"
+      ],
+      "ctx": "审计"
+    },
+    {
+      "en": "Created by",
+      "zh": "创建者",
+      "forbid": [
+        "创建人"
+      ],
+      "ctx": "审计"
+    },
+    {
+      "en": "Resource",
+      "zh": "资源",
+      "forbid": [
+        "资源对象"
+      ],
+      "ctx": "审计/预留"
+    },
+    {
+      "en": "Action",
+      "zh": "操作",
+      "forbid": [
+        "动作"
+      ],
+      "ctx": "审计"
+    },
+    {
+      "en": "Time",
+      "zh": "时间",
+      "forbid": [
+        "时刻"
+      ],
+      "ctx": "审计"
+    },
+    {
+      "en": "Reservation",
+      "zh": "预留",
+      "forbid": [
+        "预订"
+      ],
+      "ctx": "控制"
+    },
+    {
+      "en": "Policy",
+      "zh": "策略",
+      "forbid": [
+        "政策"
+      ],
+      "ctx": "控制"
+    },
+    {
+      "en": "Rule",
+      "zh": "规则",
+      "forbid": [
+        "条例"
+      ],
+      "ctx": "控制"
+    },
+    {
+      "en": "Target",
+      "zh": "目标",
+      "forbid": [
+        "对象"
+      ],
+      "ctx": "策略/预留"
+    },
+    {
+      "en": "Scope",
+      "zh": "范围",
+      "forbid": [
+        "作用域"
+      ],
+      "ctx": "权限/策略"
+    },
+    {
+      "en": "Monthly workspace budget",
+      "zh": "每月工作区预算",
+      "forbid": [
+        "工作区月度预算"
+      ],
+      "ctx": "控制模板"
+    },
+    {
+      "en": "Monthly member budget",
+      "zh": "每月成员预算",
+      "forbid": [
+        "成员月度预算"
+      ],
+      "ctx": "控制模板"
+    },
+    {
+      "en": "Monthly service account budget",
+      "zh": "每月服务账号预算",
+      "forbid": [
+        "服务账号月度预算"
+      ],
+      "ctx": "控制模板"
+    },
+    {
+      "en": "Per-service-account budget",
+      "zh": "每月单服务账号预算",
+      "forbid": [
+        "每个服务账号预算"
+      ],
+      "ctx": "控制模板"
+    },
+    {
+      "en": "Provider reservation",
+      "zh": "提供商预留",
+      "forbid": [
+        "提供商预订"
+      ],
+      "ctx": "控制模板"
+    },
+    {
+      "en": "Model reservation",
+      "zh": "模型预留",
+      "forbid": [
+        "模型预订"
+      ],
+      "ctx": "控制模板"
+    },
+    {
+      "en": "Control template",
+      "zh": "控制模板",
+      "forbid": [
+        "管控模板"
+      ],
+      "ctx": "控制页"
+    },
+    {
+      "en": "Allow",
+      "zh": "允许",
+      "forbid": [
+        "准许"
+      ],
+      "ctx": "策略"
+    },
+    {
+      "en": "Block",
+      "zh": "阻止",
+      "forbid": [
+        "禁止"
+      ],
+      "ctx": "策略"
+    },
+    {
+      "en": "Restrict",
+      "zh": "限制",
+      "forbid": [
+        "约束"
+      ],
+      "ctx": "策略"
+    },
+    {
+      "en": "Everyone",
+      "zh": "所有人",
+      "forbid": [
+        "每个人"
+      ],
+      "ctx": "策略"
+    },
+    {
+      "en": "Everyone except",
+      "zh": "除…以外的所有人",
+      "forbid": [
+        "除了…所有人"
+      ],
+      "ctx": "策略"
+    },
+    {
+      "en": "Tag",
+      "zh": "标签",
+      "forbid": [
+        "标记"
+      ],
+      "ctx": "成员/策略"
+    },
+    {
+      "en": "Member tag",
+      "zh": "成员标签",
+      "forbid": [
+        "成员标记"
+      ],
+      "ctx": "策略"
+    },
+    {
+      "en": "Name",
+      "zh": "名称",
+      "forbid": [
+        "名字"
+      ],
+      "ctx": "表单"
+    },
+    {
+      "en": "Display name",
+      "zh": "显示名称",
+      "forbid": [
+        "展示名称"
+      ],
+      "ctx": "账户"
+    },
+    {
+      "en": "Email",
+      "zh": "电子邮箱",
+      "forbid": [
+        "邮箱地址"
+      ],
+      "note": "正文可用“邮箱”",
+      "ctx": "表单"
+    },
+    {
+      "en": "Password",
+      "zh": "密码",
+      "forbid": [
+        "口令"
+      ],
+      "ctx": "账户"
+    },
+    {
+      "en": "Change password",
+      "zh": "修改密码",
+      "forbid": [
+        "更改密码"
+      ],
+      "ctx": "账户"
+    },
+    {
+      "en": "Avatar",
+      "zh": "头像",
+      "forbid": [
+        "个人图片"
+      ],
+      "ctx": "账户"
+    },
+    {
+      "en": "Appearance",
+      "zh": "外观",
+      "forbid": [
+        "显示"
+      ],
+      "ctx": "账户"
+    },
+    {
+      "en": "Color scheme",
+      "zh": "配色方案",
+      "forbid": [
+        "颜色主题"
+      ],
+      "ctx": "账户"
+    },
+    {
+      "en": "Theme",
+      "zh": "主题",
+      "forbid": [
+        "主题模式"
+      ],
+      "ctx": "菜单"
+    },
+    {
+      "en": "System",
+      "zh": "跟随系统",
+      "forbid": [],
+      "note": "主题选项译“跟随系统”，状态/来源里的 System 译“系统”；裸键落词库用“系统”",
+      "ctx": "主题选项",
+      "also": [
+        "系统"
+      ]
+    },
+    {
+      "en": "Light",
+      "zh": "浅色",
+      "forbid": [
+        "亮色"
+      ],
+      "ctx": "主题"
+    },
+    {
+      "en": "Dark",
+      "zh": "深色",
+      "forbid": [
+        "暗色"
+      ],
+      "ctx": "主题"
+    },
+    {
+      "en": "API key",
+      "zh": "API 密钥",
+      "forbid": [
+        "API 钥匙"
+      ],
+      "note": "API 保留",
+      "ctx": "安全/账户"
+    },
+    {
+      "en": "Token (auth)",
+      "zh": "令牌",
+      "note": "访问令牌、身份令牌、SCIM 令牌",
+      "ctx": "安全/SCIM"
+    },
+    {
+      "en": "Access token",
+      "zh": "访问令牌",
+      "forbid": [
+        "访问 Token"
+      ],
+      "ctx": "安全"
+    },
+    {
+      "en": "Identity token",
+      "zh": "身份令牌",
+      "forbid": [
+        "身份 Token"
+      ],
+      "ctx": "安全"
+    },
+    {
+      "en": "Token exchange",
+      "zh": "令牌交换",
+      "forbid": [
+        "Token 交换"
+      ],
+      "ctx": "安全"
+    },
+    {
+      "en": "SSO",
+      "zh": "SSO",
+      "forbid": [
+        "单点登录"
+      ],
+      "note": "首次出现可写“单点登录（SSO）”",
+      "ctx": "安全"
+    },
+    {
+      "en": "SSO connection",
+      "zh": "SSO 连接",
+      "forbid": [
+        "单点登录连接"
+      ],
+      "ctx": "安全"
+    },
+    {
+      "en": "Directory sync",
+      "zh": "目录同步",
+      "forbid": [
+        "目录同步"
+      ],
+      "ctx": "安全"
+    },
+    {
+      "en": "Identity provider",
+      "zh": "身份提供商",
+      "forbid": [
+        "身份提供者"
+      ],
+      "ctx": "安全"
+    },
+    {
+      "en": "Role",
+      "zh": "角色",
+      "forbid": [
+        "权限"
+      ],
+      "ctx": "成员"
+    },
+    {
+      "en": "Permissions",
+      "zh": "权限",
+      "forbid": [
+        "许可"
+      ],
+      "ctx": "API 密钥"
+    },
+    {
+      "en": "Read-only",
+      "zh": "只读",
+      "forbid": [
+        "只读权限"
+      ],
+      "ctx": "API 密钥"
+    },
+    {
+      "en": "Full access",
+      "zh": "完全访问",
+      "forbid": [
+        "全部权限"
+      ],
+      "ctx": "API 密钥"
+    },
+    {
+      "en": "Custom",
+      "zh": "自定义",
+      "forbid": [
+        "定制"
+      ],
+      "ctx": "API 密钥/筛选"
+    },
+    {
+      "en": "Expiry",
+      "zh": "有效期",
+      "forbid": [
+        "过期时间"
+      ],
+      "ctx": "API 密钥"
+    },
+    {
+      "en": "Expires",
+      "zh": "到期",
+      "forbid": [
+        "过期"
+      ],
+      "ctx": "API 密钥；标签位用“到期时间”",
+      "also": [
+        "到期时间"
+      ]
+    },
+    {
+      "en": "Never expires",
+      "zh": "永不过期",
+      "forbid": [
+        "从不过期"
+      ],
+      "ctx": "API 密钥"
+    },
+    {
+      "en": "Last used",
+      "zh": "最近使用",
+      "forbid": [
+        "最后使用"
+      ],
+      "ctx": "API 密钥"
+    },
+    {
+      "en": "Revoke",
+      "zh": "撤销",
+      "forbid": [
+        "吊销"
+      ],
+      "ctx": "API 密钥/SCIM"
+    },
+    {
+      "en": "Service account",
+      "zh": "服务账号",
+      "forbid": [
+        "服务帐户"
+      ],
+      "ctx": "设置"
+    },
+    {
+      "en": "Workload",
+      "zh": "工作负载",
+      "forbid": [
+        "工作负荷"
+      ],
+      "ctx": "服务账号"
+    },
+    {
+      "en": "OIDC issuer",
+      "zh": "OIDC 签发方",
+      "forbid": [
+        "OIDC 发行方"
+      ],
+      "ctx": "服务账号"
+    },
+    {
+      "en": "Search",
+      "zh": "搜索",
+      "forbid": [
+        "查找"
+      ],
+      "ctx": "全局"
+    },
+    {
+      "en": "Filter",
+      "zh": "筛选",
+      "forbid": [
+        "过滤"
+      ],
+      "ctx": "列表"
+    },
+    {
+      "en": "Sort",
+      "zh": "排序",
+      "forbid": [
+        "排列"
+      ],
+      "ctx": "列表"
+    },
+    {
+      "en": "View",
+      "zh": "视图",
+      "forbid": [
+        "查看"
+      ],
+      "note": "名词按钮",
+      "ctx": "成员页按钮"
+    },
+    {
+      "en": "View details",
+      "zh": "查看详情",
+      "forbid": [
+        "视图详情"
+      ],
+      "note": "动词短语",
+      "ctx": "链接"
+    },
+    {
+      "en": "Details",
+      "zh": "详情",
+      "forbid": [
+        "详细"
+      ],
+      "ctx": "抽屉/页面"
+    },
+    {
+      "en": "Show",
+      "zh": "显示",
+      "forbid": [
+        "展示"
+      ],
+      "ctx": "通用"
+    },
+    {
+      "en": "Hide",
+      "zh": "隐藏",
+      "forbid": [
+        "收起"
+      ],
+      "ctx": "通用"
+    },
+    {
+      "en": "Copy",
+      "zh": "复制",
+      "forbid": [
+        "拷贝"
+      ],
+      "ctx": "通用"
+    },
+    {
+      "en": "Copied",
+      "zh": "已复制",
+      "forbid": [
+        "复制成功"
+      ],
+      "ctx": "通用"
+    },
+    {
+      "en": "Download",
+      "zh": "下载",
+      "forbid": [
+        "下传"
+      ],
+      "ctx": "通用"
+    },
+    {
+      "en": "Upload",
+      "zh": "上传",
+      "forbid": [
+        "上载"
+      ],
+      "ctx": "通用"
+    },
+    {
+      "en": "Continue",
+      "zh": "继续",
+      "forbid": [
+        "下一步"
+      ],
+      "ctx": "向导"
+    },
+    {
+      "en": "Back",
+      "zh": "返回",
+      "forbid": [
+        "后退"
+      ],
+      "ctx": "向导"
+    },
+    {
+      "en": "Next",
+      "zh": "下一步",
+      "forbid": [
+        "继续"
+      ],
+      "ctx": "向导"
+    },
+    {
+      "en": "Previous",
+      "zh": "上一步",
+      "forbid": [
+        "前一步"
+      ],
+      "ctx": "向导"
+    },
+    {
+      "en": "Done",
+      "zh": "完成",
+      "forbid": [
+        "完成"
+      ],
+      "ctx": "向导"
+    },
+    {
+      "en": "Finish",
+      "zh": "完成",
+      "forbid": [
+        "结束"
+      ],
+      "ctx": "向导"
+    },
+    {
+      "en": "Skip",
+      "zh": "跳过",
+      "forbid": [
+        "略过"
+      ],
+      "ctx": "向导"
+    },
+    {
+      "en": "Retry",
+      "zh": "重试",
+      "forbid": [
+        "再试"
+      ],
+      "ctx": "错误"
+    },
+    {
+      "en": "Refresh",
+      "zh": "刷新",
+      "forbid": [
+        "重新加载"
+      ],
+      "ctx": "列表"
+    },
+    {
+      "en": "Loading...",
+      "zh": "正在加载…",
+      "forbid": [],
+      "note": "整句文案用中文省略号“正在加载…”，裸键落词库用“加载中...”",
+      "ctx": "通用",
+      "also": [
+        "加载中..."
+      ]
+    },
+    {
+      "en": "No results",
+      "zh": "无结果",
+      "forbid": [
+        "没有结果"
+      ],
+      "note": "简洁",
+      "ctx": "搜索"
+    },
+    {
+      "en": "Select",
+      "zh": "选择",
+      "forbid": [
+        "选取"
+      ],
+      "ctx": "表单"
+    },
+    {
+      "en": "All",
+      "zh": "全部",
+      "forbid": [
+        "所有"
+      ],
+      "ctx": "筛选"
+    },
+    {
+      "en": "Any",
+      "zh": "任意",
+      "forbid": [
+        "任何"
+      ],
+      "ctx": "筛选"
+    },
+    {
+      "en": "Default",
+      "zh": "默认",
+      "forbid": [
+        "缺省"
+      ],
+      "ctx": "设置"
+    },
+    {
+      "en": "Recommended",
+      "zh": "推荐",
+      "forbid": [
+        "建议"
+      ],
+      "ctx": "设置"
+    },
+    {
+      "en": "Advanced",
+      "zh": "高级",
+      "forbid": [
+        "进阶"
+      ],
+      "ctx": "设置"
+    },
+    {
+      "en": "Basic",
+      "zh": "基础",
+      "forbid": [
+        "基本"
+      ],
+      "ctx": "设置"
+    },
+    {
+      "en": "Summary",
+      "zh": "摘要",
+      "forbid": [
+        "概要"
+      ],
+      "ctx": "页面"
+    },
+    {
+      "en": "Description",
+      "zh": "描述",
+      "forbid": [
+        "说明"
+      ],
+      "ctx": "表单"
+    },
+    {
+      "en": "Documentation",
+      "zh": "文档",
+      "forbid": [
+        "文档资料"
+      ],
+      "ctx": "链接"
+    },
+    {
+      "en": "Support",
+      "zh": "支持",
+      "forbid": [
+        "技术支持"
+      ],
+      "ctx": "菜单"
+    },
+    {
+      "en": "Open Console",
+      "zh": "打开控制台",
+      "forbid": [
+        "打开 Console",
+        "打开控制台台"
+      ],
+      "note": "营销页导航按钮；Console 全站译“控制台”（OpenCode Console→OpenCode 控制台）",
+      "ctx": "营销页导航"
+    },
+    {
+      "en": "Console docs",
+      "zh": "控制台文档",
+      "forbid": [
+        "Console 文档"
+      ],
+      "note": "页脚链接；不要中英混排",
+      "ctx": "营销页页脚"
+    },
+    {
+      "en": "Console home",
+      "zh": "控制台首页",
+      "forbid": [
+        "Console 首页"
+      ],
+      "note": "logo 链接的 aria-label",
+      "ctx": "营销页导航"
+    },
+    {
+      "en": "Contact support",
+      "zh": "联系支持团队",
+      "forbid": [
+        "联系客服"
+      ],
+      "ctx": "菜单/账户"
+    },
+    {
+      "en": "Help",
+      "zh": "帮助",
+      "forbid": [
+        "援助"
+      ],
+      "ctx": "菜单"
+    },
+    {
+      "en": "Status",
+      "zh": "状态",
+      "forbid": [
+        "情况"
+      ],
+      "ctx": "表格"
+    },
+    {
+      "en": "Active",
+      "zh": "活跃",
+      "forbid": [
+        "活动"
+      ],
+      "ctx": "成员/密钥"
+    },
+    {
+      "en": "Inactive",
+      "zh": "未激活",
+      "forbid": [
+        "不活跃"
+      ],
+      "ctx": "成员/密钥"
+    },
+    {
+      "en": "Pending",
+      "zh": "待处理",
+      "also": [
+        "待验证"
+      ],
+      "forbid": [
+        "待定"
+      ],
+      "note": "按语境",
+      "ctx": "邀请/域名"
+    },
+    {
+      "en": "Failed",
+      "zh": "失败",
+      "forbid": [
+        "已失败"
+      ],
+      "note": "简洁",
+      "ctx": "状态"
+    },
+    {
+      "en": "Succeeded",
+      "zh": "成功",
+      "forbid": [
+        "已成功"
+      ],
+      "note": "简洁",
+      "ctx": "状态"
+    },
+    {
+      "en": "Unknown",
+      "zh": "未知",
+      "forbid": [
+        "不清楚"
+      ],
+      "ctx": "状态"
+    },
+    {
+      "en": "Never",
+      "zh": "从未",
+      "also": [
+        "永不过期",
+        "从未使用"
+      ],
+      "forbid": [
+        "从不"
+      ],
+      "note": "按语境",
+      "ctx": "状态"
+    },
+    {
+      "en": "Always",
+      "zh": "始终",
+      "forbid": [
+        "总是"
+      ],
+      "ctx": "设置"
+    },
+    {
+      "en": "None",
+      "zh": "无",
+      "forbid": [
+        "没有"
+      ],
+      "ctx": "字段"
+    },
+    {
+      "en": "Optional",
+      "zh": "可选",
+      "forbid": [
+        "可选的"
+      ],
+      "ctx": "表单"
+    },
+    {
+      "en": "Required",
+      "zh": "必需",
+      "forbid": [
+        "必需的"
+      ],
+      "ctx": "表单"
+    },
+    {
+      "en": "Open in new tab",
+      "zh": "在新标签页中打开",
+      "forbid": [
+        "新标签页打开"
+      ],
+      "note": "括号内",
+      "ctx": "菜单后缀"
+    },
+    {
+      "en": "Toggle",
+      "zh": "切换",
+      "forbid": [
+        "开关"
+      ],
+      "note": "动词",
+      "ctx": "快捷键说明"
+    },
+    {
+      "en": "Shortcuts",
+      "zh": "快捷键",
+      "forbid": [
+        "快捷方式"
+      ],
+      "note": "键盘快捷键",
+      "ctx": "账单抽屉"
+    },
+    {
+      "en": "Close",
+      "zh": "关闭",
+      "forbid": [
+        "关掉"
+      ],
+      "ctx": "通用"
+    }
+  ]
+}

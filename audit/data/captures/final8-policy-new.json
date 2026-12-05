@@ -1,0 +1,572 @@
+{
+  "summary": {
+    "name": "final8-policy-new",
+    "url": "https://opencode.ai/console/org_EXAMPLE/policies/new",
+    "title": "添加策略 | 控制",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 20,
+      "afterText": 21,
+      "beforeAttrs": 14,
+      "untranslated": 0,
+      "untranslatedAttrs": 0,
+      "hidden": 1
+    },
+    "untranslated": [],
+    "untranslatedAttrs": [],
+    "beforeTitle": "Add policy | Controls"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/policies/new",
+    "title": "Add policy | Controls",
+    "lang": "en",
+    "text": "Personal\n·\nControls\nAdd policy\nMembers tagged with …\n0\nApplies to 0 of 1 member\nBudget\nExtensions\nModels\nProviders\nTools\nTarget\nMembers tagged with\nAdd tag\n\nNo member tags yet. Tag members first\n\nAdd a tag to see who this applies to.\n\nCancel\nSave",
+    "nodes": [
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "Personal"
+      },
+      {
+        "text": "·",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "·"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<nav<div<header<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Add policy",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "Add policy"
+      },
+      {
+        "text": "Members tagged with",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H1",
+        "path": "h1<div<header<div<main",
+        "context": "Members tagged with …"
+      },
+      {
+        "text": "…",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<h1<div<header<div",
+        "context": "Members tagged with …"
+      },
+      {
+        "text": "0",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<div<span<div",
+        "context": "0"
+      },
+      {
+        "text": "Budget",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "Budget"
+      },
+      {
+        "text": "Extensions",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "Extensions"
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "text": "Tools",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "Tools"
+      },
+      {
+        "text": "Target",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<section<div<div<div",
+        "context": "Target"
+      },
+      {
+        "text": "Members tagged with",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#dropdownmenu-cl-10-trigger<div<section<div",
+        "context": "Members tagged with"
+      },
+      {
+        "text": "Add tag",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-12-trigger<div<div",
+        "context": "Add tag"
+      },
+      {
+        "text": "No member tags yet.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<div",
+        "context": "No member tags yet. Tag members first"
+      },
+      {
+        "text": "Tag members first",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<span<p<div<section",
+        "context": "Tag members first"
+      },
+      {
+        "text": "Add a tag to see who this applies to.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div#policy-consequence<footer<div<main",
+        "context": "Add a tag to see who this applies to."
+      },
+      {
+        "text": "Cancel",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<div<footer<div<main",
+        "context": "Cancel"
+      },
+      {
+        "text": "Save",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div<footer",
+        "context": "Save"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "Applies to 0 of 1 member",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<div<span<div",
+        "context": "Applies to 0 of 1 member"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "aria-label",
+        "value": "Policy Builder",
+        "tag": "MAIN",
+        "visible": true,
+        "path": "main<div<div<div<div#app",
+        "context": "Personal · Controls Add policy Members tagged with … 0 Applies to 0 of 1 member Budget Extensions Models Providers Tools Target Members tagged with Add tag No member tags yet. Tag members first Add a tag to see who this "
+      },
+      {
+        "attr": "aria-label",
+        "value": "Breadcrumb",
+        "tag": "NAV",
+        "visible": true,
+        "path": "nav<div<header<div<main",
+        "context": "Personal · Controls Add policy Members tagged with …"
+      },
+      {
+        "attr": "title",
+        "value": "Personal",
+        "tag": "SPAN",
+        "visible": true,
+        "path": "span<nav<div<header<div",
+        "context": "Personal · Controls Add policy"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Show member preview",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<header",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Add a rule",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div<div<div<main<div",
+        "context": "Budget Extensions Models Providers Tools Target Members tagged with Add tag No member tags yet. Tag members first"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Budget",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "Budget"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Extensions",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "Extensions"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Model access",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "Models"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Providers",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Tools",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "Tools"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Target",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<div<div<div",
+        "context": "Target Members tagged with Add tag No member tags yet. Tag members first"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Audience",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-10-trigger<div<section<div<div",
+        "context": "Members tagged with Add tag No member tags yet. Tag members first"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Add tag",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-12-trigger<div<div<section<div",
+        "context": "Add tag"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Notifications alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/policies/new",
+    "title": "添加策略 | 控制",
+    "lang": "zh-CN",
+    "text": "个人\n·\n控制\n添加策略\n已标记以下标签的成员 …\n0\n适用于 0 / 1 位成员\n预算\n扩展\n模型\n提供商\n工具\n目标\n已标记以下标签的成员\n添加标签\n\n暂无成员标签。 请先标记成员\n\n添加标签以查看适用对象。\n\n取消\n保存\n中",
+    "nodes": [
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "个人"
+      },
+      {
+        "text": "·",
+        "en": "·",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "·"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "A",
+        "path": "a<nav<div<header<div",
+        "context": "控制"
+      },
+      {
+        "text": "添加策略",
+        "en": "Add policy",
+        "zh": "添加策略",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "添加策略"
+      },
+      {
+        "text": "已标记以下标签的成员",
+        "en": "Members tagged with",
+        "zh": "已标记以下标签的成员",
+        "translated": true,
+        "tag": "H1",
+        "path": "h1<div<header<div<main",
+        "context": "已标记以下标签的成员 …"
+      },
+      {
+        "text": "…",
+        "en": "…",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<h1<div<header<div",
+        "context": "已标记以下标签的成员 …"
+      },
+      {
+        "text": "0",
+        "en": "0",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<div<span<div",
+        "context": "0"
+      },
+      {
+        "text": "预算",
+        "en": "Budget",
+        "zh": "预算",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "预算"
+      },
+      {
+        "text": "扩展",
+        "en": "Extensions",
+        "zh": "扩展",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "扩展"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "提供商"
+      },
+      {
+        "text": "工具",
+        "en": "Tools",
+        "zh": "工具",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "工具"
+      },
+      {
+        "text": "目标",
+        "en": "Target",
+        "zh": "目标",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<section<div<div<div",
+        "context": "目标"
+      },
+      {
+        "text": "已标记以下标签的成员",
+        "en": "Members tagged with",
+        "zh": "已标记以下标签的成员",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button#dropdownmenu-cl-10-trigger<div<section<div",
+        "context": "已标记以下标签的成员"
+      },
+      {
+        "text": "添加标签",
+        "en": "Add tag",
+        "zh": "添加标签",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-12-trigger<div<div",
+        "context": "添加标签"
+      },
+      {
+        "text": "暂无成员标签。",
+        "en": "No member tags yet. ",
+        "zh": "暂无成员标签。 ",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<p<div<section<div",
+        "context": "暂无成员标签。 请先标记成员"
+      },
+      {
+        "text": "请先标记成员",
+        "en": "Tag members first",
+        "zh": "请先标记成员",
+        "translated": true,
+        "tag": "A",
+        "path": "a<span<p<div<section",
+        "context": "请先标记成员"
+      },
+      {
+        "text": "添加标签以查看适用对象。",
+        "en": "Add a tag to see who this applies to.",
+        "zh": "添加标签以查看适用对象。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div#policy-consequence<footer<div<main",
+        "context": "添加标签以查看适用对象。"
+      },
+      {
+        "text": "取消",
+        "en": "Cancel",
+        "zh": "取消",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<footer<div<main",
+        "context": "取消"
+      },
+      {
+        "text": "保存",
+        "en": "Save",
+        "zh": "保存",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<footer",
+        "context": "保存"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "适用于 0 / 1 位成员",
+        "en": "Applies to 0 of 1 member",
+        "zh": "适用于 0 / 1 位成员",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<div<span<div",
+        "context": "适用于 0 / 1 位成员"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "个人 · 控制 添加策略 已标记以下标签的成员 … 0 适用于 0 / 1 位成员 预算 扩展 模型 提供商 工具 目标 已标记以下标签的成员 添加标签 暂无成员标签。 请先标记成员 添加标签以查看适用对象。 取消 保存 中"
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

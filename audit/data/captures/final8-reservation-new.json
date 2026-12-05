@@ -1,0 +1,396 @@
+{
+  "summary": {
+    "name": "final8-reservation-new",
+    "url": "https://opencode.ai/console/org_EXAMPLE/reservations/new",
+    "title": "添加预留 | 控制",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 14,
+      "afterText": 15,
+      "beforeAttrs": 8,
+      "untranslated": 0,
+      "untranslatedAttrs": 0,
+      "hidden": 0
+    },
+    "untranslated": [],
+    "untranslatedAttrs": [],
+    "beforeTitle": "Add reservation | Controls"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/reservations/new",
+    "title": "Add reservation | Controls",
+    "lang": "en",
+    "text": "Personal\n·\nControls\nAdd reservation\n… is reserved for …\nReserve\nProvider\nChoose a provider\nReserved for\nAdd members or service accounts\n\nChoose the provider to reserve.\n\nCancel\nSave",
+    "nodes": [
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "Personal"
+      },
+      {
+        "text": "·",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "·"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<nav<div<header<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Add reservation",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "Add reservation"
+      },
+      {
+        "text": "…",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<h1<div<header<div",
+        "context": "… is reserved for …"
+      },
+      {
+        "text": "is reserved for",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H1",
+        "path": "h1<div<header<div<main",
+        "context": "… is reserved for …"
+      },
+      {
+        "text": "Reserve",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<section<div<div<div",
+        "context": "Reserve"
+      },
+      {
+        "text": "Provider",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#dropdownmenu-cl-5-trigger<div<section<div",
+        "context": "Provider"
+      },
+      {
+        "text": "Choose a provider",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#dropdownmenu-cl-7-trigger<div<section<div",
+        "context": "Choose a provider"
+      },
+      {
+        "text": "Reserved for",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<section<div<div<div",
+        "context": "Reserved for"
+      },
+      {
+        "text": "Add members or service accounts",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div<section<div",
+        "context": "Add members or service accounts"
+      },
+      {
+        "text": "Choose the provider to reserve.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div#reservation-consequence<footer<div<main",
+        "context": "Choose the provider to reserve."
+      },
+      {
+        "text": "Cancel",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<div<footer<div<main",
+        "context": "Cancel"
+      },
+      {
+        "text": "Save",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div<footer",
+        "context": "Save"
+      }
+    ],
+    "hidden": [],
+    "attrs": [
+      {
+        "attr": "aria-label",
+        "value": "Reservation Builder",
+        "tag": "MAIN",
+        "visible": true,
+        "path": "main<div<div<div<div#app",
+        "context": "Personal · Controls Add reservation … is reserved for … Reserve Provider Choose a provider Reserved for Add members or service accounts Choose the provider to reserve. Cancel Save"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Breadcrumb",
+        "tag": "NAV",
+        "visible": true,
+        "path": "nav<div<header<div<main",
+        "context": "Personal · Controls Add reservation … is reserved for …"
+      },
+      {
+        "attr": "title",
+        "value": "Personal",
+        "tag": "SPAN",
+        "visible": true,
+        "path": "span<nav<div<header<div",
+        "context": "Personal · Controls Add reservation"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Reserve",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<div<div<div",
+        "context": "Reserve Provider Choose a provider Reserved for Add members or service accounts"
+      },
+      {
+        "attr": "aria-label",
+        "value": "What to reserve",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-5-trigger<div<section<div<div",
+        "context": "Provider Choose a provider"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Provider",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-7-trigger<div<section<div<div",
+        "context": "Provider Choose a provider"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Reserved for",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<div<div<div",
+        "context": "Reserve Provider Choose a provider Reserved for Add members or service accounts"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Notifications alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/reservations/new",
+    "title": "添加预留 | 控制",
+    "lang": "zh-CN",
+    "text": "个人\n·\n控制\n添加预留\n… 预留给 …\n预留\n提供商\n选择提供商\n预留对象\n添加成员或服务账号\n\n选择要预留的提供商。\n\n取消\n保存\n中",
+    "nodes": [
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "个人"
+      },
+      {
+        "text": "·",
+        "en": "·",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "·"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "A",
+        "path": "a<nav<div<header<div",
+        "context": "控制"
+      },
+      {
+        "text": "添加预留",
+        "en": "Add reservation",
+        "zh": "添加预留",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<nav<div<header<div",
+        "context": "添加预留"
+      },
+      {
+        "text": "…",
+        "en": "…",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<h1<div<header<div",
+        "context": "… 预留给 …"
+      },
+      {
+        "text": "预留给",
+        "en": " is reserved for ",
+        "zh": " 预留给 ",
+        "translated": true,
+        "tag": "H1",
+        "path": "h1<div<header<div<main",
+        "context": "… 预留给 …"
+      },
+      {
+        "text": "预留",
+        "en": "Reserve",
+        "zh": "预留",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<section<div<div<div",
+        "context": "预留"
+      },
+      {
+        "text": "提供商",
+        "en": "Provider",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button#dropdownmenu-cl-5-trigger<div<section<div",
+        "context": "提供商"
+      },
+      {
+        "text": "选择提供商",
+        "en": "Choose a provider",
+        "zh": "选择提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button#dropdownmenu-cl-7-trigger<div<section<div",
+        "context": "选择提供商"
+      },
+      {
+        "text": "预留对象",
+        "en": "Reserved for",
+        "zh": "预留对象",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<section<div<div<div",
+        "context": "预留对象"
+      },
+      {
+        "text": "添加成员或服务账号",
+        "en": "Add members or service accounts",
+        "zh": "添加成员或服务账号",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<div<section<div",
+        "context": "添加成员或服务账号"
+      },
+      {
+        "text": "选择要预留的提供商。",
+        "en": "Choose the provider to reserve.",
+        "zh": "选择要预留的提供商。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div#reservation-consequence<footer<div<main",
+        "context": "选择要预留的提供商。"
+      },
+      {
+        "text": "取消",
+        "en": "Cancel",
+        "zh": "取消",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<footer<div<main",
+        "context": "取消"
+      },
+      {
+        "text": "保存",
+        "en": "Save",
+        "zh": "保存",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<footer",
+        "context": "保存"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [],
+    "attrs": [
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "个人 · 控制 添加预留 … 预留给 … 预留 提供商 选择提供商 预留对象 添加成员或服务账号 选择要预留的提供商。 取消 保存 中"
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

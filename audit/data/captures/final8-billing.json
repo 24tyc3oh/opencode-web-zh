@@ -1,0 +1,1026 @@
+{
+  "summary": {
+    "name": "final8-billing",
+    "url": "https://opencode.ai/console/org_EXAMPLE/settings/billing",
+    "title": "账单 | OpenCode 控制台",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 36,
+      "afterText": 46,
+      "beforeAttrs": 16,
+      "untranslated": 1,
+      "untranslatedAttrs": 2,
+      "hidden": 2
+    },
+    "untranslated": [
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      }
+    ],
+    "untranslatedAttrs": [
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      }
+    ],
+    "beforeTitle": "Billing | OpenCode Console"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/settings/billing",
+    "title": "Billing | OpenCode Console",
+    "lang": "en",
+    "text": "P\nPersonal\nBilling\nCtrl K\nK\nActivity\nGo\nModels\nProviders\nControls\nSettings\nPay for Go with WeChat Pay\n\nWhat’s new\n\nPay for Go with WeChat Pay\n\nSubscribe to Go with WeChat Pay and it renews automatically each month.\n\nRead more\nDismiss\nGeneral\nMembers\nService accounts\nBilling\nSecurity\nPrivacy\nAccount\nBilling\n\nManage credits, payment methods and invoices.\n\nCredits\n\nOne-time credits\n\nAuto-recharge\n\nAvailable credits\n\nCredits available for managed inference usage.\n\nPayment\n\nPayment methods\n\nAdd a payment method to use for billing.\n\nAdd\n\nInvoice details\n\nInvoices",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "Billing"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-6-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Settings",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Settings"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "What’s new",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "What’s new"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#cl-9-title<div<div<div[role=group]<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "Subscribe to Go with WeChat Pay and it renews automatically each month."
+      },
+      {
+        "text": "Read more",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Read more"
+      },
+      {
+        "text": "Dismiss",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Dismiss"
+      },
+      {
+        "text": "General",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "General"
+      },
+      {
+        "text": "Members",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Members"
+      },
+      {
+        "text": "Service accounts",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Service accounts"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Billing"
+      },
+      {
+        "text": "Security",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Security"
+      },
+      {
+        "text": "Privacy",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Privacy"
+      },
+      {
+        "text": "Account",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Account"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "Billing"
+      },
+      {
+        "text": "Manage credits, payment methods and invoices.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Manage credits, payment methods and invoices."
+      },
+      {
+        "text": "Credits",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#credits",
+        "context": "Credits"
+      },
+      {
+        "text": "One-time credits",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "One-time credits"
+      },
+      {
+        "text": "Auto-recharge",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "Auto-recharge"
+      },
+      {
+        "text": "Available credits",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "Available credits"
+      },
+      {
+        "text": "Credits available for managed inference usage.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "Credits available for managed inference usage."
+      },
+      {
+        "text": "Payment",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#payment-methods",
+        "context": "Payment"
+      },
+      {
+        "text": "Payment methods",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section#payment-methods",
+        "context": "Payment methods"
+      },
+      {
+        "text": "Add a payment method to use for billing.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section#payment-methods",
+        "context": "Add a payment method to use for billing."
+      },
+      {
+        "text": "Add",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "Add"
+      },
+      {
+        "text": "Invoice details",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#invoice-details",
+        "context": "Invoice details"
+      },
+      {
+        "text": "Invoices",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#invoices",
+        "context": "Invoices"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "Workspace",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#settings-nav-cl-13<div[role=group]<nav<div<div",
+        "context": "Workspace"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#settings-nav-cl-14<div[role=group]<nav<div<div",
+        "context": "Personal"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "Switch workspace: Personal",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-1-trigger<div<div<nav<div",
+        "context": "P Personal"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Open billing drawer",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<span[role=none]<div<div<nav",
+        "context": "Billing"
+      },
+      {
+        "attr": "title",
+        "value": "Search console (Ctrl K)",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search console",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "What's new",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<div<div",
+        "context": "Pay for Go with WeChat Pay What’s new Pay for Go with WeChat Pay Subscribe to Go with WeChat Pay and it renews automatically each month. Read more Dismiss"
+      },
+      {
+        "attr": "placeholder",
+        "value": "Search",
+        "tag": "INPUT",
+        "visible": true,
+        "path": "input[role=combobox]<label<div<aside<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search settings",
+        "tag": "INPUT",
+        "visible": true,
+        "path": "input[role=combobox]<label<div<aside<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Clear search",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button<label<div<aside<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Settings",
+        "tag": "NAV",
+        "visible": true,
+        "path": "nav<div<div<aside<div",
+        "context": "General Members Service accounts Billing Security Privacy Account"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Credits",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section#credits<div<div<div<div",
+        "context": "Credits One-time credits Auto-recharge Available credits Credits available for managed inference usage. Payment Payment methods Add a payment method to use for billing. Add Invoice details Invoices"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Payment",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section#payment-methods<div<div<div<div",
+        "context": "Credits One-time credits Auto-recharge Available credits Credits available for managed inference usage. Payment Payment methods Add a payment method to use for billing. Add Invoice details Invoices"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Invoice details",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section#invoice-details<div<div<div<div",
+        "context": "Credits One-time credits Auto-recharge Available credits Credits available for managed inference usage. Payment Payment methods Add a payment method to use for billing. Add Invoice details Invoices"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Invoices",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section#invoices<div<div<div<div",
+        "context": "Credits One-time credits Auto-recharge Available credits Credits available for managed inference usage. Payment Payment methods Add a payment method to use for billing. Add Invoice details Invoices"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Notifications alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/settings/billing",
+    "title": "账单 | OpenCode 控制台",
+    "lang": "zh-CN",
+    "text": "P\n个人\n充值额度\nCtrl K\nK\n动态\nGo\n模型\n提供商\n控制\n设置\n使用微信支付开通 Go\n\n新功能\n\n使用微信支付开通 Go\n\n使用微信支付订阅 Go，每月自动续订。\n\n阅读更多\n忽略\n常规\n成员\n服务账号\n账单\n安全\n隐私\n账户\n账单\n\n管理额度、支付方式和账单。\n\n额度\n\n一次性额度\n\n添加额度前需要先添加支付方式。\n\n添加支付方式\n\n自动充值\n\n添加此规则前需要先添加支付方式。\n\n添加支付方式\n\n可用额度\n\n可用于受管推理用量的额度。\n\n$0.00\n\n付款\n\n支付方式\n\n添加用于账单扣费的支付方式。\n\n添加\n账单详情\n\n暂无账单详情\n\n添加公司名称、地址和税号，以便显示在您的发票上。\n\n添加详情\n发票\n\n暂无账单\n\n发票和收据会显示在这里。\n\n中",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "充值额度",
+        "en": "Add credits",
+        "zh": "充值额度",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "充值额度"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-6-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "提供商"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "控制"
+      },
+      {
+        "text": "设置",
+        "en": "Settings",
+        "zh": "设置",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "设置"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "新功能",
+        "en": "What’s new",
+        "zh": "新功能",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "新功能"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "P",
+        "path": "p#cl-9-title<div<div<div[role=group]<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "使用微信支付订阅 Go，每月自动续订。",
+        "en": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "zh": "使用微信支付订阅 Go，每月自动续订。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "使用微信支付订阅 Go，每月自动续订。"
+      },
+      {
+        "text": "阅读更多",
+        "en": "Read more",
+        "zh": "阅读更多",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "阅读更多"
+      },
+      {
+        "text": "忽略",
+        "en": "Dismiss",
+        "zh": "忽略",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "忽略"
+      },
+      {
+        "text": "常规",
+        "en": "General",
+        "zh": "常规",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "常规"
+      },
+      {
+        "text": "成员",
+        "en": "Members",
+        "zh": "成员",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "成员"
+      },
+      {
+        "text": "服务账号",
+        "en": "Service accounts",
+        "zh": "服务账号",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "服务账号"
+      },
+      {
+        "text": "账单",
+        "en": "Billing",
+        "zh": "账单",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "账单"
+      },
+      {
+        "text": "安全",
+        "en": "Security",
+        "zh": "安全",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "安全"
+      },
+      {
+        "text": "隐私",
+        "en": "Privacy",
+        "zh": "隐私",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "隐私"
+      },
+      {
+        "text": "账户",
+        "en": "Account",
+        "zh": "账户",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "账户"
+      },
+      {
+        "text": "账单",
+        "en": "Billing",
+        "zh": "账单",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "账单"
+      },
+      {
+        "text": "管理额度、支付方式和账单。",
+        "en": "Manage credits, payment methods and invoices.",
+        "zh": "管理额度、支付方式和账单。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "管理额度、支付方式和账单。"
+      },
+      {
+        "text": "额度",
+        "en": "Credits",
+        "zh": "额度",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#credits",
+        "context": "额度"
+      },
+      {
+        "text": "一次性额度",
+        "en": "One-time credits",
+        "zh": "一次性额度",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "一次性额度"
+      },
+      {
+        "text": "添加额度前需要先添加支付方式。",
+        "en": "Add a payment method before you can add credits.",
+        "zh": "添加额度前需要先添加支付方式。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "添加额度前需要先添加支付方式。"
+      },
+      {
+        "text": "添加支付方式",
+        "en": "Add payment method",
+        "zh": "添加支付方式",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "添加支付方式"
+      },
+      {
+        "text": "自动充值",
+        "en": "Auto-recharge",
+        "zh": "自动充值",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "自动充值"
+      },
+      {
+        "text": "添加此规则前需要先添加支付方式。",
+        "en": "Add a payment method before you can add this rule.",
+        "zh": "添加此规则前需要先添加支付方式。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "添加此规则前需要先添加支付方式。"
+      },
+      {
+        "text": "可用额度",
+        "en": "Available credits",
+        "zh": "可用额度",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "可用额度"
+      },
+      {
+        "text": "可用于受管推理用量的额度。",
+        "en": "Credits available for managed inference usage.",
+        "zh": "可用于受管推理用量的额度。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "可用于受管推理用量的额度。"
+      },
+      {
+        "text": "$0.00",
+        "en": "$0.00",
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section#credits",
+        "context": "$0.00"
+      },
+      {
+        "text": "付款",
+        "en": "Payment",
+        "zh": "付款",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#payment-methods",
+        "context": "付款"
+      },
+      {
+        "text": "支付方式",
+        "en": "Payment methods",
+        "zh": "支付方式",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#payment-methods",
+        "context": "支付方式"
+      },
+      {
+        "text": "添加用于账单扣费的支付方式。",
+        "en": "Add a payment method to use for billing.",
+        "zh": "添加用于账单扣费的支付方式。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#payment-methods",
+        "context": "添加用于账单扣费的支付方式。"
+      },
+      {
+        "text": "添加",
+        "en": "Add",
+        "zh": "添加",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "添加"
+      },
+      {
+        "text": "账单详情",
+        "en": "Invoice details",
+        "zh": "账单详情",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#invoice-details",
+        "context": "账单详情"
+      },
+      {
+        "text": "暂无账单详情",
+        "en": "No invoice details yet",
+        "zh": "暂无账单详情",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "暂无账单详情"
+      },
+      {
+        "text": "添加公司名称、地址和税号，以便显示在您的发票上。",
+        "en": "Add a company name, address, and tax ID to show on your invoices.",
+        "zh": "添加公司名称、地址和税号，以便显示在您的发票上。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "添加公司名称、地址和税号，以便显示在您的发票上。"
+      },
+      {
+        "text": "添加详情",
+        "en": "Add details",
+        "zh": "添加详情",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "添加详情"
+      },
+      {
+        "text": "发票",
+        "en": "Invoices",
+        "zh": "发票",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#invoices",
+        "context": "发票"
+      },
+      {
+        "text": "暂无账单",
+        "en": "No invoices yet",
+        "zh": "暂无账单",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#invoices",
+        "context": "暂无账单"
+      },
+      {
+        "text": "发票和收据会显示在这里。",
+        "en": "Invoices and receipts appear here.",
+        "zh": "发票和收据会显示在这里。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section#invoices",
+        "context": "发票和收据会显示在这里。"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "工作区",
+        "en": "Workspace",
+        "zh": "工作区",
+        "translated": true,
+        "tag": "P",
+        "path": "p#settings-nav-cl-13<div[role=group]<nav<div<div",
+        "context": "工作区"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "P",
+        "path": "p#settings-nav-cl-14<div[role=group]<nav<div<div",
+        "context": "个人"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "搜索控制台（Ctrl K）",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "充值额度 Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "P 个人 充值额度 Ctrl K K 动态 Go 模型 提供商 控制 设置 使用微信支付开通 Go 新功能 使用微信支付开通 Go 使用微信支付订阅 Go，每月自动续订。 阅读更多 忽略 常规 成员 服务账号 账单 安全 隐私 账户 账单 管理额度、支付方式和账单。 额度 一次性额度 添加额度前需要先添加支付方式。 添加支付方式 自动充值 添加此规则前需要先添加支付方式。 添加支付方式 可用额度 可用于受管推理用量的额度。 $0.00 "
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

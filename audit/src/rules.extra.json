@@ -1,0 +1,642 @@
+[
+  [
+    "^((?=[A-Za-z .\\-]*[A-Z])[\\w.\\- ]*\\d[\\w.\\- ]*) enabled$",
+    "$1 已启用",
+    {
+      "preserve": true
+    }
+  ],
+  [
+    "^((?=[A-Za-z .\\-]*[A-Z])[\\w.\\- ]*\\d[\\w.\\- ]*) disabled$",
+    "$1 已禁用",
+    {
+      "preserve": true
+    }
+  ],
+  [
+    "^Other models: (\\$[\\d,.]+) \\(([\\d.]+)%\\)\\.$",
+    "其他模型：$1（$2%）。"
+  ],
+  [
+    "^(.+): (\\$[\\d,.]+) \\(([\\d.]+)%\\)\\.$",
+    "$1：$2（$3%）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for January ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 1 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for February ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 2 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for March ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 3 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for April ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 4 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for May ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 5 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for June ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 6 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for July ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 7 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for August ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 8 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for September ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 9 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for October ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 10 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for November ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 11 月）。"
+  ],
+  [
+    "^Example usage totals (\\$[\\d,.]+) for December ([12][0-9]{3})\\.$",
+    "示例用量合计 $1（$2 年 12 月）。"
+  ],
+  [
+    "^Showing ([\\d,.]+)\\s*/\\s*([\\d,.]+) models$",
+    "显示 $1 / $2 个模型"
+  ],
+  [
+    "^Showing ([\\d,.]+) of ([\\d,.]+) models$",
+    "显示 $1 / $2 个模型"
+  ],
+  [
+    "^View more$",
+    "查看更多"
+  ],
+  [
+    "^(?<p0>[\\d,]+) more$",
+    "还有 $<p0> 个"
+  ],
+  [
+    "^Showing ([\\d,]+)$",
+    "显示 $1 条"
+  ],
+  [
+    "^Other models$",
+    "其他模型"
+  ],
+  [
+    "^Looking for a monthly subscription\\?$",
+    "想找按月订阅？"
+  ],
+  [
+    "^The models above are priced per token\\. For a low-cost fixed monthly subscription, try OpenCode Go\\.$",
+    "上表模型按 token 计价。想要低价的固定月费订阅，可试试 OpenCode Go。"
+  ],
+  [
+    "^(?<p0>Updated|Created) (?<p1>Provider|Member|Workspace) (?<p2>[^:]+): (?<p3>.+?) and (?<p4>\\d+) more, by (?<p5>[^,]+), (?<p6>[A-Z][a-z]{2} \\d{1,2}), (?<p7>\\d{1,2}:\\d{2})$",
+    "$<p0>$<p1> $<p2>：$<p3> 等 $<p4> 项，由 $<p5>，$<p6> $<p7>"
+  ],
+  [
+    "^(?<p0>Updated|Created) (?<p1>Provider|Member|Workspace) (?<p2>[^:]+): (?<p3>.+), by (?<p5>[^,]+), (?<p6>[A-Z][a-z]{2} \\d{1,2}), (?<p7>\\d{1,2}:\\d{2})$",
+    "$<p0>$<p1> $<p2>：$<p3>，由 $<p5>，$<p6> $<p7>"
+  ],
+  [
+    "^Updated ((?:Today|Yesterday|\\d{4}-\\d{2}-\\d{2}|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}(?:, \\d{4})?))$",
+    "更新于 $1"
+  ],
+  [
+    "^Updated (.+)$",
+    "更新了 $1"
+  ],
+  [
+    "^Created ((?:Today|Yesterday|\\d{4}-\\d{2}-\\d{2}|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}(?:, \\d{4})?))$",
+    "创建于 $1"
+  ],
+  [
+    "^Created (.+)$",
+    "创建了 $1"
+  ],
+  [
+    "^Search console \\((.+)\\)$",
+    "搜索控制台（$1）"
+  ],
+  [
+    "^Switch team: (.+)$",
+    "切换团队：$1",
+    {
+      "preserve": true
+    }
+  ],
+  [
+    "^Switch workspace: (.+)$",
+    "切换工作区：$1",
+    {
+      "preserve": true
+    }
+  ],
+  [
+    "^Expires (.+)$",
+    "有效期至 $1"
+  ],
+  [
+    "^Signed in as (.+)$",
+    "已登录为 $1"
+  ],
+  [
+    "^Recorded since (.+)\\.$",
+    "自 $1 起记录。"
+  ],
+  [
+    "^This is your only workspace, and your account needs one\\.$",
+    "这是你唯一的工作区，而你的账户需要至少一个工作区。"
+  ],
+  [
+    "^Create another workspace, then come back to delete this one\\.$",
+    "请先创建另一个工作区，再回来删除此工作区。"
+  ],
+  [
+    "^Subscribe to Go with WeChat Pay and it renews automatically each month\\.$",
+    "使用微信支付订阅 Go，每月自动续订。"
+  ],
+  [
+    "^Pay for Go with WeChat Pay$",
+    "使用微信支付开通 Go"
+  ],
+  [
+    "^Live web search for agents\\. \\$0\\.01 per successful search, paid from your balance and counted toward spend limits\\.$",
+    "为智能体提供实时网页搜索。每次成功搜索 $0.01，从余额中扣除，并计入消费上限。"
+  ],
+  [
+    "^Manage the Console from OpenCode\\. Members see their own usage and spend limits; owners and admins also manage providers and models and review members’ usage\\.$",
+    "在 OpenCode 中管理控制台。成员可查看自己的用量和消费上限；所有者和管理员还可以管理提供商和模型，并查看成员用量。"
+  ],
+  [
+    "^([\\d,.]+) users?$",
+    "$1 位用户"
+  ],
+  [
+    "^([\\d,.]+) members?$",
+    "$1 位成员"
+  ],
+  [
+    "^([\\d,.]+) requests?$",
+    "$1 次请求"
+  ],
+  [
+    "^([\\d,.]+) tokens?$",
+    "$1 个 Token"
+  ],
+  [
+    "^([\\d,.]+) models?$",
+    "$1 个模型"
+  ],
+  [
+    "^([\\d,.]+) providers?$",
+    "$1 个提供商"
+  ],
+  [
+    "^([\\d,.]+) workspaces?$",
+    "$1 个工作区"
+  ],
+  [
+    "^([\\d,.]+) days? ago$",
+    "$1 天前"
+  ],
+  [
+    "^([\\d,.]+) hours? ago$",
+    "$1 小时前"
+  ],
+  [
+    "^([\\d,.]+) minutes? ago$",
+    "$1 分钟前"
+  ],
+  [
+    "^([\\d,.]+) seconds? ago$",
+    "$1 秒前"
+  ],
+  [
+    "^in ([\\d,.]+) days?$",
+    "$1 天后"
+  ],
+  [
+    "^in ([\\d,.]+) hours?$",
+    "$1 小时后"
+  ],
+  [
+    "^in ([\\d,.]+) minutes?$",
+    "$1 分钟后"
+  ],
+  [
+    "^([\\d,.]+) left$",
+    "剩余 $1"
+  ],
+  [
+    "^([\\d,.]+) remaining$",
+    "剩余 $1"
+  ],
+  [
+    "^([\\d,.]+) available$",
+    "可用 $1"
+  ],
+  [
+    "^([\\d,.]+) used$",
+    "已用 $1"
+  ],
+  [
+    "^Spent (.+?)\\. Forecast (.+?) by month end\\.$",
+    "已花费 $1。预计月底达到 $2。"
+  ],
+  [
+    "^Spent (.+?) so far\\. Forecast (.+?) by month end\\.$",
+    "目前已花费 $1。预计月底达到 $2。"
+  ],
+  [
+    "^Spent (.+?) today\\.$",
+    "今日已花费 $1。"
+  ],
+  [
+    "^Spent (.+?) this week\\.$",
+    "本周已花费 $1。"
+  ],
+  [
+    "^Spent (.+?) this month\\.$",
+    "本月已花费 $1。"
+  ],
+  [
+    "^Spent (.+?)\\.$",
+    "已花费 $1。"
+  ],
+  [
+    "^Forecast (.+?) by month end\\.$",
+    "预计月底达到 $1。"
+  ],
+  [
+    "^Every ([\\d,.]+) hours?$",
+    "每 $1 小时"
+  ],
+  [
+    "^per 1M tokens?$",
+    "每 100 万 Token"
+  ],
+  [
+    "^per 1K tokens?$",
+    "每 1000 Token"
+  ],
+  [
+    "^per ([\\d,.]+) tokens?$",
+    "每 $1 个 Token"
+  ],
+  [
+    "^([\\d,.]+) / ([\\d,.]+) tokens?$",
+    "$1 / $2 个 Token"
+  ],
+  [
+    "^([\\d,.]+) of ([\\d,.]+) members?$",
+    "$1 / $2 位成员"
+  ],
+  [
+    "^([\\d,.]+) of ([\\d,.]+) users?$",
+    "$1 / $2 位用户"
+  ],
+  [
+    "^([\\d,.]+) of ([\\d,.]+) models?$",
+    "$1 / $2 个模型"
+  ],
+  [
+    "^([\\d,.]+) of ([\\d,.]+) providers?$",
+    "$1 / $2 个提供商"
+  ],
+  [
+    "^([\\d,.]+) of ([\\d,.]+)$",
+    "$1 / $2"
+  ],
+  [
+    "^([\\d,.]+)%$",
+    "$1%"
+  ],
+  [
+    "^([\\d,.]+) credits?$",
+    "$1 点额度"
+  ],
+  [
+    "^([\\d,.]+) API keys?$",
+    "$1 个 API 密钥"
+  ],
+  [
+    "^([\\d,.]+) service accounts?$",
+    "$1 个服务账号"
+  ],
+  [
+    "^(.+?) enabled$",
+    "$1 已启用"
+  ],
+  [
+    "^(.+?) disabled$",
+    "$1 已禁用"
+  ],
+  [
+    "^enabled$",
+    "已启用"
+  ],
+  [
+    "^disabled$",
+    "已禁用"
+  ],
+  [
+    "^Enabled$",
+    "已启用"
+  ],
+  [
+    "^Disabled$",
+    "已禁用"
+  ],
+  [
+    "^Period: ([^,→]+)$",
+    "周期：$1"
+  ],
+  [
+    "^Period (.+)$",
+    "周期：$1"
+  ],
+  [
+    "^Created via (.+)$",
+    "创建方式：$1"
+  ],
+  [
+    "^Created by (.+)$",
+    "创建者：$1"
+  ],
+  [
+    "^Changed by (.+)$",
+    "更改人：$1"
+  ],
+  [
+    "^Source: (.+)$",
+    "来源：$1"
+  ],
+  [
+    "^Resource ID: (.+)$",
+    "资源 ID：$1"
+  ],
+  [
+    "^Request ID: (.+)$",
+    "请求 ID：$1"
+  ],
+  [
+    "^(.+?) \\| OpenCode Console$",
+    "$1 | OpenCode 控制台"
+  ],
+  [
+    "^(January|February|March|April|May|June|July|August|September|October|November|December) (\\d{4})$",
+    "$2 年 $1"
+  ],
+  [
+    "^JANUARY (\\d{1,2}), (\\d{4})$",
+    "$2 年 1 月 $1 日"
+  ],
+  [
+    "^FEBRUARY (\\d{1,2}), (\\d{4})$",
+    "$2 年 2 月 $1 日"
+  ],
+  [
+    "^MARCH (\\d{1,2}), (\\d{4})$",
+    "$2 年 3 月 $1 日"
+  ],
+  [
+    "^APRIL (\\d{1,2}), (\\d{4})$",
+    "$2 年 4 月 $1 日"
+  ],
+  [
+    "^MAY (\\d{1,2}), (\\d{4})$",
+    "$2 年 5 月 $1 日"
+  ],
+  [
+    "^JUNE (\\d{1,2}), (\\d{4})$",
+    "$2 年 6 月 $1 日"
+  ],
+  [
+    "^JULY (\\d{1,2}), (\\d{4})$",
+    "$2 年 7 月 $1 日"
+  ],
+  [
+    "^AUGUST (\\d{1,2}), (\\d{4})$",
+    "$2 年 8 月 $1 日"
+  ],
+  [
+    "^SEPTEMBER (\\d{1,2}), (\\d{4})$",
+    "$2 年 9 月 $1 日"
+  ],
+  [
+    "^OCTOBER (\\d{1,2}), (\\d{4})$",
+    "$2 年 10 月 $1 日"
+  ],
+  [
+    "^NOVEMBER (\\d{1,2}), (\\d{4})$",
+    "$2 年 11 月 $1 日"
+  ],
+  [
+    "^DECEMBER (\\d{1,2}), (\\d{4})$",
+    "$2 年 12 月 $1 日"
+  ],
+  [
+    "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\\d{1,2}), (\\d{4}), (\\d+) days? selected\\.$",
+    "$3 年 $1 $2 日，已选择 $4 天。"
+  ],
+  [
+    "^(\\d+) days? selected\\.$",
+    "已选择 $1 天。"
+  ],
+  [
+    "^(.+?) \\| Activity$",
+    "$1 | 动态"
+  ],
+  [
+    "^(.+?) \\| Controls$",
+    "$1 | 控制"
+  ],
+  [
+    "^(.+?) \\| Settings$",
+    "$1 | 设置"
+  ],
+  [
+    "^(.+?) \\| Models$",
+    "$1 | 模型"
+  ],
+  [
+    "^(.+?) \\| Providers$",
+    "$1 | 提供商"
+  ],
+  [
+    "^(.+?) \\| Go$",
+    "$1 | Go"
+  ],
+  [
+    "^(?<p0>Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (?<p1>\\d{1,2})$",
+    "$<p0> $<p1> 日"
+  ],
+  [
+    "^Applies to all (?<p0>\\d+) members? and service accounts$",
+    "适用于全部 $<p0> 名成员和服务账号"
+  ],
+  [
+    "^(?<p0>.+?) can spend up to (?<p1>\\$[\\d,.]+) a month combined across all spend$",
+    "$<p0>每月合计最多可花费 $<p1>"
+  ],
+  [
+    "^Period: (?<p0>.+?), (?<p1>.+)$",
+    "周期：$<p0>，$<p1>"
+  ],
+  [
+    "^In the app, choose (?<p0>.+?)\\. Your browser opens; approve the sign-in and pick (?<p1>.+?)\\.$",
+    "在应用中，选择$<p0>。浏览器会打开；批准登录并选择$<p1>。"
+  ],
+  [
+    "^(?<p0>\\d+) models? can't be matched$",
+    "$<p0> 个模型无法匹配"
+  ],
+  [
+    "^No policies or reservations apply to (?<p0>.+?)\\.$",
+    "没有适用于 $<p0> 的策略或预留。"
+  ],
+  [
+    "^(\\d+)s ago$",
+    "$1 秒前"
+  ],
+  [
+    "^(\\d+)m ago$",
+    "$1 分钟前"
+  ],
+  [
+    "^(\\d+)h ago$",
+    "$1 小时前"
+  ],
+  [
+    "^(\\d+)d ago$",
+    "$1 天前"
+  ],
+  [
+    "^(\\d+)w ago$",
+    "$1 周前"
+  ],
+  [
+    "^(\\d+)mo ago$",
+    "$1 个月前"
+  ],
+  [
+    "^(\\d+)y ago$",
+    "$1 年前"
+  ],
+  [
+    "^(?<p0>.+?) → (?<p1>.+)$",
+    "$<p0> → $<p1>"
+  ],
+  [
+    "^Spending grows to (\\$[\\d,.]+), then a month-end forecast crosses the (\\$[\\d,.]+) workspace budget on (.+)\\.$",
+    "支出增长至 $1，随后月底预测将在 $3 越过 $2 的工作区预算。"
+  ],
+  [
+    "^([A-Z][A-Za-z0-9 .\\-]{1,40}): limited regions$",
+    "$1：仅限部分地区",
+    {
+      "preserve": true
+    }
+  ],
+  [
+    "^JAN (\\d{1,2}), (\\d{4})$",
+    "$2 年 1 月 $1 日"
+  ],
+  [
+    "^FEB (\\d{1,2}), (\\d{4})$",
+    "$2 年 2 月 $1 日"
+  ],
+  [
+    "^MAR (\\d{1,2}), (\\d{4})$",
+    "$2 年 3 月 $1 日"
+  ],
+  [
+    "^APR (\\d{1,2}), (\\d{4})$",
+    "$2 年 4 月 $1 日"
+  ],
+  [
+    "^MAY (\\d{1,2}), (\\d{4})$",
+    "$2 年 5 月 $1 日"
+  ],
+  [
+    "^JUN (\\d{1,2}), (\\d{4})$",
+    "$2 年 6 月 $1 日"
+  ],
+  [
+    "^JUL (\\d{1,2}), (\\d{4})$",
+    "$2 年 7 月 $1 日"
+  ],
+  [
+    "^AUG (\\d{1,2}), (\\d{4})$",
+    "$2 年 8 月 $1 日"
+  ],
+  [
+    "^SEP (\\d{1,2}), (\\d{4})$",
+    "$2 年 9 月 $1 日"
+  ],
+  [
+    "^OCT (\\d{1,2}), (\\d{4})$",
+    "$2 年 10 月 $1 日"
+  ],
+  [
+    "^NOV (\\d{1,2}), (\\d{4})$",
+    "$2 年 11 月 $1 日"
+  ],
+  [
+    "^DEC (\\d{1,2}), (\\d{4})$",
+    "$2 年 12 月 $1 日"
+  ],
+  [
+    "^(v[\\d.]+) · Older$",
+    "$1 · 较早",
+    {
+      "preserve": true
+    }
+  ],
+  [
+    "^(v[\\d.]+) · Newer$",
+    "$1 · 较新",
+    {
+      "preserve": true
+    }
+  ],
+  [
+    "^Language: (?<p0>.+)$",
+    "语言：$<p0>"
+  ],
+  [
+    "^System theme\\. Switch to Light( theme)?$",
+    "跟随系统主题。切换到浅色主题"
+  ],
+  [
+    "^Light theme\\. Switch to Dark( theme)?$",
+    "浅色主题。切换到深色主题"
+  ],
+  [
+    "^Dark theme\\. Switch to System( theme)?$",
+    "深色主题。切换到跟随系统"
+  ],
+  [
+    "^([a-z]), position (\\d+) of (\\d+)$",
+    "字母 $1，第 $2 个（共 $3 个）"
+  ],
+  [
+    "^Page (\\d+) of (\\d+)$",
+    "第 $1 页，共 $2 页",
+    {
+      "preserve": true
+    }
+  ]
+]

@@ -1,0 +1,4 @@
+{
+  "$comment": "术语检查的存量豁免清单，由 node audit/scripts/check-terms.js --update-baseline 生成。只应随修正而收缩，不应手工新增。",
+  "violations": []
+}

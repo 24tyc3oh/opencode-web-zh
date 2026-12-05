@@ -1,0 +1,35 @@
+{
+  "baseDict": 2831,
+  "addedOfficial": 1591,
+  "addedExtra": 1014,
+  "extraEntries": 1014,
+  "overriddenExtra": 74,
+  "addedTemplates": 632,
+  "pageEntries": 43,
+  "pageRules": 2,
+  "pageStats": {
+    "console": {
+      "dict": 0,
+      "rules": 0
+    },
+    "changelog": {
+      "dict": 0,
+      "rules": 0
+    },
+    "status": {
+      "dict": 43,
+      "rules": 2
+    },
+    "site": {
+      "dict": 0,
+      "rules": 0
+    }
+  },
+  "finalDict": 5244,
+  "baseRules": 244,
+  "extraRules": 154,
+  "addedTemplateRules": 632,
+  "skippedTemplateDup": 58,
+  "removedRules": 6,
+  "finalRules": 1030
+}

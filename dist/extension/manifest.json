@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "OpenCode Console 中文界面（独立版）",
+  "short_name": "OC 中文独立版",
+  "version": "0.2.22",
+  "description": "独立重写版（非原版更新）：将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示、动态内容与弹窗，支持 SPA 动态渲染，可随时一键切换中英文。词库已内置，无远程依赖。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://opencode.ai/console",
+        "https://opencode.ai/console/*",
+        "https://www.opencode.ai/console",
+        "https://www.opencode.ai/console/*",
+        "https://opencode.ai/changelog",
+        "https://opencode.ai/changelog/*",
+        "https://www.opencode.ai/changelog",
+        "https://www.opencode.ai/changelog/*",
+        "https://opencode.ai/status",
+        "https://opencode.ai/status/*",
+        "https://www.opencode.ai/status",
+        "https://www.opencode.ai/status/*",
+        "https://opencode.ai/",
+        "https://opencode.ai/zh",
+        "https://opencode.ai/zh/*",
+        "https://opencode.ai/brand",
+        "https://opencode.ai/desktop",
+        "https://opencode.ai/mini",
+        "https://opencode.ai/mobile",
+        "https://opencode.ai/press",
+        "https://opencode.ai/sdk",
+        "https://opencode.ai/terminal",
+        "https://opencode.ai/legal",
+        "https://opencode.ai/product*",
+        "https://opencode.ai/data*",
+        "https://www.opencode.ai/",
+        "https://www.opencode.ai/zh",
+        "https://www.opencode.ai/zh/*",
+        "https://www.opencode.ai/brand",
+        "https://www.opencode.ai/desktop",
+        "https://www.opencode.ai/mini",
+        "https://www.opencode.ai/mobile",
+        "https://www.opencode.ai/press",
+        "https://www.opencode.ai/sdk",
+        "https://www.opencode.ai/terminal",
+        "https://www.opencode.ai/legal",
+        "https://www.opencode.ai/product*",
+        "https://www.opencode.ai/data*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

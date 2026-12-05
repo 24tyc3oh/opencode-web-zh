@@ -1,0 +1,1843 @@
+{
+  "summary": {
+    "name": "final8-go",
+    "url": "https://opencode.ai/console/org_EXAMPLE/go",
+    "title": "Go | OpenCode 控制台",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 45,
+      "afterText": 99,
+      "beforeAttrs": 12,
+      "untranslated": 23,
+      "untranslatedAttrs": 5,
+      "hidden": 0
+    },
+    "untranslated": [
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<span<button",
+        "context": "订阅 Go"
+      },
+      {
+        "text": "Go Plus",
+        "en": "Go Plus",
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go Plus"
+      },
+      {
+        "text": "Go Plus",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<span<button",
+        "context": "订阅 Go Plus"
+      },
+      {
+        "text": "Go Teams",
+        "en": "Go Teams",
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go Teams"
+      },
+      {
+        "text": "Go Teams",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<span<button",
+        "context": "订阅 Go Teams"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<aside<div",
+        "context": "Go"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div[role=group]<div",
+        "context": "Go"
+      },
+      {
+        "text": "Go Plus",
+        "en": "Go Plus",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div[role=group]<div",
+        "context": "Go Plus"
+      },
+      {
+        "text": "Go Teams",
+        "en": "Go Teams",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div[role=group]<div",
+        "context": "Go Teams"
+      },
+      {
+        "text": "Kimi K3.1 Pro",
+        "en": "Kimi K3.1 Pro",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Kimi K3.1 Pro"
+      },
+      {
+        "text": "Gemini 4 Argon",
+        "en": "Gemini 4 Argon",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Gemini 4 Argon"
+      },
+      {
+        "text": "Claude Haiku 5.5",
+        "en": "Claude Haiku 5.5",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Claude Haiku 5.5"
+      },
+      {
+        "text": "GPT-6 Luna",
+        "en": "GPT-6 Luna",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "GPT-6 Luna"
+      },
+      {
+        "text": "Qwen3.8 Flash",
+        "en": "Qwen3.8 Flash",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Qwen3.8 Flash"
+      },
+      {
+        "text": "GLM-5.3-Flash",
+        "en": "GLM-5.3-Flash",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "GLM-5.3-Flash"
+      },
+      {
+        "text": "GLM-5.3",
+        "en": "GLM-5.3",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "GLM-5.3"
+      },
+      {
+        "text": "MiMo-V2.6-Flash",
+        "en": "MiMo-V2.6-Flash",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "MiMo-V2.6-Flash"
+      },
+      {
+        "text": "DeepSeek V4.1 Flash 1017",
+        "en": "DeepSeek V4.1 Flash 1017",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "DeepSeek V4.1 Flash 1017"
+      },
+      {
+        "text": "Muse Spark 1.3 Contributor",
+        "en": "Muse Spark 1.3 Contributor",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Muse Spark 1.3 Contributor"
+      },
+      {
+        "text": "Beam Free",
+        "en": "Beam Free",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Beam Free 限时免费"
+      },
+      {
+        "text": "Hy4 flash Free",
+        "en": "Hy4 flash Free",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Hy4 flash Free 新的 限时免费"
+      }
+    ],
+    "untranslatedAttrs": [
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /月，另加适用税费 精选的高性价比模型 已针对智能体编程进行测试 宽松的限额和可靠的访问 支付宝 订阅 Go Go Plus $40 /月，另加适用税费 包含 Go 的全部权益 更高的限额、更少的中断 为更大、要求更高的项目而生 支付宝 订阅 Go Plus Go Teams $20 /人/月，另加适用税费 你和一位队友 · 从今天起每月 $40 每位成员都有自己的 Go 限额 每个模型都有宽松的月度限额 整个工作区一张账"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go Plus",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /月，另加适用税费 精选的高性价比模型 已针对智能体编程进行测试 宽松的限额和可靠的访问 支付宝 订阅 Go Go Plus $40 /月，另加适用税费 包含 Go 的全部权益 更高的限额、更少的中断 为更大、要求更高的项目而生 支付宝 订阅 Go Plus Go Teams $20 /人/月，另加适用税费 你和一位队友 · 从今天起每月 $40 每位成员都有自己的 Go 限额 每个模型都有宽松的月度限额 整个工作区一张账"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go Teams",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /月，另加适用税费 精选的高性价比模型 已针对智能体编程进行测试 宽松的限额和可靠的访问 支付宝 订阅 Go Go Plus $40 /月，另加适用税费 包含 Go 的全部权益 更高的限额、更少的中断 为更大、要求更高的项目而生 支付宝 订阅 Go Plus Go Teams $20 /人/月，另加适用税费 你和一位队友 · 从今天起每月 $40 每位成员都有自己的 Go 限额 每个模型都有宽松的月度限额 整个工作区一张账"
+      }
+    ],
+    "beforeTitle": "Go | OpenCode Console"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/go",
+    "title": "Go | OpenCode Console",
+    "lang": "en",
+    "text": "P\nPersonal\nBilling\nCtrl K\nK\nActivity\nGo\nModels\nProviders\nControls\nSettings\nPay for Go with WeChat Pay\n\nWhat’s new\n\nPay for Go with WeChat Pay\n\nSubscribe to Go with WeChat Pay and it renews automatically each month.\n\nRead more\nDismiss\n\nLoading Go subscription…\n\nGo Subscription\n\nLow cost coding models for everyone · Go Teams gives every member their own limits.\n\nLearn more\n\nLoading payment options…\n\nGo\n\n$10\n/month + applicable tax\n\nCurated, affordable models\nTested for agentic coding\nGenerous limits and reliable access\n\nGo Plus\n\n$40\n/month + applicable tax\n\nEverything included in Go\nHigher limits and fewer interruptions\nBuilt for larger, demanding projects\n\nGo Teams\n\n$20\n/member/month + applicable tax\n\nEvery member gets their own Go limits\nGenerous monthly limits for every model\nOne bill for the whole workspace\nExtra usage with per-member budgets\nModel privacy and region controls\n\nOpenCode Go works in OpenCode, Claude Code, Codex, Hermes, Pi and other supported apps. Any app can use pay-as-you-go models, paid from your balance.",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "Billing"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-6-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Settings",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Settings"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "What’s new",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "What’s new"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#cl-9-title<div<div<div[role=group]<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "Subscribe to Go with WeChat Pay and it renews automatically each month."
+      },
+      {
+        "text": "Read more",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Read more"
+      },
+      {
+        "text": "Dismiss",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Dismiss"
+      },
+      {
+        "text": "Go Subscription",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "Go Subscription"
+      },
+      {
+        "text": "Low cost coding models for everyone",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Low cost coding models for everyone · Go Teams gives every member their own limits."
+      },
+      {
+        "text": "·",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<div<div",
+        "context": "·"
+      },
+      {
+        "text": "Go Teams gives every member their own limits.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Low cost coding models for everyone · Go Teams gives every member their own limits."
+      },
+      {
+        "text": "Learn more",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<div<div<div<div",
+        "context": "Learn more"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go"
+      },
+      {
+        "text": "$10",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "$10"
+      },
+      {
+        "text": "/month + applicable tax",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "/month + applicable tax"
+      },
+      {
+        "text": "Curated, affordable models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Curated, affordable models"
+      },
+      {
+        "text": "Tested for agentic coding",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Tested for agentic coding"
+      },
+      {
+        "text": "Generous limits and reliable access",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Generous limits and reliable access"
+      },
+      {
+        "text": "Go Plus",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go Plus"
+      },
+      {
+        "text": "$40",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "$40"
+      },
+      {
+        "text": "Everything included in Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Everything included in Go"
+      },
+      {
+        "text": "Higher limits and fewer interruptions",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Higher limits and fewer interruptions"
+      },
+      {
+        "text": "Built for larger, demanding projects",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Built for larger, demanding projects"
+      },
+      {
+        "text": "Go Teams",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go Teams"
+      },
+      {
+        "text": "$20",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "$20"
+      },
+      {
+        "text": "/member/month + applicable tax",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "/member/month + applicable tax"
+      },
+      {
+        "text": "Every member gets their own Go limits",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Every member gets their own Go limits"
+      },
+      {
+        "text": "Generous monthly limits for every model",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Generous monthly limits for every model"
+      },
+      {
+        "text": "One bill for the whole workspace",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "One bill for the whole workspace"
+      },
+      {
+        "text": "Extra usage with per-member budgets",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Extra usage with per-member budgets"
+      },
+      {
+        "text": "Model privacy and region controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "Model privacy and region controls"
+      },
+      {
+        "text": "OpenCode",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<aside<div<div",
+        "context": "OpenCode Go works in OpenCode, Claude Code, Codex, Hermes, Pi and other supported apps. Any app can use pay-as-you-go models, paid from your balance."
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<aside<div",
+        "context": "Go"
+      },
+      {
+        "text": "works in OpenCode, Claude Code, Codex, Hermes, Pi and other",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<aside<div<div",
+        "context": "OpenCode Go works in OpenCode, Claude Code, Codex, Hermes, Pi and other supported apps. Any app can use pay-as-you-go models, paid from your balance."
+      },
+      {
+        "text": "supported apps",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<p<div<aside<div",
+        "context": "supported apps"
+      },
+      {
+        "text": ". Any app can use pay-as-you-go models, paid from your balance.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<aside<div<div",
+        "context": "OpenCode Go works in OpenCode, Claude Code, Codex, Hermes, Pi and other supported apps. Any app can use pay-as-you-go models, paid from your balance."
+      }
+    ],
+    "hidden": [
+      {
+        "text": "Loading Go subscription…",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p[role=status]<div<div<div<main",
+        "context": "Loading Go subscription…"
+      },
+      {
+        "text": "Loading payment options…",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p[role=status]<div<aside<div<div",
+        "context": "Loading payment options…"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "Switch workspace: Personal",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-1-trigger<div<div<nav<div",
+        "context": "P Personal"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Open billing drawer",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<span[role=none]<div<div<nav",
+        "context": "Billing"
+      },
+      {
+        "attr": "title",
+        "value": "Search console (Ctrl K)",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search console",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "What's new",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<div<div",
+        "context": "Pay for Go with WeChat Pay What’s new Pay for Go with WeChat Pay Subscribe to Go with WeChat Pay and it renews automatically each month. Read more Dismiss"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go products",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<aside<div<div",
+        "context": "Loading payment options… Go $10 /month + applicable tax Curated, affordable models Tested for agentic coding Generous limits and reliable access Go Plus $40 /month + applicable tax Everything included in Go Higher limits"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /month + applicable tax Curated, affordable models Tested for agentic coding Generous limits and reliable access Go Plus $40 /month + applicable tax Everything included in Go Higher limits and fewer interruptions "
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go Plus",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /month + applicable tax Curated, affordable models Tested for agentic coding Generous limits and reliable access Go Plus $40 /month + applicable tax Everything included in Go Higher limits and fewer interruptions "
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go Teams",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /month + applicable tax Curated, affordable models Tested for agentic coding Generous limits and reliable access Go Plus $40 /month + applicable tax Everything included in Go Higher limits and fewer interruptions "
+      },
+      {
+        "attr": "aria-label",
+        "value": "Notifications alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/go",
+    "title": "Go | OpenCode 控制台",
+    "lang": "zh-CN",
+    "text": "P\n个人\n充值额度\nCtrl K\nK\n动态\nGo\n模型\n提供商\n控制\n设置\n使用微信支付开通 Go\n\n新功能\n\n使用微信支付开通 Go\n\n使用微信支付订阅 Go，每月自动续订。\n\n阅读更多\n忽略\nGo 订阅\n\n人人可用的低成本编程模型 · Go Teams 为每位成员提供独立的限额。\n\n了解更多\n\nGo\n\n$10\n/月，另加适用税费\n\n精选的高性价比模型\n已针对智能体编程进行测试\n宽松的限额和可靠的访问\n支付宝\n订阅 Go\n\nGo Plus\n\n$40\n/月，另加适用税费\n\n包含 Go 的全部权益\n更高的限额、更少的中断\n为更大、要求更高的项目而生\n支付宝\n订阅 Go Plus\n\nGo Teams\n\n$20\n/人/月，另加适用税费\n\n你和一位队友 · 从今天起每月 $40\n\n每位成员都有自己的 Go 限额\n每个模型都有宽松的月度限额\n整个工作区一张账单\n额外用量，支持按成员设置预算\n模型隐私和区域控制\n额外用量\n达到 Go 限额后继续使用工作区额度\n支付宝\n订阅 Go Teams\n\nOpenCode Go 可在 OpenCode、Claude Code、Codex、Hermes、Pi 及其他支持的应用中使用。任何应用都能使用按量付费模型，费用从你的余额中扣除。\n\n在发票上添加公司信息\n限额\n\n按模型估算的每 5 小时请求数和每月用量限额\n\nGo\nGo Plus\nGo Teams\n模型\t估算请求数 / 5 小时\t每月用量\nKimi K3.1 Pro\t\n\t\n147\n\t\n$15\n\nGemini 4 Argon\t\n\t\n566\n\t\n$30\n\nClaude Haiku 5.5\t\n\t\n3,850\n\t\n$15\n\nGPT-6 Luna\t\n\t\n4,230\n\t\n$15\n\nQwen3.8 Flash\t\n\t\n5,400\n\t\n$30\n\nGLM-5.3-Flash\t\n\t\n6,320\n\t\n$60\n\nGLM-5.3\t\n\t\n6,600\n\t\n$500\n\nMiMo-V2.6-Flash\t\n\t\n30,100\n\t\n$60\n\nDeepSeek V4.1 Flash 1017\t\n\t\n43,300\n\t\n$100\n\nMuse Spark 1.3 Contributor\n\t\n\t\n45,300\n\t\n$60\n\nBeam Free\n限时免费\n\t\n\t\n∞\n\t\n∞\n\nHy4 flash Free\n新的\n限时免费\n\t\n\t\n∞\n\t\n∞\n\n\t\n100\n1000\n10000\n\t\n查看全部 31 个模型\n中",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "充值额度",
+        "en": "Add credits",
+        "zh": "充值额度",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "充值额度"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-6-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "提供商"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "控制"
+      },
+      {
+        "text": "设置",
+        "en": "Settings",
+        "zh": "设置",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "设置"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "新功能",
+        "en": "What’s new",
+        "zh": "新功能",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "新功能"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "P",
+        "path": "p#cl-9-title<div<div<div[role=group]<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "使用微信支付订阅 Go，每月自动续订。",
+        "en": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "zh": "使用微信支付订阅 Go，每月自动续订。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "使用微信支付订阅 Go，每月自动续订。"
+      },
+      {
+        "text": "阅读更多",
+        "en": "Read more",
+        "zh": "阅读更多",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "阅读更多"
+      },
+      {
+        "text": "忽略",
+        "en": "Dismiss",
+        "zh": "忽略",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "忽略"
+      },
+      {
+        "text": "Go 订阅",
+        "en": "Go Subscription",
+        "zh": "Go 订阅",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<h2<div<div<div",
+        "context": "Go 订阅"
+      },
+      {
+        "text": "人人可用的低成本编程模型",
+        "en": "Low cost coding models for everyone",
+        "zh": "人人可用的低成本编程模型",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "人人可用的低成本编程模型 · Go Teams 为每位成员提供独立的限额。"
+      },
+      {
+        "text": "·",
+        "en": "·",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<div<div",
+        "context": "·"
+      },
+      {
+        "text": "Go Teams 为每位成员提供独立的限额。",
+        "en": "Go Teams gives every member their own limits.",
+        "zh": "Go Teams 为每位成员提供独立的限额。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "人人可用的低成本编程模型 · Go Teams 为每位成员提供独立的限额。"
+      },
+      {
+        "text": "了解更多",
+        "en": "Learn more",
+        "zh": "了解更多",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<div<div<div",
+        "context": "了解更多"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go"
+      },
+      {
+        "text": "$10",
+        "en": "$10",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "$10"
+      },
+      {
+        "text": "/月，另加适用税费",
+        "en": "/month + applicable tax",
+        "zh": "/月，另加适用税费",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "/月，另加适用税费"
+      },
+      {
+        "text": "精选的高性价比模型",
+        "en": "Curated, affordable models",
+        "zh": "精选的高性价比模型",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "精选的高性价比模型"
+      },
+      {
+        "text": "已针对智能体编程进行测试",
+        "en": "Tested for agentic coding",
+        "zh": "已针对智能体编程进行测试",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "已针对智能体编程进行测试"
+      },
+      {
+        "text": "宽松的限额和可靠的访问",
+        "en": "Generous limits and reliable access",
+        "zh": "宽松的限额和可靠的访问",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "宽松的限额和可靠的访问"
+      },
+      {
+        "text": "支付宝",
+        "en": "Alipay",
+        "zh": "支付宝",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button#dropdownmenu-cl-19-trigger<div<div",
+        "context": "支付宝"
+      },
+      {
+        "text": "订阅",
+        "en": "Subscribe to ",
+        "zh": "订阅 ",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<span<button<div",
+        "context": "订阅 Go"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<span<button",
+        "context": "订阅 Go"
+      },
+      {
+        "text": "Go Plus",
+        "en": "Go Plus",
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go Plus"
+      },
+      {
+        "text": "$40",
+        "en": "$40",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "$40"
+      },
+      {
+        "text": "包含 Go 的全部权益",
+        "en": "Everything included in Go",
+        "zh": "包含 Go 的全部权益",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "包含 Go 的全部权益"
+      },
+      {
+        "text": "更高的限额、更少的中断",
+        "en": "Higher limits and fewer interruptions",
+        "zh": "更高的限额、更少的中断",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "更高的限额、更少的中断"
+      },
+      {
+        "text": "为更大、要求更高的项目而生",
+        "en": "Built for larger, demanding projects",
+        "zh": "为更大、要求更高的项目而生",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "为更大、要求更高的项目而生"
+      },
+      {
+        "text": "支付宝",
+        "en": "Alipay",
+        "zh": "支付宝",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button#dropdownmenu-cl-21-trigger<div<div",
+        "context": "支付宝"
+      },
+      {
+        "text": "Go Plus",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<span<button",
+        "context": "订阅 Go Plus"
+      },
+      {
+        "text": "Go Teams",
+        "en": "Go Teams",
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "Go Teams"
+      },
+      {
+        "text": "$20",
+        "en": "$20",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "$20"
+      },
+      {
+        "text": "/人/月，另加适用税费",
+        "en": "/member/month + applicable tax",
+        "zh": "/人/月，另加适用税费",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<p<div<section<section",
+        "context": "/人/月，另加适用税费"
+      },
+      {
+        "text": "你和一位队友 · 从今天起每月 $40",
+        "en": "You and a teammate · $40/month today",
+        "zh": "你和一位队友 · 从今天起每月 $40",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<section<section<div",
+        "context": "你和一位队友 · 从今天起每月 $40"
+      },
+      {
+        "text": "每位成员都有自己的 Go 限额",
+        "en": "Every member gets their own Go limits",
+        "zh": "每位成员都有自己的 Go 限额",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "每位成员都有自己的 Go 限额"
+      },
+      {
+        "text": "每个模型都有宽松的月度限额",
+        "en": "Generous monthly limits for every model",
+        "zh": "每个模型都有宽松的月度限额",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "每个模型都有宽松的月度限额"
+      },
+      {
+        "text": "整个工作区一张账单",
+        "en": "One bill for the whole workspace",
+        "zh": "整个工作区一张账单",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "整个工作区一张账单"
+      },
+      {
+        "text": "额外用量，支持按成员设置预算",
+        "en": "Extra usage with per-member budgets",
+        "zh": "额外用量，支持按成员设置预算",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "额外用量，支持按成员设置预算"
+      },
+      {
+        "text": "模型隐私和区域控制",
+        "en": "Model privacy and region controls",
+        "zh": "模型隐私和区域控制",
+        "translated": true,
+        "tag": "LI",
+        "path": "li<ul<div<section<section",
+        "context": "模型隐私和区域控制"
+      },
+      {
+        "text": "额外用量",
+        "en": "Extra Usage",
+        "zh": "额外用量",
+        "translated": true,
+        "tag": "LABEL",
+        "path": "label#checkbox-cl-13-label<div<div<div#checkbox-cl-13<div",
+        "context": "额外用量"
+      },
+      {
+        "text": "达到 Go 限额后继续使用工作区额度",
+        "en": "Continue on workspace credits after reaching Go limits",
+        "zh": "达到 Go 限额后继续使用工作区额度",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div#checkbox-cl-13-description<div<div<div#checkbox-cl-13<div",
+        "context": "达到 Go 限额后继续使用工作区额度"
+      },
+      {
+        "text": "支付宝",
+        "en": "Alipay",
+        "zh": "支付宝",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button#dropdownmenu-cl-23-trigger<div<div",
+        "context": "支付宝"
+      },
+      {
+        "text": "Go Teams",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<span<button",
+        "context": "订阅 Go Teams"
+      },
+      {
+        "text": "OpenCode",
+        "en": "OpenCode ",
+        "zh": "OpenCode  ",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<aside<div<div",
+        "context": "OpenCode Go 可在 OpenCode、Claude Code、Codex、Hermes、Pi 及其他支持的应用中使用。任何应用都能使用按量付费模型，费用从你的余额中扣除。"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<aside<div",
+        "context": "Go"
+      },
+      {
+        "text": "可在 OpenCode、Claude Code、Codex、Hermes、Pi 及其他",
+        "en": " works in OpenCode, Claude Code, Codex, Hermes, Pi and other ",
+        "zh": " 可在 OpenCode、Claude Code、Codex、Hermes、Pi 及其他",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<aside<div<div",
+        "context": "OpenCode Go 可在 OpenCode、Claude Code、Codex、Hermes、Pi 及其他支持的应用中使用。任何应用都能使用按量付费模型，费用从你的余额中扣除。"
+      },
+      {
+        "text": "支持的应用",
+        "en": "supported apps",
+        "zh": "支持的应用",
+        "translated": true,
+        "tag": "A",
+        "path": "a<p<div<aside<div",
+        "context": "支持的应用"
+      },
+      {
+        "text": "中使用。任何应用都能使用按量付费模型，费用从你的余额中扣除。",
+        "en": ". Any app can use pay-as-you-go models, paid from your balance.",
+        "zh": "中使用。任何应用都能使用按量付费模型，费用从你的余额中扣除。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<aside<div<div",
+        "context": "OpenCode Go 可在 OpenCode、Claude Code、Codex、Hermes、Pi 及其他支持的应用中使用。任何应用都能使用按量付费模型，费用从你的余额中扣除。"
+      },
+      {
+        "text": "在发票上添加公司信息",
+        "en": "Add company details to your invoice",
+        "zh": "在发票上添加公司信息",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<aside<div",
+        "context": "在发票上添加公司信息"
+      },
+      {
+        "text": "限额",
+        "en": "Limits",
+        "zh": "限额",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "限额"
+      },
+      {
+        "text": "按模型估算的每 5 小时请求数和每月用量限额",
+        "en": "Estimated requests per 5 hours and monthly usage limits by model",
+        "zh": "按模型估算的每 5 小时请求数和每月用量限额",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "按模型估算的每 5 小时请求数和每月用量限额"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div[role=group]<div",
+        "context": "Go"
+      },
+      {
+        "text": "Go Plus",
+        "en": "Go Plus",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div[role=group]<div",
+        "context": "Go Plus"
+      },
+      {
+        "text": "Go Teams",
+        "en": "Go Teams",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div[role=group]<div",
+        "context": "Go Teams"
+      },
+      {
+        "text": "模型",
+        "en": "Model",
+        "zh": "模型",
+        "translated": true,
+        "tag": "TH",
+        "path": "th<tr<thead<table#cl-25<div",
+        "context": "模型"
+      },
+      {
+        "text": "估算请求数 / 5 小时",
+        "en": "Est. requests / 5 hr",
+        "zh": "估算请求数 / 5 小时",
+        "translated": true,
+        "tag": "TH",
+        "path": "th<tr<thead<table#cl-25<div",
+        "context": "估算请求数 / 5 小时"
+      },
+      {
+        "text": "每月用量",
+        "en": "Monthly usage",
+        "zh": "每月用量",
+        "translated": true,
+        "tag": "TH",
+        "path": "th<tr<thead<table#cl-25<div",
+        "context": "每月用量"
+      },
+      {
+        "text": "Kimi K3.1 Pro",
+        "en": "Kimi K3.1 Pro",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Kimi K3.1 Pro"
+      },
+      {
+        "text": "147",
+        "en": "147",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "147"
+      },
+      {
+        "text": "$15",
+        "en": "$15",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "$15"
+      },
+      {
+        "text": "Gemini 4 Argon",
+        "en": "Gemini 4 Argon",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Gemini 4 Argon"
+      },
+      {
+        "text": "566",
+        "en": "566",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "566"
+      },
+      {
+        "text": "$30",
+        "en": "$30",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "$30"
+      },
+      {
+        "text": "Claude Haiku 5.5",
+        "en": "Claude Haiku 5.5",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Claude Haiku 5.5"
+      },
+      {
+        "text": "3,850",
+        "en": "3,850",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "3,850"
+      },
+      {
+        "text": "GPT-6 Luna",
+        "en": "GPT-6 Luna",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "GPT-6 Luna"
+      },
+      {
+        "text": "4,230",
+        "en": "4,230",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "4,230"
+      },
+      {
+        "text": "Qwen3.8 Flash",
+        "en": "Qwen3.8 Flash",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Qwen3.8 Flash"
+      },
+      {
+        "text": "5,400",
+        "en": "5,400",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "5,400"
+      },
+      {
+        "text": "GLM-5.3-Flash",
+        "en": "GLM-5.3-Flash",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "GLM-5.3-Flash"
+      },
+      {
+        "text": "6,320",
+        "en": "6,320",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "6,320"
+      },
+      {
+        "text": "$60",
+        "en": "$60",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "$60"
+      },
+      {
+        "text": "GLM-5.3",
+        "en": "GLM-5.3",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "GLM-5.3"
+      },
+      {
+        "text": "6,600",
+        "en": "6,600",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "6,600"
+      },
+      {
+        "text": "$500",
+        "en": "$500",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "$500"
+      },
+      {
+        "text": "MiMo-V2.6-Flash",
+        "en": "MiMo-V2.6-Flash",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "MiMo-V2.6-Flash"
+      },
+      {
+        "text": "30,100",
+        "en": "30,100",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "30,100"
+      },
+      {
+        "text": "DeepSeek V4.1 Flash 1017",
+        "en": "DeepSeek V4.1 Flash 1017",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "DeepSeek V4.1 Flash 1017"
+      },
+      {
+        "text": "43,300",
+        "en": "43,300",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "43,300"
+      },
+      {
+        "text": "$100",
+        "en": "$100",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "$100"
+      },
+      {
+        "text": "Muse Spark 1.3 Contributor",
+        "en": "Muse Spark 1.3 Contributor",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Muse Spark 1.3 Contributor"
+      },
+      {
+        "text": "45,300",
+        "en": "45,300",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "45,300"
+      },
+      {
+        "text": "Beam Free",
+        "en": "Beam Free",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Beam Free 限时免费"
+      },
+      {
+        "text": "限时免费",
+        "en": "Limited time",
+        "zh": "限时免费",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<th<tr<tbody",
+        "context": "限时免费"
+      },
+      {
+        "text": "∞",
+        "en": "∞",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<td<tr<tbody<table#cl-25",
+        "context": "∞"
+      },
+      {
+        "text": "Hy4 flash Free",
+        "en": "Hy4 flash Free",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<th<tr<tbody<table#cl-25",
+        "context": "Hy4 flash Free 新的 限时免费"
+      },
+      {
+        "text": "新的",
+        "en": "New",
+        "zh": "新的",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<th<tr<tbody",
+        "context": "新的"
+      },
+      {
+        "text": "100",
+        "en": "100",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<td<tr<tfoot",
+        "context": "100"
+      },
+      {
+        "text": "1000",
+        "en": "1K",
+        "zh": "1000",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<td<tr<tfoot",
+        "context": "1000"
+      },
+      {
+        "text": "10000",
+        "en": "10K",
+        "zh": "10000",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<td<tr<tfoot",
+        "context": "10000"
+      },
+      {
+        "text": "查看全部 31 个模型",
+        "en": "View all 31 models",
+        "zh": "查看全部 31 个模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<section",
+        "context": "查看全部 31 个模型"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "搜索控制台（Ctrl K）",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "充值额度 Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go 产品",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<aside<div<div",
+        "context": "Go $10 /月，另加适用税费 精选的高性价比模型 已针对智能体编程进行测试 宽松的限额和可靠的访问 支付宝 订阅 Go Go Plus $40 /月，另加适用税费 包含 Go 的全部权益 更高的限额、更少的中断 为更大、要求更高的项目而生 支付宝 订阅 Go Plus Go Teams $20 /人/月，另加适用税费 你和一位队友 · 从今天起每月 $40 每位成员都有自己的 Go 限额 每个模型都有宽松的月度限额 整个工作区一张账"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /月，另加适用税费 精选的高性价比模型 已针对智能体编程进行测试 宽松的限额和可靠的访问 支付宝 订阅 Go Go Plus $40 /月，另加适用税费 包含 Go 的全部权益 更高的限额、更少的中断 为更大、要求更高的项目而生 支付宝 订阅 Go Plus Go Teams $20 /人/月，另加适用税费 你和一位队友 · 从今天起每月 $40 每位成员都有自己的 Go 限额 每个模型都有宽松的月度限额 整个工作区一张账"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go 付款方式：支付宝",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-19-trigger<div<div<section<section",
+        "context": "支付宝 订阅 Go"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go Plus",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /月，另加适用税费 精选的高性价比模型 已针对智能体编程进行测试 宽松的限额和可靠的访问 支付宝 订阅 Go Go Plus $40 /月，另加适用税费 包含 Go 的全部权益 更高的限额、更少的中断 为更大、要求更高的项目而生 支付宝 订阅 Go Plus Go Teams $20 /人/月，另加适用税费 你和一位队友 · 从今天起每月 $40 每位成员都有自己的 Go 限额 每个模型都有宽松的月度限额 整个工作区一张账"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go Plus 付款方式：支付宝",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-21-trigger<div<div<section<section",
+        "context": "支付宝 订阅 Go Plus"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go Teams",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<section<div<aside<div",
+        "context": "Go $10 /月，另加适用税费 精选的高性价比模型 已针对智能体编程进行测试 宽松的限额和可靠的访问 支付宝 订阅 Go Go Plus $40 /月，另加适用税费 包含 Go 的全部权益 更高的限额、更少的中断 为更大、要求更高的项目而生 支付宝 订阅 Go Plus Go Teams $20 /人/月，另加适用税费 你和一位队友 · 从今天起每月 $40 每位成员都有自己的 Go 限额 每个模型都有宽松的月度限额 整个工作区一张账"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go Teams 付款方式：支付宝",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-23-trigger<div<div<section<section",
+        "context": "支付宝 订阅 Go Teams"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go 模型请求限额",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<div<div<main",
+        "context": "限额 按模型估算的每 5 小时请求数和每月用量限额 Go Go Plus Go Teams 模型 估算请求数 / 5 小时 每月用量 Kimi K3.1 Pro 147 $15 Gemini 4 Argon 566 $30 Claude Haiku 5.5 3,850 $15 GPT-6 Luna 4,230 $15 Qwen3.8 Flash 5,400 $30 GLM-5.3-Flash 6,320 $60 GLM-5.3 6,60"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Go 模型用量",
+        "tag": "TABLE",
+        "visible": true,
+        "path": "table#cl-25<div<section<div<div",
+        "context": "模型 估算请求数 / 5 小时 每月用量 Kimi K3.1 Pro 147 $15 Gemini 4 Argon 566 $30 Claude Haiku 5.5 3,850 $15 GPT-6 Luna 4,230 $15 Qwen3.8 Flash 5,400 $30 GLM-5.3-Flash 6,320 $60 GLM-5.3 6,600 $500 MiMo-V2.6-Flash 30,100 $60 DeepSeek V4."
+      },
+      {
+        "attr": "aria-label",
+        "value": "Muse Spark 1.3 Contributor：部分地区可用",
+        "tag": "A",
+        "visible": true,
+        "path": "a<span<th<tr<tbody",
+        "context": "Muse Spark 1.3 Contributor"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Beam Free：部分地区可用",
+        "tag": "SPAN",
+        "visible": true,
+        "path": "span[role=img]<span<th<tr<tbody",
+        "context": "Beam Free 限时免费"
+      },
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "P 个人 充值额度 Ctrl K K 动态 Go 模型 提供商 控制 设置 使用微信支付开通 Go 新功能 使用微信支付开通 Go 使用微信支付订阅 Go，每月自动续订。 阅读更多 忽略 Go 订阅 人人可用的低成本编程模型 · Go Teams 为每位成员提供独立的限额。 了解更多 Go $10 /月，另加适用税费 精选的高性价比模型 已针对智能体编程进行测试 宽松的限额和可靠的访问 支付宝 订阅 Go Go Plus $40 /月，"
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

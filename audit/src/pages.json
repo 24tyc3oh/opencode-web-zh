@@ -1,0 +1,156 @@
+{
+  "$comment": "页面清单：enabled 控制 @match / manifest / 词条分层。新增页面时先改这里，再同步 main.user.js 头部 @match，最后运行 npm test。Console 的词条/规则仍来自 src/dict.extra.json / rules.extra.json；它的 dict/rules 为 null 表示不再额外挂载页面层。pre 指向页面预翻译脚本（如 status.js）：由 build-all.js 插到 local.js 之后、main.user.js 之前，引擎在 trCoreUncached 查词库前调用它；返回字符串即采用，返回 null 则继续查词库/规则，因此页面层可以“认领”日期、时长这类运行时拼出来的文本。",
+  "excludes": [],
+  "$excludes_note": "当前没有整页排除。四张营销页（teams/enterprise/support/integrations）在 0.2.12–0.2.15 用作用域白名单只译站壳，0.2.16 起改为整页翻译（用户要求正文也要中文，长文全部按整句词条翻，不靠单词拆译）。新增整页排除前先考虑作用域能否满足。",
+  "scopes": [
+    {
+      "label": "changelog-marketing",
+      "paths": [
+        "/changelog",
+        "/changelog/*"
+      ],
+      "scope": [
+        "header[data-component=\"topbar\"]",
+        "header[data-component=\"sidebar\"]",
+        "[data-component=\"site-menu-sheet\"]",
+        "div[data-component=\"changelog-toolbar\"]",
+        "nav[data-slot=\"entry-nav\"]",
+        "nav[data-component=\"changelog-neighbours\"]",
+        "footer[data-slot=\"meta\"]",
+        "footer[data-component=\"site-footer\"]",
+        "time[datetime]",
+        "nav[data-component=\"changelog-pages\"]"
+      ],
+      "note": "营销版更新日志（/changelog 列表与 206 个 /changelog/* 版本页）：只译站壳——顶栏、侧栏导航、展开菜单、筛选工具栏、返回/相邻版本导航、卡片底部元信息、站点页脚与日期；正文（发布说明）与版本号保持英文。选择器来自 0.2.18 实测 DOM，roots 列表页 25 / 版本页 8。"
+    }
+  ],
+  "$scopes_note": "作用域白名单：引擎只遍历 scope 里列出的选择器命中的子树（含这些元素自身的属性），其余正文保持英文；命中 paths 的页面同时不改标签页标题、不改 <html lang>。没有命中任何 paths 的页面行为不变（整页翻译）。当前只剩一条：营销版 changelog（/changelog 及 206 个版本页，0.2.18 新增），按用户「翻译量大就只译必要内容」的要求只译站壳与日期，正文与版本号保持英文。② console 版 changelog（/console/changelog）原本也是作用域页（只译导航/页脚/日期/返回链接），0.2.21 按用户要求改为整页翻译：移出 scopes，正文 12 条发布说明改为整句词条，标签页标题也随之译成「更新日志 | OpenCode 控制台」。四张营销页已在 0.2.16 改为整页翻译。",
+  "pages": {
+    "console": {
+      "label": "Console",
+      "enabled": true,
+      "matches": [
+        "https://opencode.ai/console",
+        "https://opencode.ai/console/*",
+        "https://www.opencode.ai/console",
+        "https://www.opencode.ai/console/*"
+      ],
+      "dict": null,
+      "rules": null,
+      "pre": null
+    },
+    "changelog": {
+      "label": "Changelog (marketing)",
+      "enabled": true,
+      "matches": [
+        "https://opencode.ai/changelog",
+        "https://opencode.ai/changelog/*",
+        "https://www.opencode.ai/changelog",
+        "https://www.opencode.ai/changelog/*"
+      ],
+      "dict": null,
+      "rules": null,
+      "pre": null,
+      "note": "0.2.18 启用：营销版更新日志走作用域白名单（见 scopes 的 changelog-marketing），只译站壳与日期，正文英文保留"
+    },
+    "status": {
+      "label": "Status",
+      "enabled": true,
+      "matches": [
+        "https://opencode.ai/status",
+        "https://opencode.ai/status/*",
+        "https://www.opencode.ai/status",
+        "https://www.opencode.ai/status/*"
+      ],
+      "dict": "status/dict.json",
+      "rules": "status/rules.json",
+      "pre": "status.js",
+      "note": "2.4.0 已启用；@match 已同步到 main.user.js，预翻译层经 build-all.js 打包，测试见 test-status.js"
+    },
+    "site": {
+      "label": "Marketing site (official zh routing)",
+      "enabled": true,
+      "matches": [
+        "https://opencode.ai/",
+        "https://opencode.ai/zh",
+        "https://opencode.ai/zh/*",
+        "https://opencode.ai/brand",
+        "https://opencode.ai/desktop",
+        "https://opencode.ai/mini",
+        "https://opencode.ai/mobile",
+        "https://opencode.ai/press",
+        "https://opencode.ai/sdk",
+        "https://opencode.ai/terminal",
+        "https://opencode.ai/legal",
+        "https://opencode.ai/product*",
+        "https://opencode.ai/data*",
+        "https://www.opencode.ai/",
+        "https://www.opencode.ai/zh",
+        "https://www.opencode.ai/zh/*",
+        "https://www.opencode.ai/brand",
+        "https://www.opencode.ai/desktop",
+        "https://www.opencode.ai/mini",
+        "https://www.opencode.ai/mobile",
+        "https://www.opencode.ai/press",
+        "https://www.opencode.ai/sdk",
+        "https://www.opencode.ai/terminal",
+        "https://www.opencode.ai/legal",
+        "https://www.opencode.ai/product*",
+        "https://www.opencode.ai/data*"
+      ],
+      "dict": null,
+      "rules": null,
+      "pre": null,
+      "zhRoutes": [
+        {
+          "en": "/",
+          "zh": "/zh"
+        },
+        {
+          "en": "/brand",
+          "zh": "/zh/brand"
+        },
+        {
+          "en": "/desktop",
+          "zh": "/zh/desktop"
+        },
+        {
+          "en": "/mini",
+          "zh": "/zh/mini"
+        },
+        {
+          "en": "/mobile",
+          "zh": "/zh/mobile"
+        },
+        {
+          "en": "/press",
+          "zh": "/zh/press"
+        },
+        {
+          "en": "/sdk",
+          "zh": "/zh/sdk"
+        },
+        {
+          "en": "/terminal",
+          "zh": "/zh/terminal"
+        },
+        {
+          "en": "/legal",
+          "zh": "/zh/legal"
+        },
+        {
+          "en": "/product",
+          "zh": "/zh/product",
+          "prefix": true
+        },
+        {
+          "en": "/data",
+          "zh": "/zh/data",
+          "prefix": true
+        }
+      ],
+      "note": "0.2.19 启用：营销站有官方简体中文版（/zh、/zh/data/*、/zh/product/* 等），这页不翻译、只做语言路由——中文模式把英文 URL 换成 /zh 版，英文模式反向换回，query 与 hash 原样保留。表里没有的路径（如 /changelog、/font）保持原样，仍由别的页面处理或完全不注入。"
+    }
+  },
+  "$site_note": "site 页的 zhRoutes 是「英文路径 ↔ 官方中文路径」对照表：命中这些路径时引擎不翻译（官方已是中文），只把 URL 换成当前语言对应的版本；因此它同时是「哪些页面不能翻译」的白名单，test-metadata 会校验每条路由都有 @match 覆盖。"
+}

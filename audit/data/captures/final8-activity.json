@@ -1,0 +1,3096 @@
+{
+  "summary": {
+    "name": "final8-activity",
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity",
+    "title": "动态 | OpenCode 控制台",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 61,
+      "afterText": 100,
+      "beforeAttrs": 39,
+      "untranslated": 5,
+      "untranslatedAttrs": 2,
+      "hidden": 66
+    },
+    "untranslated": [
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "SDK",
+        "en": "SDK",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-sdk<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "SDK"
+      },
+      {
+        "text": "Claude Code",
+        "en": "Claude Code",
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-18-trigger<div<div<div<div",
+        "context": "Claude Code"
+      },
+      {
+        "text": "claude",
+        "en": "claude",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "claude"
+      },
+      {
+        "text": "/model",
+        "en": "/model",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/model"
+      }
+    ],
+    "untranslatedAttrs": [
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      }
+    ],
+    "beforeTitle": "Activity | OpenCode Console"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity",
+    "title": "Activity | OpenCode Console",
+    "lang": "en",
+    "text": "P\nPersonal\nBilling\nCtrl K\nK\nActivity\nGo\nModels\nProviders\nControls\nSettings\nPay for Go with WeChat Pay\n\nWhat’s new\n\nPay for Go with WeChat Pay\n\nSubscribe to Go with WeChat Pay and it renews automatically each month.\n\nRead more\nDismiss\nConnect a client\nOnce connected you can access everything available in Console. Not installed yet?\n·\nDownload OpenCode\nDesktop\nTerminal\nHeadless / CI\nOther agents\nSDK\n1\nSet up Claude Code\nRun this in your terminal, approve the sign-in in your browser and pick Personal. Setup guide\nClaude Code\nnpx @opencode/console setup claude-code\n2\nChoose a model\nStart claude and run /model to see the models this workspace can use.\nDismiss guide\nWill be accessible again from the user menu\nWorkspace usage\n·\nMy usage\n\nYour requests, cost and limit\n\nLeaderboard\n\nWho’s spending the most\n\nBilling\n\nPay as you go\n\nGet started\nChecking progress…\nStep 1\n·\nConnect a client\n\nSign in from OpenCode, or set up another coding agent.\n\nShow guide\nDismiss\nLogs\n\nLast 40 requests\n\nDetails\nAudit\n\nDetails",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "Billing"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-4-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Settings",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Settings"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "What’s new",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "What’s new"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#cl-7-title<div<div<div[role=group]<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "Subscribe to Go with WeChat Pay and it renews automatically each month."
+      },
+      {
+        "text": "Read more",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Read more"
+      },
+      {
+        "text": "Dismiss",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Dismiss"
+      },
+      {
+        "text": "Connect a client",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2#cl-10-title<div<header<section<div",
+        "context": "Connect a client"
+      },
+      {
+        "text": "Once connected you can access everything available in Console. Not installed yet?",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "Once connected you can access everything available in Console. Not installed yet?"
+      },
+      {
+        "text": "·",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "·"
+      },
+      {
+        "text": "Download OpenCode",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<div<div<header<section",
+        "context": "Download OpenCode"
+      },
+      {
+        "text": "Desktop",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-desktop<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "Desktop"
+      },
+      {
+        "text": "Terminal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-terminal<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "Terminal"
+      },
+      {
+        "text": "Headless / CI",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-cli<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "Headless / CI"
+      },
+      {
+        "text": "Other agents",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-agents<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "Other agents"
+      },
+      {
+        "text": "SDK",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-sdk<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "SDK"
+      },
+      {
+        "text": "1",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-agents",
+        "context": "1"
+      },
+      {
+        "text": "Set up Claude Code",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Set up Claude Code"
+      },
+      {
+        "text": "Run this in your terminal, approve the sign-in in your browser and pick",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Run this in your terminal, approve the sign-in in your browser and pick Personal. Setup guide"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "Personal"
+      },
+      {
+        "text": ".",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Run this in your terminal, approve the sign-in in your browser and pick Personal. Setup guide"
+      },
+      {
+        "text": "Setup guide",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<div<div<div<div",
+        "context": "Setup guide"
+      },
+      {
+        "text": "Claude Code",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-18-trigger<div<div<div<div",
+        "context": "Claude Code"
+      },
+      {
+        "text": "2",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-agents",
+        "context": "2"
+      },
+      {
+        "text": "Choose a model",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Choose a model"
+      },
+      {
+        "text": "Start",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Start claude and run /model to see the models this workspace can use."
+      },
+      {
+        "text": "claude",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "claude"
+      },
+      {
+        "text": "and run",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Start claude and run /model to see the models this workspace can use."
+      },
+      {
+        "text": "/model",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/model"
+      },
+      {
+        "text": "to see the models this workspace can use.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Start claude and run /model to see the models this workspace can use."
+      },
+      {
+        "text": "Dismiss guide",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<footer<div<div#cl-10-more<section",
+        "context": "Dismiss guide"
+      },
+      {
+        "text": "Will be accessible again from the user menu",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<footer<div<div#cl-10-more<section",
+        "context": "Will be accessible again from the user menu"
+      },
+      {
+        "text": "Workspace usage",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "Workspace usage"
+      },
+      {
+        "text": "·",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "·"
+      },
+      {
+        "text": "My usage",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "My usage"
+      },
+      {
+        "text": "Your requests, cost and limit",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<section<div",
+        "context": "Your requests, cost and limit"
+      },
+      {
+        "text": "Leaderboard",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "Leaderboard"
+      },
+      {
+        "text": "Who’s spending the most",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<section<div",
+        "context": "Who’s spending the most"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "Billing"
+      },
+      {
+        "text": "Pay as you go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<div<section",
+        "context": "Pay as you go"
+      },
+      {
+        "text": "Get started",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<header<section<aside",
+        "context": "Get started"
+      },
+      {
+        "text": "Checking progress…",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "Checking progress…"
+      },
+      {
+        "text": "Step",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "Step 1"
+      },
+      {
+        "text": "1",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "Step 1"
+      },
+      {
+        "text": "Connect a client",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "Connect a client"
+      },
+      {
+        "text": "Sign in from OpenCode, or set up another coding agent.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Sign in from OpenCode, or set up another coding agent."
+      },
+      {
+        "text": "Show guide",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div<div<div",
+        "context": "Show guide"
+      },
+      {
+        "text": "Dismiss",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<section<aside<div<div",
+        "context": "Dismiss"
+      },
+      {
+        "text": "Logs",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "Logs"
+      },
+      {
+        "text": "Last 40 requests",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<section<aside",
+        "context": "Last 40 requests"
+      },
+      {
+        "text": "Details",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<section<aside",
+        "context": "Details"
+      },
+      {
+        "text": "Audit",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "Audit"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "1",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-desktop",
+        "context": "1"
+      },
+      {
+        "text": "Install OpenCode Desktop",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Install OpenCode Desktop"
+      },
+      {
+        "text": "Skip this if you already have it.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Skip this if you already have it."
+      },
+      {
+        "text": "Download for",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Download for Windows"
+      },
+      {
+        "text": "Windows",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Download for Windows"
+      },
+      {
+        "text": "Other platforms",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-12-trigger<div<div<div<div",
+        "context": "Other platforms"
+      },
+      {
+        "text": "2",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-desktop",
+        "context": "2"
+      },
+      {
+        "text": "Connect this workspace",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Connect this workspace"
+      },
+      {
+        "text": "In the app, choose",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "In the app, choose Connect provider → OpenCode Console. Your browser opens; approve the sign-in and pick Personal."
+      },
+      {
+        "text": "Connect provider → OpenCode Console",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "Connect provider → OpenCode Console"
+      },
+      {
+        "text": ". Your browser opens; approve the sign-in and pick",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "In the app, choose Connect provider → OpenCode Console. Your browser opens; approve the sign-in and pick Personal."
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "Personal"
+      },
+      {
+        "text": ".",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "In the app, choose Connect provider → OpenCode Console. Your browser opens; approve the sign-in and pick Personal."
+      },
+      {
+        "text": "3",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-desktop",
+        "context": "3"
+      },
+      {
+        "text": "Choose a model",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Choose a model"
+      },
+      {
+        "text": "Pick a model from the model selector, or run",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Pick a model from the model selector, or run /models in the prompt."
+      },
+      {
+        "text": "/models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/models"
+      },
+      {
+        "text": "in the prompt.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Pick a model from the model selector, or run /models in the prompt."
+      },
+      {
+        "text": "1",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-terminal",
+        "context": "1"
+      },
+      {
+        "text": "Install OpenCode",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Install OpenCode"
+      },
+      {
+        "text": "npm",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-14-trigger<div<div<div<div",
+        "context": "npm"
+      },
+      {
+        "text": "2",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-terminal",
+        "context": "2"
+      },
+      {
+        "text": "Connect this workspace",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Connect this workspace"
+      },
+      {
+        "text": "Start",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Start opencode, run /connect, and choose OpenCode Console. Approve the sign-in in your browser."
+      },
+      {
+        "text": "opencode",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "opencode"
+      },
+      {
+        "text": ", run",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Start opencode, run /connect, and choose OpenCode Console. Approve the sign-in in your browser."
+      },
+      {
+        "text": "/connect",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/connect"
+      },
+      {
+        "text": ", and choose",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Start opencode, run /connect, and choose OpenCode Console. Approve the sign-in in your browser."
+      },
+      {
+        "text": "OpenCode Console",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "OpenCode Console"
+      },
+      {
+        "text": ". Approve the sign-in in your browser.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Start opencode, run /connect, and choose OpenCode Console. Approve the sign-in in your browser."
+      },
+      {
+        "text": "3",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-terminal",
+        "context": "3"
+      },
+      {
+        "text": "Choose a model",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Choose a model"
+      },
+      {
+        "text": "Run",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Run /models to see the models this workspace can use."
+      },
+      {
+        "text": "/models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/models"
+      },
+      {
+        "text": "to see the models this workspace can use.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Run /models to see the models this workspace can use."
+      },
+      {
+        "text": "1",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-cli",
+        "context": "1"
+      },
+      {
+        "text": "Sign in from the command line",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Sign in from the command line"
+      },
+      {
+        "text": "For scripts, CI or an existing install. Not installed yet? Use the",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "For scripts, CI or an existing install. Not installed yet? Use the Terminal tab first."
+      },
+      {
+        "text": "Terminal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "Terminal"
+      },
+      {
+        "text": "tab first.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "For scripts, CI or an existing install. Not installed yet? Use the Terminal tab first."
+      },
+      {
+        "text": "V2 (default)",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-16-trigger<div<div<div<div",
+        "context": "V2 (default)"
+      },
+      {
+        "text": "2",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-cli",
+        "context": "2"
+      },
+      {
+        "text": "Choose a model",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Choose a model"
+      },
+      {
+        "text": "Run",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Run /models in the terminal or Desktop app, to see available models."
+      },
+      {
+        "text": "/models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/models"
+      },
+      {
+        "text": "in the terminal or Desktop app, to see available models.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Run /models in the terminal or Desktop app, to see available models."
+      },
+      {
+        "text": "1",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-sdk",
+        "context": "1"
+      },
+      {
+        "text": "Create an API key",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Create an API key"
+      },
+      {
+        "text": "Create a service account for your app or CI, then add a key to it. The key is shown once and only works in this workspace.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Create a service account for your app or CI, then add a key to it. The key is shown once and only works in this workspace."
+      },
+      {
+        "text": "Create API key",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<div<div<div<div",
+        "context": "Create API key"
+      },
+      {
+        "text": "2",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-sdk",
+        "context": "2"
+      },
+      {
+        "text": "Make a request",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Make a request"
+      },
+      {
+        "text": "Console serves OpenAI, Anthropic and Gemini-compatible APIs. Swap the base URL in your existing client.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Console serves OpenAI, Anthropic and Gemini-compatible APIs. Swap the base URL in your existing client."
+      },
+      {
+        "text": "cURL",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "cURL"
+      },
+      {
+        "text": "TypeScript",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "TypeScript"
+      },
+      {
+        "text": "Python",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "Python"
+      },
+      {
+        "text": "See all models with GET",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "See all models with GET https://opencode.ai/inference/v1/models"
+      },
+      {
+        "text": "https://opencode.ai/inference",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "See all models with GET https://opencode.ai/inference/v1/models"
+      },
+      {
+        "text": "/v1/models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "See all models with GET https://opencode.ai/inference/v1/models"
+      },
+      {
+        "text": "·",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "·"
+      },
+      {
+        "text": "Inference API docs",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<div<div<div<div",
+        "context": "Inference API docs"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "Switch workspace: Personal",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-1-trigger<div<div<nav<div",
+        "context": "P Personal"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Open billing drawer",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<span[role=none]<div<div<nav",
+        "context": "Billing"
+      },
+      {
+        "attr": "title",
+        "value": "Search console (Ctrl K)",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search console",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "What's new",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<div<div",
+        "context": "Pay for Go with WeChat Pay What’s new Pay for Go with WeChat Pay Subscribe to Go with WeChat Pay and it renews automatically each month. Read more Dismiss"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Collapse guide",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<header<section<div<div",
+        "context": "Connect a client Once connected you can access everything available in Console. Not installed yet? · Download OpenCode"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Client",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=tablist]<div#tabs-cl-11<div<div#cl-10-more<section",
+        "context": "Desktop Terminal Headless / CI Other agents SDK 1 Set up Claude Code Run this in your terminal, approve the sign-in in your browser and pick Personal. Setup guide Claude Code npx @opencode/console setup claude-code 2 Cho"
+      },
+      {
+        "attr": "title",
+        "value": "Download for Windows (x64)",
+        "tag": "A",
+        "visible": false,
+        "path": "a<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Installation method",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button#dropdownmenu-cl-14-trigger<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "Copy command",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Copy command",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "OpenCode version",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button#dropdownmenu-cl-16-trigger<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "Copy command",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Copy command",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Coding agent",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-18-trigger<div<div<div<div",
+        "context": "Claude Code npx @opencode/console setup claude-code"
+      },
+      {
+        "attr": "title",
+        "value": "Copy command",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "npx @opencode/console setup claude-code"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Copy command",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "npx @opencode/console setup claude-code"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Language",
+        "tag": "DIV",
+        "visible": false,
+        "path": "div[role=group]<div<div<div<div#tabs-cl-11-content-sdk",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "Copy snippet",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Copy snippet",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Workspace usage",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<div<div<div",
+        "context": "Connect a client Once connected you can access everything available in Console. Not installed yet? · Download OpenCode Desktop Terminal Headless / CI Other agents SDK 1 Set up Claude Code Run this in your terminal, appro"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Loading workspace usage",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=status]<section<div<div<div",
+        "context": "Workspace usage ·"
+      },
+      {
+        "attr": "aria-label",
+        "value": "My usage",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<div<div<div",
+        "context": "My usage Your requests, cost and limit Leaderboard Who’s spending the most Billing Pay as you go"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Loading personal",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=status]<section<div<div<div",
+        "context": "My usage Your requests, cost and limit"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Leaderboard",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<div<div<div",
+        "context": "My usage Your requests, cost and limit Leaderboard Who’s spending the most Billing Pay as you go"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Loading leaderboard",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=status]<section<div<div<div",
+        "context": "Leaderboard Who’s spending the most"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Billing",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<div<div<div<div",
+        "context": "My usage Your requests, cost and limit Leaderboard Who’s spending the most Billing Pay as you go"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Loading billing",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=status]<section<div<div<div",
+        "context": "Billing Pay as you go"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Get started",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<aside<div<div<main",
+        "context": "Get started Checking progress… Step 1 · Connect a client Sign in from OpenCode, or set up another coding agent. Show guide Dismiss Logs Last 40 requests Details Audit Details"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Previous step",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<header<section<aside",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Next step",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<header<section<aside",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Logs",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<aside<div<div<main",
+        "context": "Get started Checking progress… Step 1 · Connect a client Sign in from OpenCode, or set up another coding agent. Show guide Dismiss Logs Last 40 requests Details Audit Details"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Logs details",
+        "tag": "A",
+        "visible": true,
+        "path": "a<div<section<aside<div",
+        "context": "Logs Last 40 requests Details"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Loading logs",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=status]<section<aside<div<div",
+        "context": "Logs Last 40 requests Details"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Audit",
+        "tag": "SECTION",
+        "visible": true,
+        "path": "section<aside<div<div<main",
+        "context": "Get started Checking progress… Step 1 · Connect a client Sign in from OpenCode, or set up another coding agent. Show guide Dismiss Logs Last 40 requests Details Audit Details"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Audit details",
+        "tag": "A",
+        "visible": true,
+        "path": "a<div<section<aside<div",
+        "context": "Audit Details"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Loading audit",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=status]<section<aside<div<div",
+        "context": "Audit Details"
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity",
+    "title": "动态 | OpenCode 控制台",
+    "lang": "zh-CN",
+    "text": "P\n个人\n充值额度\nCtrl K\nK\n动态\nGo\n模型\n提供商\n控制\n设置\n使用微信支付开通 Go\n\n新功能\n\n使用微信支付开通 Go\n\n使用微信支付订阅 Go，每月自动续订。\n\n阅读更多\n忽略\n连接客户端\n连接后，您就可以访问 Console 中提供的所有内容。还没有安装吗？\n·\n下载 OpenCode\n桌面端\n终端\n无头 / CI\n其他智能体\nSDK\n1\n设置 Claude Code\n在终端中运行此命令，在浏览器中批准登录，然后选择 个人. 设置指南\nClaude Code\nnpx @opencode/console setup claude-code\n2\n选择模型\n启动 claude 并运行 /model 以查看此工作区可用的模型。\n关闭指南\n可再次从用户菜单中打开\n$0.00\n工作区用量\n用量详情\n$2\n$1\n$0.50\n$0\n11 月 1 日\n11 月 10 日\n11 月 20 日\n11 月 30 日\n用量\n预计\n我的用量\n\n您的请求、费用和限额\n\n$0.00\n请求\n0\nToken\n0\n个人限额\n无\nL\n排行榜\n\n成员开始发起请求后，\n支出会显示在这里。\n\n本周（UTC）。所有发起推理请求的成员的平均值。\n账单\n\n按量付费\n\n可用额度\n$0.00\n支付方式\n无\n开始使用付费模型\n·\n充值额度\n无支出限额\n·\n添加限额\n开始使用\n0/3 个必须项\n·\n0/2 个可选项\n第 1 步\n·\n连接客户端\n\n从 OpenCode 登录，或设置其他编码智能体。\n\n显示指南\n忽略\n日志\n\n最近 7 天没有请求\n\n详情\n没有最近的请求。\n审计\n\n本周有 4 项更改\n\n详情\nkiznd@outlook.com创建\n11 月 18 日\nS\n系统\n已创建 账单设置\n11 月 18 日\nS\n系统\n已创建 OpenCode\n11 月 18 日\nS\n系统\n个人创建\n11 月 18 日\nS\n系统\n\n自 11 月 18 日起记录。\n\n中",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "充值额度",
+        "en": "Add credits",
+        "zh": "充值额度",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "充值额度"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-4-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "提供商"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "控制"
+      },
+      {
+        "text": "设置",
+        "en": "Settings",
+        "zh": "设置",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "设置"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "新功能",
+        "en": "What’s new",
+        "zh": "新功能",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "新功能"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "P",
+        "path": "p#cl-7-title<div<div<div[role=group]<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "使用微信支付订阅 Go，每月自动续订。",
+        "en": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "zh": "使用微信支付订阅 Go，每月自动续订。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "使用微信支付订阅 Go，每月自动续订。"
+      },
+      {
+        "text": "阅读更多",
+        "en": "Read more",
+        "zh": "阅读更多",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "阅读更多"
+      },
+      {
+        "text": "忽略",
+        "en": "Dismiss",
+        "zh": "忽略",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "忽略"
+      },
+      {
+        "text": "连接客户端",
+        "en": "Connect a client",
+        "zh": "连接客户端",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2#cl-10-title<div<header<section<div",
+        "context": "连接客户端"
+      },
+      {
+        "text": "连接后，您就可以访问 Console 中提供的所有内容。还没有安装吗？",
+        "en": "Once connected you can access everything available in Console. Not installed yet?",
+        "zh": "连接后，您就可以访问 Console 中提供的所有内容。还没有安装吗？",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "连接后，您就可以访问 Console 中提供的所有内容。还没有安装吗？"
+      },
+      {
+        "text": "·",
+        "en": "·",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "·"
+      },
+      {
+        "text": "下载 OpenCode",
+        "en": "Download OpenCode",
+        "zh": "下载 OpenCode",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<div<header<section",
+        "context": "下载 OpenCode"
+      },
+      {
+        "text": "桌面端",
+        "en": "Desktop",
+        "zh": "桌面端",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-desktop<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "桌面端"
+      },
+      {
+        "text": "终端",
+        "en": "Terminal",
+        "zh": "终端",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-terminal<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "终端"
+      },
+      {
+        "text": "无头 / CI",
+        "en": "Headless / CI",
+        "zh": "无头 / CI",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-cli<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "无头 / CI"
+      },
+      {
+        "text": "其他智能体",
+        "en": "Other agents",
+        "zh": "其他智能体",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-agents<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "其他智能体"
+      },
+      {
+        "text": "SDK",
+        "en": "SDK",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button#tabs-cl-11-trigger-sdk<div[role=tablist]<div#tabs-cl-11<div",
+        "context": "SDK"
+      },
+      {
+        "text": "1",
+        "en": "1",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-agents",
+        "context": "1"
+      },
+      {
+        "text": "设置 Claude Code",
+        "en": "Set up Claude Code",
+        "zh": "设置 Claude Code",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "设置 Claude Code"
+      },
+      {
+        "text": "在终端中运行此命令，在浏览器中批准登录，然后选择",
+        "en": "Run this in your terminal, approve the sign-in in your browser and pick",
+        "zh": "在终端中运行此命令，在浏览器中批准登录，然后选择",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "在终端中运行此命令，在浏览器中批准登录，然后选择 个人. 设置指南"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "个人"
+      },
+      {
+        "text": ".",
+        "en": ".",
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "在终端中运行此命令，在浏览器中批准登录，然后选择 个人. 设置指南"
+      },
+      {
+        "text": "设置指南",
+        "en": "Setup guide",
+        "zh": "设置指南",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<div<div<div",
+        "context": "设置指南"
+      },
+      {
+        "text": "Claude Code",
+        "en": "Claude Code",
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-18-trigger<div<div<div<div",
+        "context": "Claude Code"
+      },
+      {
+        "text": "2",
+        "en": "2",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-agents",
+        "context": "2"
+      },
+      {
+        "text": "选择模型",
+        "en": "Choose a model",
+        "zh": "选择模型",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "选择模型"
+      },
+      {
+        "text": "启动",
+        "en": "Start ",
+        "zh": "启动 ",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "启动 claude 并运行 /model 以查看此工作区可用的模型。"
+      },
+      {
+        "text": "claude",
+        "en": "claude",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "claude"
+      },
+      {
+        "text": "并运行",
+        "en": " and run ",
+        "zh": " 并运行 ",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "启动 claude 并运行 /model 以查看此工作区可用的模型。"
+      },
+      {
+        "text": "/model",
+        "en": "/model",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/model"
+      },
+      {
+        "text": "以查看此工作区可用的模型。",
+        "en": " to see the models this workspace can use.",
+        "zh": " 以查看此工作区可用的模型。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "启动 claude 并运行 /model 以查看此工作区可用的模型。"
+      },
+      {
+        "text": "关闭指南",
+        "en": "Dismiss guide",
+        "zh": "关闭指南",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<footer<div<div#cl-10-more<section",
+        "context": "关闭指南"
+      },
+      {
+        "text": "可再次从用户菜单中打开",
+        "en": "Will be accessible again from the user menu",
+        "zh": "可再次从用户菜单中打开",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<footer<div<div#cl-10-more<section",
+        "context": "可再次从用户菜单中打开"
+      },
+      {
+        "text": "$0.00",
+        "en": "$0.00",
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<h1<div<div<section",
+        "context": "$0.00"
+      },
+      {
+        "text": "工作区用量",
+        "en": "Workspace usage",
+        "zh": "工作区用量",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<section",
+        "context": "工作区用量"
+      },
+      {
+        "text": "用量详情",
+        "en": "Usage details",
+        "zh": "用量详情",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<section<div",
+        "context": "用量详情"
+      },
+      {
+        "text": "11 月 1 日",
+        "en": "NOV 1",
+        "zh": "11 月 1 日",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<section<div",
+        "context": "11 月 1 日"
+      },
+      {
+        "text": "11 月 10 日",
+        "en": "NOV 10",
+        "zh": "11 月 10 日",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<section<div",
+        "context": "11 月 10 日"
+      },
+      {
+        "text": "11 月 20 日",
+        "en": "NOV 20",
+        "zh": "11 月 20 日",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<section<div",
+        "context": "11 月 20 日"
+      },
+      {
+        "text": "11 月 30 日",
+        "en": "NOV 30",
+        "zh": "11 月 30 日",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<section<div",
+        "context": "11 月 30 日"
+      },
+      {
+        "text": "用量",
+        "en": "Usage",
+        "zh": "用量",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<section<div",
+        "context": "用量"
+      },
+      {
+        "text": "预计",
+        "en": "Forecast",
+        "zh": "预计",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<section<div",
+        "context": "预计"
+      },
+      {
+        "text": "我的用量",
+        "en": "My usage",
+        "zh": "我的用量",
+        "translated": true,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "我的用量"
+      },
+      {
+        "text": "您的请求、费用和限额",
+        "en": "Your requests, cost and limit",
+        "zh": "您的请求、费用和限额",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<section<div",
+        "context": "您的请求、费用和限额"
+      },
+      {
+        "text": "$0.00",
+        "en": "$0.00",
+        "zh": null,
+        "translated": false,
+        "tag": "STRONG",
+        "path": "strong<div<section<div<div",
+        "context": "$0.00"
+      },
+      {
+        "text": "请求",
+        "en": "Requests",
+        "zh": "请求",
+        "translated": true,
+        "tag": "DT",
+        "path": "dt<div<dl<section<div",
+        "context": "请求"
+      },
+      {
+        "text": "0",
+        "en": "0",
+        "zh": null,
+        "translated": false,
+        "tag": "DD",
+        "path": "dd<div<dl<section<div",
+        "context": "0"
+      },
+      {
+        "text": "Token",
+        "en": "Tokens",
+        "zh": "Token",
+        "translated": true,
+        "tag": "DT",
+        "path": "dt<div<dl<section<div",
+        "context": "Token"
+      },
+      {
+        "text": "个人限额",
+        "en": "Personal limit",
+        "zh": "个人限额",
+        "translated": true,
+        "tag": "DT",
+        "path": "dt<div<dl<section<div",
+        "context": "个人限额"
+      },
+      {
+        "text": "无",
+        "en": "None",
+        "zh": "无",
+        "translated": true,
+        "tag": "DD",
+        "path": "dd<div<dl<section<div",
+        "context": "无"
+      },
+      {
+        "text": "L",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<div<div<section",
+        "context": "L"
+      },
+      {
+        "text": "排行榜",
+        "en": "Leaderboard",
+        "zh": "排行榜",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<section<div",
+        "context": "排行榜"
+      },
+      {
+        "text": "成员开始发起请求后，",
+        "en": "Spend",
+        "zh": "成员开始发起请求后，",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<section<div",
+        "context": "成员开始发起请求后， 支出会显示在这里。"
+      },
+      {
+        "text": "支出会显示在这里。",
+        "en": "members start making requests.",
+        "zh": "支出会显示在这里。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<section<div",
+        "context": "成员开始发起请求后， 支出会显示在这里。"
+      },
+      {
+        "text": "账单",
+        "en": "Billing",
+        "zh": "账单",
+        "translated": true,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "账单"
+      },
+      {
+        "text": "按量付费",
+        "en": "Pay as you go",
+        "zh": "按量付费",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<p<div<div<section",
+        "context": "按量付费"
+      },
+      {
+        "text": "可用额度",
+        "en": "Available credit",
+        "zh": "可用额度",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<section<div<div",
+        "context": "可用额度"
+      },
+      {
+        "text": "支付方式",
+        "en": "Payment method",
+        "zh": "支付方式",
+        "translated": true,
+        "tag": "DT",
+        "path": "dt<div<dl<section<div",
+        "context": "支付方式"
+      },
+      {
+        "text": "无",
+        "en": "None",
+        "zh": "无",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<dd<div<dl",
+        "context": "无"
+      },
+      {
+        "text": "开始使用付费模型",
+        "en": "Start using paid models",
+        "zh": "开始使用付费模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<section<div<div",
+        "context": "开始使用付费模型"
+      },
+      {
+        "text": "·",
+        "en": "·",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<section<div<div",
+        "context": "·"
+      },
+      {
+        "text": "充值额度",
+        "en": "Add credits",
+        "zh": "充值额度",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<section<div<div",
+        "context": "充值额度"
+      },
+      {
+        "text": "无支出限额",
+        "en": "No spend limits",
+        "zh": "无支出限额",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<section<div<div",
+        "context": "无支出限额"
+      },
+      {
+        "text": "添加限额",
+        "en": "Add limit",
+        "zh": "添加限额",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<section<div<div",
+        "context": "添加限额"
+      },
+      {
+        "text": "开始使用",
+        "en": "Get started",
+        "zh": "开始使用",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<header<section<aside",
+        "context": "开始使用"
+      },
+      {
+        "text": "0/3",
+        "en": "0",
+        "zh": "0/3 ",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "0/3 个必须项"
+      },
+      {
+        "text": "个必须项",
+        "en": " required",
+        "zh": "个必须项",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "0/3 个必须项"
+      },
+      {
+        "text": "0/2",
+        "en": "0",
+        "zh": "0/2 ",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "0/2 个可选项"
+      },
+      {
+        "text": "个可选项",
+        "en": " optional",
+        "zh": "个可选项",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<header<section",
+        "context": "0/2 个可选项"
+      },
+      {
+        "text": "第 1",
+        "en": "Step ",
+        "zh": "第 1 ",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "第 1 步"
+      },
+      {
+        "text": "步",
+        "en": "1",
+        "zh": "步",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "第 1 步"
+      },
+      {
+        "text": "·",
+        "en": "·",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "·"
+      },
+      {
+        "text": "连接客户端",
+        "en": "Connect a client",
+        "zh": "连接客户端",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "连接客户端"
+      },
+      {
+        "text": "从 OpenCode 登录，或设置其他编码智能体。",
+        "en": "Sign in from OpenCode, or set up another coding agent.",
+        "zh": "从 OpenCode 登录，或设置其他编码智能体。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "从 OpenCode 登录，或设置其他编码智能体。"
+      },
+      {
+        "text": "显示指南",
+        "en": "Show guide",
+        "zh": "显示指南",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<div<div<div",
+        "context": "显示指南"
+      },
+      {
+        "text": "忽略",
+        "en": "Dismiss",
+        "zh": "忽略",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<section<aside<div<div",
+        "context": "忽略"
+      },
+      {
+        "text": "日志",
+        "en": "Logs",
+        "zh": "日志",
+        "translated": true,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "日志"
+      },
+      {
+        "text": "最近 7 天没有请求",
+        "en": "No requests in the last 7 days",
+        "zh": "最近 7 天没有请求",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<section<aside",
+        "context": "最近 7 天没有请求"
+      },
+      {
+        "text": "详情",
+        "en": "Details",
+        "zh": "详情",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<section<aside",
+        "context": "详情"
+      },
+      {
+        "text": "审计",
+        "en": "Audit",
+        "zh": "审计",
+        "translated": true,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "审计"
+      },
+      {
+        "text": "本周有 4 项更改",
+        "en": "4 changes this week",
+        "zh": "本周有 4 项更改",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<section<aside",
+        "context": "本周有 4 项更改"
+      },
+      {
+        "text": "kiznd@outlook.com创建",
+        "en": "Created kiznd@outlook.com",
+        "zh": "kiznd@outlook.com创建",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<a",
+        "context": "kiznd@outlook.com创建 11 月 18 日 S 系统"
+      },
+      {
+        "text": "11 月 18 日",
+        "en": "Nov 18",
+        "zh": "11 月 18 日",
+        "translated": true,
+        "tag": "TIME",
+        "path": "time<div<div<a<div",
+        "context": "kiznd@outlook.com创建 11 月 18 日 S 系统"
+      },
+      {
+        "text": "S",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<a<div",
+        "context": "kiznd@outlook.com创建 11 月 18 日 S 系统"
+      },
+      {
+        "text": "系统",
+        "en": "System",
+        "zh": "系统",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<a",
+        "context": "kiznd@outlook.com创建 11 月 18 日 S 系统"
+      },
+      {
+        "text": "已创建 账单设置",
+        "en": "Created Billing settings",
+        "zh": "已创建 账单设置",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<a",
+        "context": "已创建 账单设置 11 月 18 日 S 系统"
+      },
+      {
+        "text": "已创建 OpenCode",
+        "en": "Created OpenCode",
+        "zh": "已创建 OpenCode",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<a",
+        "context": "已创建 OpenCode 11 月 18 日 S 系统"
+      },
+      {
+        "text": "个人创建",
+        "en": "Created Personal",
+        "zh": "个人创建",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<a",
+        "context": "个人创建 11 月 18 日 S 系统"
+      },
+      {
+        "text": "自 11 月 18",
+        "en": "Recorded since ",
+        "zh": "自 11 月 18 ",
+        "translated": true,
+        "tag": "P",
+        "path": "p<section<aside<div<div",
+        "context": "自 11 月 18 日起记录。"
+      },
+      {
+        "text": "日",
+        "en": "Nov 18",
+        "zh": "日",
+        "translated": true,
+        "tag": "P",
+        "path": "p<section<aside<div<div",
+        "context": "自 11 月 18 日起记录。"
+      },
+      {
+        "text": "起记录。",
+        "en": ".",
+        "zh": "起记录。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<section<aside<div<div",
+        "context": "自 11 月 18 日起记录。"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "1",
+        "en": "1",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-desktop",
+        "context": "1"
+      },
+      {
+        "text": "安装 OpenCode 桌面版",
+        "en": "Install OpenCode Desktop",
+        "zh": "安装 OpenCode 桌面版",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "安装 OpenCode 桌面版"
+      },
+      {
+        "text": "如果已安装，可跳过此步骤。",
+        "en": "Skip this if you already have it.",
+        "zh": "如果已安装，可跳过此步骤。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "如果已安装，可跳过此步骤。"
+      },
+      {
+        "text": "下载 Windows",
+        "en": "Download for ",
+        "zh": "下载 Windows ",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "下载 Windows 版"
+      },
+      {
+        "text": "版",
+        "en": "Windows",
+        "zh": "版",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "下载 Windows 版"
+      },
+      {
+        "text": "其他平台",
+        "en": "Other platforms",
+        "zh": "其他平台",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-12-trigger<div<div<div<div",
+        "context": "其他平台"
+      },
+      {
+        "text": "2",
+        "en": "2",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-desktop",
+        "context": "2"
+      },
+      {
+        "text": "连接此工作区",
+        "en": "Connect this workspace",
+        "zh": "连接此工作区",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "连接此工作区"
+      },
+      {
+        "text": "在应用中，选择",
+        "en": "In the app, choose ",
+        "zh": "在应用中，选择",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "在应用中，选择连接提供商 → OpenCode 控制台。您的浏览器将会打开；批准登录并选择个人。"
+      },
+      {
+        "text": "连接提供商 → OpenCode 控制台",
+        "en": "Connect provider → OpenCode Console",
+        "zh": "连接提供商 → OpenCode 控制台",
+        "translated": true,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "连接提供商 → OpenCode 控制台"
+      },
+      {
+        "text": "。您的浏览器将会打开；批准登录并选择",
+        "en": ". Your browser opens; approve the sign-in and pick ",
+        "zh": "。您的浏览器将会打开；批准登录并选择",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "在应用中，选择连接提供商 → OpenCode 控制台。您的浏览器将会打开；批准登录并选择个人。"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "个人"
+      },
+      {
+        "text": "。",
+        "en": ".",
+        "zh": "。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "在应用中，选择连接提供商 → OpenCode 控制台。您的浏览器将会打开；批准登录并选择个人。"
+      },
+      {
+        "text": "3",
+        "en": "3",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-desktop",
+        "context": "3"
+      },
+      {
+        "text": "选择模型",
+        "en": "Choose a model",
+        "zh": "选择模型",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "选择模型"
+      },
+      {
+        "text": "从模型选择器中选择一个模型，或在提示符中运行",
+        "en": "Pick a model from the model selector, or run ",
+        "zh": "从模型选择器中选择一个模型，或在提示符中运行 ",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "从模型选择器中选择一个模型，或在提示符中运行 /models。"
+      },
+      {
+        "text": "/models",
+        "en": "/models",
+        "zh": "/models",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/models"
+      },
+      {
+        "text": "。",
+        "en": " in the prompt.",
+        "zh": "。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "从模型选择器中选择一个模型，或在提示符中运行 /models。"
+      },
+      {
+        "text": "1",
+        "en": "1",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-terminal",
+        "context": "1"
+      },
+      {
+        "text": "安装 OpenCode",
+        "en": "Install OpenCode",
+        "zh": "安装 OpenCode",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "安装 OpenCode"
+      },
+      {
+        "text": "npm",
+        "en": "npm",
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-14-trigger<div<div<div<div",
+        "context": "npm"
+      },
+      {
+        "text": "2",
+        "en": "2",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-terminal",
+        "context": "2"
+      },
+      {
+        "text": "连接此工作区",
+        "en": "Connect this workspace",
+        "zh": "连接此工作区",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "连接此工作区"
+      },
+      {
+        "text": "启动",
+        "en": "Start ",
+        "zh": "启动 ",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "启动 opencode，运行 /connect，然后选择 OpenCode Console。在浏览器中批准登录。"
+      },
+      {
+        "text": "opencode",
+        "en": "opencode",
+        "zh": "opencode",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "opencode"
+      },
+      {
+        "text": "，运行",
+        "en": ", run ",
+        "zh": "，运行 ",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "启动 opencode，运行 /connect，然后选择 OpenCode Console。在浏览器中批准登录。"
+      },
+      {
+        "text": "/connect",
+        "en": "/connect",
+        "zh": "/connect",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/connect"
+      },
+      {
+        "text": "，然后选择",
+        "en": ", and choose",
+        "zh": "，然后选择 ",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "启动 opencode，运行 /connect，然后选择 OpenCode Console。在浏览器中批准登录。"
+      },
+      {
+        "text": "OpenCode Console",
+        "en": "OpenCode Console",
+        "zh": "OpenCode Console",
+        "translated": true,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "OpenCode Console"
+      },
+      {
+        "text": "。在浏览器中批准登录。",
+        "en": ". Approve the sign-in in your browser.",
+        "zh": "。在浏览器中批准登录。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "启动 opencode，运行 /connect，然后选择 OpenCode Console。在浏览器中批准登录。"
+      },
+      {
+        "text": "3",
+        "en": "3",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-terminal",
+        "context": "3"
+      },
+      {
+        "text": "选择模型",
+        "en": "Choose a model",
+        "zh": "选择模型",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "选择模型"
+      },
+      {
+        "text": "运行",
+        "en": "Run ",
+        "zh": "运行 ",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "运行 /models 以查看此工作区可用的模型。"
+      },
+      {
+        "text": "/models",
+        "en": "/models",
+        "zh": "/models",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/models"
+      },
+      {
+        "text": "以查看此工作区可用的模型。",
+        "en": " to see the models this workspace can use.",
+        "zh": " 以查看此工作区可用的模型。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "运行 /models 以查看此工作区可用的模型。"
+      },
+      {
+        "text": "1",
+        "en": "1",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-cli",
+        "context": "1"
+      },
+      {
+        "text": "从命令行登录",
+        "en": "Sign in from the command line",
+        "zh": "从命令行登录",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "从命令行登录"
+      },
+      {
+        "text": "适用于脚本、CI 或现有安装。尚未安装？请先使用",
+        "en": "For scripts, CI or an existing install. Not installed yet? Use the ",
+        "zh": "适用于脚本、CI 或现有安装。尚未安装？请先使用",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "适用于脚本、CI 或现有安装。尚未安装？请先使用终端选项卡。"
+      },
+      {
+        "text": "终端",
+        "en": "Terminal",
+        "zh": "终端",
+        "translated": true,
+        "tag": "STRONG",
+        "path": "strong<div<div<div<div",
+        "context": "终端"
+      },
+      {
+        "text": "选项卡。",
+        "en": " tab first.",
+        "zh": "选项卡。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "适用于脚本、CI 或现有安装。尚未安装？请先使用终端选项卡。"
+      },
+      {
+        "text": "V2（默认）",
+        "en": "V2 (default)",
+        "zh": "V2（默认）",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-16-trigger<div<div<div<div",
+        "context": "V2（默认）"
+      },
+      {
+        "text": "2",
+        "en": "2",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-cli",
+        "context": "2"
+      },
+      {
+        "text": "选择模型",
+        "en": "Choose a model",
+        "zh": "选择模型",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "选择模型"
+      },
+      {
+        "text": "在终端或桌面端应用中运行",
+        "en": "Run ",
+        "zh": "在终端或桌面端应用中运行 ",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "在终端或桌面端应用中运行 /models，以查看可用模型。"
+      },
+      {
+        "text": "/models",
+        "en": "/models",
+        "zh": "/models",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "/models"
+      },
+      {
+        "text": "，以查看可用模型。",
+        "en": " in the terminal or Desktop app, to see available models.",
+        "zh": "，以查看可用模型。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "在终端或桌面端应用中运行 /models，以查看可用模型。"
+      },
+      {
+        "text": "1",
+        "en": "1",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-sdk",
+        "context": "1"
+      },
+      {
+        "text": "创建 API 密钥",
+        "en": "Create an API key",
+        "zh": "创建 API 密钥",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "创建 API 密钥"
+      },
+      {
+        "text": "为您的应用或 CI 创建服务账号，然后向其添加一个密钥。该密钥仅显示一次，且仅在此工作区中有效。",
+        "en": "Create a service account for your app or CI, then add a key to it. The key is shown once and only works in this workspace.",
+        "zh": "为您的应用或 CI 创建服务账号，然后向其添加一个密钥。该密钥仅显示一次，且仅在此工作区中有效。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "为您的应用或 CI 创建服务账号，然后向其添加一个密钥。该密钥仅显示一次，且仅在此工作区中有效。"
+      },
+      {
+        "text": "创建 API 密钥",
+        "en": "Create API key",
+        "zh": "创建 API 密钥",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<div<div<div",
+        "context": "创建 API 密钥"
+      },
+      {
+        "text": "2",
+        "en": "2",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div#tabs-cl-11-content-sdk",
+        "context": "2"
+      },
+      {
+        "text": "构造请求",
+        "en": "Make a request",
+        "zh": "构造请求",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "构造请求"
+      },
+      {
+        "text": "Console 提供兼容 OpenAI、Anthropic 和 Gemini 的 API。在您现有的客户端中替换基础 URL 即可。",
+        "en": "Console serves OpenAI, Anthropic and Gemini-compatible APIs. Swap the base URL in your existing client.",
+        "zh": "Console 提供兼容 OpenAI、Anthropic 和 Gemini 的 API。在您现有的客户端中替换基础 URL 即可。",
+        "translated": true,
+        "tag": "DIV",
+        "path": "div<div<div<div<div",
+        "context": "Console 提供兼容 OpenAI、Anthropic 和 Gemini 的 API。在您现有的客户端中替换基础 URL 即可。"
+      },
+      {
+        "text": "cURL",
+        "en": "cURL",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "cURL"
+      },
+      {
+        "text": "TypeScript",
+        "en": "TypeScript",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "TypeScript"
+      },
+      {
+        "text": "Python",
+        "en": "Python",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "Python"
+      },
+      {
+        "text": "See all models with GET",
+        "en": "See all models with GET ",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "See all models with GET https://opencode.ai/inference/v1/models"
+      },
+      {
+        "text": "https://opencode.ai/inference",
+        "en": "https://opencode.ai/inference",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "See all models with GET https://opencode.ai/inference/v1/models"
+      },
+      {
+        "text": "/v1/models",
+        "en": "/v1/models",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "See all models with GET https://opencode.ai/inference/v1/models"
+      },
+      {
+        "text": "·",
+        "en": "·",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div<div<div",
+        "context": "·"
+      },
+      {
+        "text": "推理 API 文档",
+        "en": "Inference API docs",
+        "zh": "推理 API 文档",
+        "translated": true,
+        "tag": "A",
+        "path": "a<div<div<div<div",
+        "context": "推理 API 文档"
+      },
+      {
+        "text": "排行榜",
+        "en": "Leaderboard",
+        "zh": "排行榜",
+        "translated": true,
+        "tag": "A",
+        "path": "a<h2<div<div<section",
+        "context": "排行榜"
+      },
+      {
+        "text": "谁的花费最多",
+        "en": "Who’s spending the most",
+        "zh": "谁的花费最多",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<section<div",
+        "context": "谁的花费最多"
+      },
+      {
+        "text": "本周（UTC）",
+        "en": "This UTC week.",
+        "zh": "本周（UTC）",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<section<div<div<div",
+        "context": "本周（UTC）。所有发起推理请求的成员的平均值。"
+      },
+      {
+        "text": "。所有发起推理请求的成员的平均值。",
+        "en": " Average across all members with inference requests.",
+        "zh": "。所有发起推理请求的成员的平均值。",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<section<div<div<div",
+        "context": "本周（UTC）。所有发起推理请求的成员的平均值。"
+      },
+      {
+        "text": "没有最近的请求。",
+        "en": "No recent requests.",
+        "zh": "没有最近的请求。",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<section<aside<div",
+        "context": "没有最近的请求。"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "搜索控制台（Ctrl K）",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "充值额度 Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "title",
+        "value": "下载 Windows 版（x64）",
+        "tag": "A",
+        "visible": false,
+        "path": "a<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "OpenCode 版本",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button#dropdownmenu-cl-16-trigger<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "Go 之外的推理支出（包括 BYOK）。不含免费模型和托管服务，与策略预算口径一致。",
+        "tag": "SPAN",
+        "visible": true,
+        "path": "span<div<div<div<section",
+        "context": "工作区用量"
+      },
+      {
+        "attr": "title",
+        "value": "本月至今的每日平均值，按 UTC 推算至月底",
+        "tag": "SPAN",
+        "visible": true,
+        "path": "span<div<div<section<div",
+        "context": "用量 预计"
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "P 个人 充值额度 Ctrl K K 动态 Go 模型 提供商 控制 设置 使用微信支付开通 Go 新功能 使用微信支付开通 Go 使用微信支付订阅 Go，每月自动续订。 阅读更多 忽略 连接客户端 连接后，您就可以访问 Console 中提供的所有内容。还没有安装吗？ · 下载 OpenCode 桌面端 终端 无头 / CI 其他智能体 SDK 1 设置 Claude Code 在终端中运行此命令，在浏览器中批准登录，然后选择 个人."
+      },
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

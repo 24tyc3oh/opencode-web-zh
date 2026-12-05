@@ -1,0 +1,1207 @@
+{
+  "summary": {
+    "name": "final8-settings",
+    "url": "https://opencode.ai/console/org_EXAMPLE/settings",
+    "title": "设置 | OpenCode 控制台",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 48,
+      "afterText": 49,
+      "beforeAttrs": 15,
+      "untranslated": 1,
+      "untranslatedAttrs": 2,
+      "hidden": 5
+    },
+    "untranslated": [
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      }
+    ],
+    "untranslatedAttrs": [
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      }
+    ],
+    "beforeTitle": "Settings | OpenCode Console"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/settings",
+    "title": "Settings | OpenCode Console",
+    "lang": "en",
+    "text": "P\nPersonal\nBilling\nCtrl K\nK\nActivity\nGo\nModels\nProviders\nControls\nSettings\nPay for Go with WeChat Pay\n\nWhat’s new\n\nPay for Go with WeChat Pay\n\nSubscribe to Go with WeChat Pay and it renews automatically each month.\n\nRead more\nDismiss\nGeneral\nMembers\nService accounts\nBilling\nSecurity\nPrivacy\nAccount\nGeneral\n\nSet up your workspace the way you like it.\n\nWorkspace\n\nName\n\nThis name is used for display only.\n\nAvatar\n\nSet an avatar for your workspace.\n\nAdd image\nP\n\nLeaderboard visibility\n\nShow the leaderboard to all members. Admins can always view it.\n\nLeaderboard visible to members\n\nOpenCode Web Search\n\nLive web search for agents. $0.01 per successful search, paid from your balance and counted toward spend limits.\n\nOpenCode Web Search\n\nOpenCode Console\n\nManage the Console from OpenCode. Members see their own usage and spend limits; owners and admins also manage providers and models and review members’ usage.\n\nOpenCode Console\nLegal\n\nCustomer Terms\n\nTerms that apply to your use of OpenCode.\n\nData Processing Agreement\n\nHow we process personal data on your behalf.\n\nDelete workspace\n\nAction is blocked\n\nThis is your only workspace, and your account needs one.\nCreate another workspace, then come back to delete this one.\n\nCreate workspace",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "Billing"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-6-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Settings",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Settings"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "What’s new",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "What’s new"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#cl-9-title<div<div<div[role=group]<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "Subscribe to Go with WeChat Pay and it renews automatically each month."
+      },
+      {
+        "text": "Read more",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Read more"
+      },
+      {
+        "text": "Dismiss",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Dismiss"
+      },
+      {
+        "text": "General",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "General"
+      },
+      {
+        "text": "Members",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Members"
+      },
+      {
+        "text": "Service accounts",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Service accounts"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Billing"
+      },
+      {
+        "text": "Security",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Security"
+      },
+      {
+        "text": "Privacy",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Privacy"
+      },
+      {
+        "text": "Account",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "Account"
+      },
+      {
+        "text": "General",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "General"
+      },
+      {
+        "text": "Set up your workspace the way you like it.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Set up your workspace the way you like it."
+      },
+      {
+        "text": "Workspace",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "Workspace"
+      },
+      {
+        "text": "Name",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-name<div<section",
+        "context": "Name"
+      },
+      {
+        "text": "This name is used for display only.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-name<div<section",
+        "context": "This name is used for display only."
+      },
+      {
+        "text": "Avatar",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-avatar<div<section",
+        "context": "Avatar"
+      },
+      {
+        "text": "Set an avatar for your workspace.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-avatar<div<section",
+        "context": "Set an avatar for your workspace."
+      },
+      {
+        "text": "Add image",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div#setting-avatar<div",
+        "context": "Add image"
+      },
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div#setting-avatar<div",
+        "context": "P"
+      },
+      {
+        "text": "Leaderboard visibility",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-leaderboard<div<section",
+        "context": "Leaderboard visibility"
+      },
+      {
+        "text": "Show the leaderboard to all members. Admins can always view it.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-leaderboard<div<section",
+        "context": "Show the leaderboard to all members. Admins can always view it."
+      },
+      {
+        "text": "OpenCode Web Search",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-web-search<div<section",
+        "context": "OpenCode Web Search"
+      },
+      {
+        "text": "Live web search for agents. $0.01 per successful search, paid from your balance and counted toward spend limits.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-web-search<div<section",
+        "context": "Live web search for agents. $0.01 per successful search, paid from your balance and counted toward spend limits."
+      },
+      {
+        "text": "OpenCode Console",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-console-mcp<div<section",
+        "context": "OpenCode Console"
+      },
+      {
+        "text": "Manage the Console from OpenCode. Members see their own usage and spend limits; owners and admins also manage providers and models and review members’ usage.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-console-mcp<div<section",
+        "context": "Manage the Console from OpenCode. Members see their own usage and spend limits; owners and admins also manage providers and models and review members’ usage."
+      },
+      {
+        "text": "Legal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "Legal"
+      },
+      {
+        "text": "Customer Terms",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-customer-terms<div<section",
+        "context": "Customer Terms"
+      },
+      {
+        "text": "Terms that apply to your use of OpenCode.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-customer-terms<div<section",
+        "context": "Terms that apply to your use of OpenCode."
+      },
+      {
+        "text": "Data Processing Agreement",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-dpa<div<section",
+        "context": "Data Processing Agreement"
+      },
+      {
+        "text": "How we process personal data on your behalf.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div#setting-dpa<div<section",
+        "context": "How we process personal data on your behalf."
+      },
+      {
+        "text": "Delete workspace",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#setting-delete-workspace",
+        "context": "Delete workspace"
+      },
+      {
+        "text": "Action is blocked",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Action is blocked"
+      },
+      {
+        "text": "This is your only workspace, and your account needs one.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "This is your only workspace, and your account needs one. Create another workspace, then come back to delete this one."
+      },
+      {
+        "text": "Create another workspace, then come back to delete this one.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "This is your only workspace, and your account needs one. Create another workspace, then come back to delete this one."
+      },
+      {
+        "text": "Create workspace",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "Create workspace"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "Workspace",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#settings-nav-cl-13<div[role=group]<nav<div<div",
+        "context": "Workspace"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#settings-nav-cl-14<div[role=group]<nav<div<div",
+        "context": "Personal"
+      },
+      {
+        "text": "Leaderboard visible to members",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LABEL",
+        "path": "label#switch-cl-15-label<div#switch-cl-15<div<div#setting-leaderboard<div",
+        "context": "Leaderboard visible to members"
+      },
+      {
+        "text": "OpenCode Web Search",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LABEL",
+        "path": "label#switch-cl-17-label<div#switch-cl-17<div<div#setting-web-search<div",
+        "context": "OpenCode Web Search"
+      },
+      {
+        "text": "OpenCode Console",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "LABEL",
+        "path": "label#switch-cl-19-label<div#switch-cl-19<div<div#setting-console-mcp<div",
+        "context": "OpenCode Console"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "Switch workspace: Personal",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-1-trigger<div<div<nav<div",
+        "context": "P Personal"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Open billing drawer",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<span[role=none]<div<div<nav",
+        "context": "Billing"
+      },
+      {
+        "attr": "title",
+        "value": "Search console (Ctrl K)",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search console",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "What's new",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<div<div",
+        "context": "Pay for Go with WeChat Pay What’s new Pay for Go with WeChat Pay Subscribe to Go with WeChat Pay and it renews automatically each month. Read more Dismiss"
+      },
+      {
+        "attr": "placeholder",
+        "value": "Search",
+        "tag": "INPUT",
+        "visible": true,
+        "path": "input[role=combobox]<label<div<aside<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search settings",
+        "tag": "INPUT",
+        "visible": true,
+        "path": "input[role=combobox]<label<div<aside<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Clear search",
+        "tag": "BUTTON",
+        "visible": false,
+        "path": "button<label<div<aside<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Settings",
+        "tag": "NAV",
+        "visible": true,
+        "path": "nav<div<div<aside<div",
+        "context": "General Members Service accounts Billing Security Privacy Account"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Workspace name",
+        "tag": "INPUT",
+        "visible": true,
+        "path": "input<div<div<div<div#setting-name",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Download Customer Terms",
+        "tag": "A",
+        "visible": true,
+        "path": "a<div<div#setting-customer-terms<div<section",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Download Data Processing Agreement",
+        "tag": "A",
+        "visible": true,
+        "path": "a<div<div#setting-dpa<div<section",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Notifications alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/settings",
+    "title": "设置 | OpenCode 控制台",
+    "lang": "zh-CN",
+    "text": "P\n个人\n充值额度\nCtrl K\nK\n动态\nGo\n模型\n提供商\n控制\n设置\n使用微信支付开通 Go\n\n新功能\n\n使用微信支付开通 Go\n\n使用微信支付订阅 Go，每月自动续订。\n\n阅读更多\n忽略\n常规\n成员\n服务账号\n账单\n安全\n隐私\n账户\n常规\n\n按照您喜欢的方式设置工作区。\n\n工作区\n\n名称\n\n此名称仅用于显示。\n\n头像\n\n为您的工作区设置头像。\n\n添加图片\nP\n\n排行榜可见性\n\n向所有成员显示排行榜。管理员始终可以查看。\n\n排行榜对成员可见\n\nOpenCode 网页搜索\n\n为智能体提供实时网页搜索。每次成功搜索 $0.01，从余额中扣除，并计入消费上限。\n\nOpenCode 网页搜索\n\nOpenCode 控制台\n\n在 OpenCode 中管理控制台。成员可查看自己的用量和消费上限；所有者和管理员还可以管理提供商和模型，并查看成员用量。\n\nOpenCode 控制台\n法律\n\n客户条款\n\n适用于您使用 OpenCode 的条款。\n\n数据处理协议\n\n我们如何代表您处理个人数据。\n\n删除工作区\n\n操作已被阻止\n\n这是您唯一的工作区，而您的账户需要至少一个工作区。\n请先创建另一个工作区，再回来删除此工作区。\n\n创建工作区\n中",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "充值额度",
+        "en": "Add credits",
+        "zh": "充值额度",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "充值额度"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-6-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "提供商"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "控制"
+      },
+      {
+        "text": "设置",
+        "en": "Settings",
+        "zh": "设置",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "设置"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "新功能",
+        "en": "What’s new",
+        "zh": "新功能",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "新功能"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "P",
+        "path": "p#cl-9-title<div<div<div[role=group]<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "使用微信支付订阅 Go，每月自动续订。",
+        "en": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "zh": "使用微信支付订阅 Go，每月自动续订。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "使用微信支付订阅 Go，每月自动续订。"
+      },
+      {
+        "text": "阅读更多",
+        "en": "Read more",
+        "zh": "阅读更多",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "阅读更多"
+      },
+      {
+        "text": "忽略",
+        "en": "Dismiss",
+        "zh": "忽略",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "忽略"
+      },
+      {
+        "text": "常规",
+        "en": "General",
+        "zh": "常规",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "常规"
+      },
+      {
+        "text": "成员",
+        "en": "Members",
+        "zh": "成员",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "成员"
+      },
+      {
+        "text": "服务账号",
+        "en": "Service accounts",
+        "zh": "服务账号",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "服务账号"
+      },
+      {
+        "text": "账单",
+        "en": "Billing",
+        "zh": "账单",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "账单"
+      },
+      {
+        "text": "安全",
+        "en": "Security",
+        "zh": "安全",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "安全"
+      },
+      {
+        "text": "隐私",
+        "en": "Privacy",
+        "zh": "隐私",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "隐私"
+      },
+      {
+        "text": "账户",
+        "en": "Account",
+        "zh": "账户",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div[role=group]<nav<div",
+        "context": "账户"
+      },
+      {
+        "text": "常规",
+        "en": "General",
+        "zh": "常规",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "常规"
+      },
+      {
+        "text": "按照您喜欢的方式设置工作区。",
+        "en": "Set up your workspace the way you like it.",
+        "zh": "按照您喜欢的方式设置工作区。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "按照您喜欢的方式设置工作区。"
+      },
+      {
+        "text": "工作区",
+        "en": "Workspace",
+        "zh": "工作区",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "工作区"
+      },
+      {
+        "text": "名称",
+        "en": "Name",
+        "zh": "名称",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-name<div<section",
+        "context": "名称"
+      },
+      {
+        "text": "此名称仅用于显示。",
+        "en": "This name is used for display only.",
+        "zh": "此名称仅用于显示。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-name<div<section",
+        "context": "此名称仅用于显示。"
+      },
+      {
+        "text": "头像",
+        "en": "Avatar",
+        "zh": "头像",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-avatar<div<section",
+        "context": "头像"
+      },
+      {
+        "text": "为您的工作区设置头像。",
+        "en": "Set an avatar for your workspace.",
+        "zh": "为您的工作区设置头像。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-avatar<div<section",
+        "context": "为您的工作区设置头像。"
+      },
+      {
+        "text": "添加图片",
+        "en": "Add image",
+        "zh": "添加图片",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div#setting-avatar<div",
+        "context": "添加图片"
+      },
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<div<div<div#setting-avatar<div",
+        "context": "P"
+      },
+      {
+        "text": "排行榜可见性",
+        "en": "Leaderboard visibility",
+        "zh": "排行榜可见性",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-leaderboard<div<section",
+        "context": "排行榜可见性"
+      },
+      {
+        "text": "向所有成员显示排行榜。管理员始终可以查看。",
+        "en": "Show the leaderboard to all members. Admins can always view it.",
+        "zh": "向所有成员显示排行榜。管理员始终可以查看。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-leaderboard<div<section",
+        "context": "向所有成员显示排行榜。管理员始终可以查看。"
+      },
+      {
+        "text": "OpenCode 网页搜索",
+        "en": "OpenCode Web Search",
+        "zh": "OpenCode 网页搜索",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-web-search<div<section",
+        "context": "OpenCode 网页搜索"
+      },
+      {
+        "text": "为智能体提供实时网页搜索。每次成功搜索 $0.01，从余额中扣除，并计入消费上限。",
+        "en": "Live web search for agents. $0.01 per successful search, paid from your balance and counted toward spend limits.",
+        "zh": "为智能体提供实时网页搜索。每次成功搜索 $0.01，从余额中扣除，并计入消费上限。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-web-search<div<section",
+        "context": "为智能体提供实时网页搜索。每次成功搜索 $0.01，从余额中扣除，并计入消费上限。"
+      },
+      {
+        "text": "OpenCode 控制台",
+        "en": "OpenCode Console",
+        "zh": "OpenCode 控制台",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-console-mcp<div<section",
+        "context": "OpenCode 控制台"
+      },
+      {
+        "text": "在 OpenCode 中管理控制台。成员可查看自己的用量和消费上限；所有者和管理员还可以管理提供商和模型，并查看成员用量。",
+        "en": "Manage the Console from OpenCode. Members see their own usage and spend limits; owners and admins also manage providers and models and review members’ usage.",
+        "zh": "在 OpenCode 中管理控制台。成员可查看自己的用量和消费上限；所有者和管理员还可以管理提供商和模型，并查看成员用量。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-console-mcp<div<section",
+        "context": "在 OpenCode 中管理控制台。成员可查看自己的用量和消费上限；所有者和管理员还可以管理提供商和模型，并查看成员用量。"
+      },
+      {
+        "text": "法律",
+        "en": "Legal",
+        "zh": "法律",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "法律"
+      },
+      {
+        "text": "客户条款",
+        "en": "Customer Terms",
+        "zh": "客户条款",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-customer-terms<div<section",
+        "context": "客户条款"
+      },
+      {
+        "text": "适用于您使用 OpenCode 的条款。",
+        "en": "Terms that apply to your use of OpenCode.",
+        "zh": "适用于您使用 OpenCode 的条款。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-customer-terms<div<section",
+        "context": "适用于您使用 OpenCode 的条款。"
+      },
+      {
+        "text": "数据处理协议",
+        "en": "Data Processing Agreement",
+        "zh": "数据处理协议",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-dpa<div<section",
+        "context": "数据处理协议"
+      },
+      {
+        "text": "我们如何代表您处理个人数据。",
+        "en": "How we process personal data on your behalf.",
+        "zh": "我们如何代表您处理个人数据。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div#setting-dpa<div<section",
+        "context": "我们如何代表您处理个人数据。"
+      },
+      {
+        "text": "删除工作区",
+        "en": "Delete workspace",
+        "zh": "删除工作区",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section#setting-delete-workspace",
+        "context": "删除工作区"
+      },
+      {
+        "text": "操作已被阻止",
+        "en": "Action is blocked",
+        "zh": "操作已被阻止",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "操作已被阻止"
+      },
+      {
+        "text": "这是您唯一的工作区，而您的账户需要至少一个工作区。",
+        "en": "This is your only workspace, and your account needs one.",
+        "zh": "这是您唯一的工作区，而您的账户需要至少一个工作区。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "这是您唯一的工作区，而您的账户需要至少一个工作区。 请先创建另一个工作区，再回来删除此工作区。"
+      },
+      {
+        "text": "请先创建另一个工作区，再回来删除此工作区。",
+        "en": "Create another workspace, then come back to delete this one.",
+        "zh": "请先创建另一个工作区，再回来删除此工作区。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "这是您唯一的工作区，而您的账户需要至少一个工作区。 请先创建另一个工作区，再回来删除此工作区。"
+      },
+      {
+        "text": "创建工作区",
+        "en": "Create workspace",
+        "zh": "创建工作区",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "创建工作区"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "工作区",
+        "en": "Workspace",
+        "zh": "工作区",
+        "translated": true,
+        "tag": "P",
+        "path": "p#settings-nav-cl-13<div[role=group]<nav<div<div",
+        "context": "工作区"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "P",
+        "path": "p#settings-nav-cl-14<div[role=group]<nav<div<div",
+        "context": "个人"
+      },
+      {
+        "text": "排行榜对成员可见",
+        "en": "Leaderboard visible to members",
+        "zh": "排行榜对成员可见",
+        "translated": true,
+        "tag": "LABEL",
+        "path": "label#switch-cl-15-label<div#switch-cl-15<div<div#setting-leaderboard<div",
+        "context": "排行榜对成员可见"
+      },
+      {
+        "text": "OpenCode 网页搜索",
+        "en": "OpenCode Web Search",
+        "zh": "OpenCode 网页搜索",
+        "translated": true,
+        "tag": "LABEL",
+        "path": "label#switch-cl-17-label<div#switch-cl-17<div<div#setting-web-search<div",
+        "context": "OpenCode 网页搜索"
+      },
+      {
+        "text": "OpenCode 控制台",
+        "en": "OpenCode Console",
+        "zh": "OpenCode 控制台",
+        "translated": true,
+        "tag": "LABEL",
+        "path": "label#switch-cl-19-label<div#switch-cl-19<div<div#setting-console-mcp<div",
+        "context": "OpenCode 控制台"
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "搜索控制台（Ctrl K）",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "充值额度 Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-6-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "P 个人 充值额度 Ctrl K K 动态 Go 模型 提供商 控制 设置 使用微信支付开通 Go 新功能 使用微信支付开通 Go 使用微信支付订阅 Go，每月自动续订。 阅读更多 忽略 常规 成员 服务账号 账单 安全 隐私 账户 常规 按照您喜欢的方式设置工作区。 工作区 名称 此名称仅用于显示。 头像 为您的工作区设置头像。 添加图片 P 排行榜可见性 向所有成员显示排行榜。管理员始终可以查看。 排行榜对成员可见 OpenCode"
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

@@ -1,0 +1,1043 @@
+{
+  "summary": {
+    "name": "final8-usage",
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity/usage?range=mtd",
+    "title": "用量 | 动态",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 44,
+      "afterText": 45,
+      "beforeAttrs": 14,
+      "untranslated": 1,
+      "untranslatedAttrs": 2,
+      "hidden": 0
+    },
+    "untranslated": [
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      }
+    ],
+    "untranslatedAttrs": [
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      }
+    ],
+    "beforeTitle": "Usage | Activity"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity/usage?range=mtd",
+    "title": "Usage | Activity",
+    "lang": "en",
+    "text": "P\nPersonal\nAdd credits\nCtrl K\nK\nActivity\nGo\nModels\nProviders\nControls\nSettings\nPay for Go with WeChat Pay\n\nWhat’s new\n\nPay for Go with WeChat Pay\n\nSubscribe to Go with WeChat Pay and it renews automatically each month.\n\nRead more\nDismiss\nActivity\nUsage\nUsage\n\nMonitor workspace requests, token usage, and costs.\n\nThis month\n\nCost\n\n$0.00\n\nRequests\n\n0\n\nTokens\n\n0\n\nDaily Cost\n\nModel and Web Search costs for the selected range.\n\nCost\nTokens\n\nNo usage in this range\n\nUsage by Model\n0 models · 0 providers\n\nPer-model breakdown for the selected range.\n\nNo model usage\n\nNo model usage was recorded in this range.\n\nUsage by User\n0 users\n\nBreakdown by user for the selected range.\n\nNo user usage\n\nNo user usage was recorded in this range.",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Add credits",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "Add credits"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-4-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Settings",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Settings"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "What’s new",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "What’s new"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#cl-7-title<div<div<div[role=group]<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "Subscribe to Go with WeChat Pay and it renews automatically each month."
+      },
+      {
+        "text": "Read more",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Read more"
+      },
+      {
+        "text": "Dismiss",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Dismiss"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<nav<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Usage",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<div<div",
+        "context": "Usage"
+      },
+      {
+        "text": "Usage",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "Usage"
+      },
+      {
+        "text": "Monitor workspace requests, token usage, and costs.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Monitor workspace requests, token usage, and costs."
+      },
+      {
+        "text": "This month",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "This month"
+      },
+      {
+        "text": "Cost",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Cost"
+      },
+      {
+        "text": "$0.00",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<div<div",
+        "context": "$0.00"
+      },
+      {
+        "text": "Requests",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Requests"
+      },
+      {
+        "text": "0",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<div<div",
+        "context": "0"
+      },
+      {
+        "text": "Tokens",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Tokens"
+      },
+      {
+        "text": "Daily Cost",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "Daily Cost"
+      },
+      {
+        "text": "Model and Web Search costs for the selected range.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "Model and Web Search costs for the selected range."
+      },
+      {
+        "text": "Cost",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "Cost"
+      },
+      {
+        "text": "Tokens",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "Tokens"
+      },
+      {
+        "text": "No usage in this range",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "No usage in this range"
+      },
+      {
+        "text": "Usage by Model",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<h2<div<div",
+        "context": "Usage by Model 0 models · 0 providers"
+      },
+      {
+        "text": "0 models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<h2<div",
+        "context": "Usage by Model 0 models · 0 providers"
+      },
+      {
+        "text": "·",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<span<h2",
+        "context": "Usage by Model 0 models · 0 providers"
+      },
+      {
+        "text": "0 providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<h2<div",
+        "context": "Usage by Model 0 models · 0 providers"
+      },
+      {
+        "text": "Per-model breakdown for the selected range.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "Per-model breakdown for the selected range."
+      },
+      {
+        "text": "No model usage",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "No model usage"
+      },
+      {
+        "text": "No model usage was recorded in this range.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "No model usage was recorded in this range."
+      },
+      {
+        "text": "Usage by User",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<h2<div<div",
+        "context": "Usage by User 0 users"
+      },
+      {
+        "text": "0",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<h2<div<div",
+        "context": "Usage by User 0 users"
+      },
+      {
+        "text": "users",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<h2<div<div",
+        "context": "Usage by User 0 users"
+      },
+      {
+        "text": "Breakdown by user for the selected range.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "Breakdown by user for the selected range."
+      },
+      {
+        "text": "No user usage",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "No user usage"
+      },
+      {
+        "text": "No user usage was recorded in this range.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "No user usage was recorded in this range."
+      }
+    ],
+    "hidden": [],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "Switch workspace: Personal",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-1-trigger<div<div<nav<div",
+        "context": "P Personal"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Open billing drawer",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<span[role=none]<div<div<nav",
+        "context": "Add credits"
+      },
+      {
+        "attr": "title",
+        "value": "Search console (Ctrl K)",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Add credits Ctrl K K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search console",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Add credits Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "What's new",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<div<div",
+        "context": "Pay for Go with WeChat Pay What’s new Pay for Go with WeChat Pay Subscribe to Go with WeChat Pay and it renews automatically each month. Read more Dismiss"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Breadcrumb",
+        "tag": "NAV",
+        "visible": true,
+        "path": "nav<div<div<div<main",
+        "context": "Activity Usage Usage Monitor workspace requests, token usage, and costs. This month Cost $0.00 Requests 0 Tokens 0 Daily Cost Model and Web Search costs for the selected range. Cost Tokens No usage in this range Usage by"
+      },
+      {
+        "attr": "title",
+        "value": "Whole days in UTC",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "This month"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Usage range",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "This month"
+      },
+      {
+        "attr": "title",
+        "value": "Export usage",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-11-trigger<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Export usage",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-11-trigger<div<div<div<div",
+        "context": ""
+      },
+      {
+        "attr": "aria-label",
+        "value": "Chart metric",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<section<div",
+        "context": "Cost Tokens"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Notifications alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity/usage?range=mtd",
+    "title": "用量 | 动态",
+    "lang": "zh-CN",
+    "text": "P\n个人\n充值额度\nCtrl K\nK\n动态\nGo\n模型\n提供商\n控制\n设置\n使用微信支付开通 Go\n\n新功能\n\n使用微信支付开通 Go\n\n使用微信支付订阅 Go，每月自动续订。\n\n阅读更多\n忽略\n动态\n用量\n用量\n\n监控工作区请求、Token 用量和成本。\n\n本月\n\n成本\n\n$0.00\n\n请求\n\n0\n\nToken\n\n0\n\n每日成本\n\n所选时间范围内模型和网页搜索的成本。\n\n成本\nToken\n\n此时间段内没有用量\n\n模型使用情况\n0 个模型 · 0 个提供商\n\n所选时间范围内各模型的明细。\n\n无模型用量\n\n此时间范围内没有记录到模型用量。\n\n用户使用情况\n0 位用户\n\n所选时间范围内按用户的明细。\n\n无用户用量\n\n此时间范围内没有记录到用户用量。\n\n中",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "充值额度",
+        "en": "Add credits",
+        "zh": "充值额度",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "充值额度"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-4-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "提供商"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "控制"
+      },
+      {
+        "text": "设置",
+        "en": "Settings",
+        "zh": "设置",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "设置"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "新功能",
+        "en": "What’s new",
+        "zh": "新功能",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "新功能"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "P",
+        "path": "p#cl-7-title<div<div<div[role=group]<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "使用微信支付订阅 Go，每月自动续订。",
+        "en": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "zh": "使用微信支付订阅 Go，每月自动续订。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "使用微信支付订阅 Go，每月自动续订。"
+      },
+      {
+        "text": "阅读更多",
+        "en": "Read more",
+        "zh": "阅读更多",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "阅读更多"
+      },
+      {
+        "text": "忽略",
+        "en": "Dismiss",
+        "zh": "忽略",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "忽略"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "A",
+        "path": "a<nav<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "用量",
+        "en": "Usage",
+        "zh": "用量",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<nav<div<div<div",
+        "context": "用量"
+      },
+      {
+        "text": "用量",
+        "en": "Usage",
+        "zh": "用量",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "用量"
+      },
+      {
+        "text": "监控工作区请求、Token 用量和成本。",
+        "en": "Monitor workspace requests, token usage, and costs.",
+        "zh": "监控工作区请求、Token 用量和成本。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "监控工作区请求、Token 用量和成本。"
+      },
+      {
+        "text": "本月",
+        "en": "This month",
+        "zh": "本月",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "本月"
+      },
+      {
+        "text": "成本",
+        "en": "Cost",
+        "zh": "成本",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "成本"
+      },
+      {
+        "text": "$0.00",
+        "en": "$0.00",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<div<div",
+        "context": "$0.00"
+      },
+      {
+        "text": "请求",
+        "en": "Requests",
+        "zh": "请求",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "请求"
+      },
+      {
+        "text": "0",
+        "en": "0",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<p<div<div<div",
+        "context": "0"
+      },
+      {
+        "text": "Token",
+        "en": "Tokens",
+        "zh": "Token",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Token"
+      },
+      {
+        "text": "每日成本",
+        "en": "Daily Cost",
+        "zh": "每日成本",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "每日成本"
+      },
+      {
+        "text": "所选时间范围内模型和网页搜索的成本。",
+        "en": "Model and Web Search costs for the selected range.",
+        "zh": "所选时间范围内模型和网页搜索的成本。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "所选时间范围内模型和网页搜索的成本。"
+      },
+      {
+        "text": "成本",
+        "en": "Cost",
+        "zh": "成本",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "成本"
+      },
+      {
+        "text": "Token",
+        "en": "Tokens",
+        "zh": "Token",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "Token"
+      },
+      {
+        "text": "此时间段内没有用量",
+        "en": "No usage in this range",
+        "zh": "此时间段内没有用量",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "此时间段内没有用量"
+      },
+      {
+        "text": "模型使用情况",
+        "en": "Usage by Model",
+        "zh": "模型使用情况",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<h2<div<div",
+        "context": "模型使用情况 0 个模型 · 0 个提供商"
+      },
+      {
+        "text": "0 个模型",
+        "en": "0 models",
+        "zh": "0 个模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<span<h2<div",
+        "context": "模型使用情况 0 个模型 · 0 个提供商"
+      },
+      {
+        "text": "·",
+        "en": "·",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<span<span<h2",
+        "context": "模型使用情况 0 个模型 · 0 个提供商"
+      },
+      {
+        "text": "0 个提供商",
+        "en": "0 providers",
+        "zh": "0 个提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<span<h2<div",
+        "context": "模型使用情况 0 个模型 · 0 个提供商"
+      },
+      {
+        "text": "所选时间范围内各模型的明细。",
+        "en": "Per-model breakdown for the selected range.",
+        "zh": "所选时间范围内各模型的明细。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "所选时间范围内各模型的明细。"
+      },
+      {
+        "text": "无模型用量",
+        "en": "No model usage",
+        "zh": "无模型用量",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "无模型用量"
+      },
+      {
+        "text": "此时间范围内没有记录到模型用量。",
+        "en": "No model usage was recorded in this range.",
+        "zh": "此时间范围内没有记录到模型用量。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "此时间范围内没有记录到模型用量。"
+      },
+      {
+        "text": "用户使用情况",
+        "en": "Usage by User",
+        "zh": "用户使用情况",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<h2<div<div",
+        "context": "用户使用情况 0 位用户"
+      },
+      {
+        "text": "0",
+        "en": "0",
+        "zh": "0",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<h2<div<div",
+        "context": "用户使用情况 0 位用户"
+      },
+      {
+        "text": "位用户",
+        "en": "users",
+        "zh": "位用户",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<h2<div<div",
+        "context": "用户使用情况 0 位用户"
+      },
+      {
+        "text": "所选时间范围内按用户的明细。",
+        "en": "Breakdown by user for the selected range.",
+        "zh": "所选时间范围内按用户的明细。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "所选时间范围内按用户的明细。"
+      },
+      {
+        "text": "无用户用量",
+        "en": "No user usage",
+        "zh": "无用户用量",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "无用户用量"
+      },
+      {
+        "text": "此时间范围内没有记录到用户用量。",
+        "en": "No user usage was recorded in this range.",
+        "zh": "此时间范围内没有记录到用户用量。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "此时间范围内没有记录到用户用量。"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "搜索控制台（Ctrl K）",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "充值额度 Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "title",
+        "value": "按 UTC 整天计算",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "本月"
+      },
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "P 个人 充值额度 Ctrl K K 动态 Go 模型 提供商 控制 设置 使用微信支付开通 Go 新功能 使用微信支付开通 Go 使用微信支付订阅 Go，每月自动续订。 阅读更多 忽略 动态 用量 用量 监控工作区请求、Token 用量和成本。 本月 成本 $0.00 请求 0 Token 0 每日成本 所选时间范围内模型和网页搜索的成本。 成本 Token 此时间段内没有用量 模型使用情况 0 个模型 · 0 个提供商 所选时间范围"
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

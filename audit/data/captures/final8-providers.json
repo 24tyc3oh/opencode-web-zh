@@ -1,0 +1,905 @@
+{
+  "summary": {
+    "name": "final8-providers",
+    "url": "https://opencode.ai/console/org_EXAMPLE/providers",
+    "title": "提供商 | OpenCode 控制台",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 36,
+      "afterText": 37,
+      "beforeAttrs": 9,
+      "untranslated": 7,
+      "untranslatedAttrs": 2,
+      "hidden": 0
+    },
+    "untranslated": [
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Anthropic",
+        "en": "Anthropic",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Anthropic 16 个模型"
+      },
+      {
+        "text": "OpenAI",
+        "en": "OpenAI",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "OpenAI 42 个模型"
+      },
+      {
+        "text": "Google",
+        "en": "Google",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google 26 个模型"
+      },
+      {
+        "text": "Azure",
+        "en": "Azure",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Azure 74 个模型"
+      },
+      {
+        "text": "AWS Bedrock",
+        "en": "AWS Bedrock",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "AWS Bedrock 86 个模型"
+      },
+      {
+        "text": "Google Vertex AI",
+        "en": "Google Vertex AI",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google Vertex AI 37 个模型"
+      }
+    ],
+    "untranslatedAttrs": [
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      }
+    ],
+    "beforeTitle": "Providers | OpenCode Console"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/providers",
+    "title": "Providers | OpenCode Console",
+    "lang": "en",
+    "text": "P\nPersonal\nBilling\nCtrl K\nK\nActivity\nGo\nModels\nProviders\nControls\nSettings\nPay for Go with WeChat Pay\n\nWhat’s new\n\nPay for Go with WeChat Pay\n\nSubscribe to Go with WeChat Pay and it renews automatically each month.\n\nRead more\nDismiss\nProviders\n\nConnect providers with your own keys. OpenCode's managed models are on Models.\n\nConnect Provider\n\nNo providers connected\n\nConnect a provider to use its models with your own keys.\n\nPopular providers\nAnthropic\n16 models\nOpenAI\n42 models\nGoogle\n26 models\nAzure\n74 models\nAWS Bedrock\n86 models\nGoogle Vertex AI\n37 models",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "Billing"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-4-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Settings",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Settings"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "What’s new",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "What’s new"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#cl-7-title<div<div<div[role=group]<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "Subscribe to Go with WeChat Pay and it renews automatically each month."
+      },
+      {
+        "text": "Read more",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Read more"
+      },
+      {
+        "text": "Dismiss",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Dismiss"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "Providers"
+      },
+      {
+        "text": "Connect providers with your own keys. OpenCode's managed models are on",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "Connect providers with your own keys. OpenCode's managed models are on Models."
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<p<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": ".",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "Connect providers with your own keys. OpenCode's managed models are on Models."
+      },
+      {
+        "text": "Connect Provider",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "Connect Provider"
+      },
+      {
+        "text": "No providers connected",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "No providers connected"
+      },
+      {
+        "text": "Connect a provider to use its models with your own keys.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Connect a provider to use its models with your own keys."
+      },
+      {
+        "text": "Popular providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "Popular providers"
+      },
+      {
+        "text": "Anthropic",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Anthropic 16 models"
+      },
+      {
+        "text": "16 models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Anthropic 16 models"
+      },
+      {
+        "text": "OpenAI",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "OpenAI 42 models"
+      },
+      {
+        "text": "42 models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "OpenAI 42 models"
+      },
+      {
+        "text": "Google",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google 26 models"
+      },
+      {
+        "text": "26 models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google 26 models"
+      },
+      {
+        "text": "Azure",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Azure 74 models"
+      },
+      {
+        "text": "74 models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Azure 74 models"
+      },
+      {
+        "text": "AWS Bedrock",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "AWS Bedrock 86 models"
+      },
+      {
+        "text": "86 models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "AWS Bedrock 86 models"
+      },
+      {
+        "text": "Google Vertex AI",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google Vertex AI 37 models"
+      },
+      {
+        "text": "37 models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google Vertex AI 37 models"
+      }
+    ],
+    "hidden": [],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "Switch workspace: Personal",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-1-trigger<div<div<nav<div",
+        "context": "P Personal"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Open billing drawer",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<span[role=none]<div<div<nav",
+        "context": "Billing"
+      },
+      {
+        "attr": "title",
+        "value": "Search console (Ctrl K)",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search console",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "What's new",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<div<div",
+        "context": "Pay for Go with WeChat Pay What’s new Pay for Go with WeChat Pay Subscribe to Go with WeChat Pay and it renews automatically each month. Read more Dismiss"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Popular providers",
+        "tag": "ASIDE",
+        "visible": true,
+        "path": "aside<div<div<main<div",
+        "context": "Providers Connect providers with your own keys. OpenCode's managed models are on Models. Connect Provider No providers connected Connect a provider to use its models with your own keys. Popular providers Anthropic 16 mod"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Notifications alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/providers",
+    "title": "提供商 | OpenCode 控制台",
+    "lang": "zh-CN",
+    "text": "P\n个人\n充值额度\nCtrl K\nK\n动态\nGo\n模型\n提供商\n控制\n设置\n使用微信支付开通 Go\n\n新功能\n\n使用微信支付开通 Go\n\n使用微信支付订阅 Go，每月自动续订。\n\n阅读更多\n忽略\n提供商\n\n使用您自己的密钥连接提供商。OpenCode 的托管模型在模型页面。\n\n连接提供商\n\n未连接任何提供商\n\n连接提供商以使用您自己的密钥来调用其模型。\n\n热门提供商\nAnthropic\n16 个模型\nOpenAI\n42 个模型\nGoogle\n26 个模型\nAzure\n74 个模型\nAWS Bedrock\n86 个模型\nGoogle Vertex AI\n37 个模型\n中",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "充值额度",
+        "en": "Add credits",
+        "zh": "充值额度",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "充值额度"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-4-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "提供商"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "控制"
+      },
+      {
+        "text": "设置",
+        "en": "Settings",
+        "zh": "设置",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "设置"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "新功能",
+        "en": "What’s new",
+        "zh": "新功能",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "新功能"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "P",
+        "path": "p#cl-7-title<div<div<div[role=group]<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "使用微信支付订阅 Go，每月自动续订。",
+        "en": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "zh": "使用微信支付订阅 Go，每月自动续订。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "使用微信支付订阅 Go，每月自动续订。"
+      },
+      {
+        "text": "阅读更多",
+        "en": "Read more",
+        "zh": "阅读更多",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "阅读更多"
+      },
+      {
+        "text": "忽略",
+        "en": "Dismiss",
+        "zh": "忽略",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "忽略"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "提供商"
+      },
+      {
+        "text": "使用您自己的密钥连接提供商。OpenCode 的托管模型在",
+        "en": "Connect providers with your own keys. OpenCode's managed models are on",
+        "zh": "使用您自己的密钥连接提供商。OpenCode 的托管模型在",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "使用您自己的密钥连接提供商。OpenCode 的托管模型在模型页面。"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "A",
+        "path": "a<p<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "页面。",
+        "en": ".",
+        "zh": "页面。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<section",
+        "context": "使用您自己的密钥连接提供商。OpenCode 的托管模型在模型页面。"
+      },
+      {
+        "text": "连接提供商",
+        "en": "Connect Provider",
+        "zh": "连接提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "连接提供商"
+      },
+      {
+        "text": "未连接任何提供商",
+        "en": "No providers connected",
+        "zh": "未连接任何提供商",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "未连接任何提供商"
+      },
+      {
+        "text": "连接提供商以使用您自己的密钥来调用其模型。",
+        "en": "Connect a provider to use its models with your own keys.",
+        "zh": "连接提供商以使用您自己的密钥来调用其模型。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "连接提供商以使用您自己的密钥来调用其模型。"
+      },
+      {
+        "text": "热门提供商",
+        "en": "Popular providers",
+        "zh": "热门提供商",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<section",
+        "context": "热门提供商"
+      },
+      {
+        "text": "Anthropic",
+        "en": "Anthropic",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Anthropic 16 个模型"
+      },
+      {
+        "text": "16 个模型",
+        "en": "16 models",
+        "zh": "16 个模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Anthropic 16 个模型"
+      },
+      {
+        "text": "OpenAI",
+        "en": "OpenAI",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "OpenAI 42 个模型"
+      },
+      {
+        "text": "42 个模型",
+        "en": "42 models",
+        "zh": "42 个模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "OpenAI 42 个模型"
+      },
+      {
+        "text": "Google",
+        "en": "Google",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google 26 个模型"
+      },
+      {
+        "text": "26 个模型",
+        "en": "26 models",
+        "zh": "26 个模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google 26 个模型"
+      },
+      {
+        "text": "Azure",
+        "en": "Azure",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Azure 74 个模型"
+      },
+      {
+        "text": "74 个模型",
+        "en": "74 models",
+        "zh": "74 个模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Azure 74 个模型"
+      },
+      {
+        "text": "AWS Bedrock",
+        "en": "AWS Bedrock",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "AWS Bedrock 86 个模型"
+      },
+      {
+        "text": "86 个模型",
+        "en": "86 models",
+        "zh": "86 个模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "AWS Bedrock 86 个模型"
+      },
+      {
+        "text": "Google Vertex AI",
+        "en": "Google Vertex AI",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google Vertex AI 37 个模型"
+      },
+      {
+        "text": "37 个模型",
+        "en": "37 models",
+        "zh": "37 个模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<a<div<section",
+        "context": "Google Vertex AI 37 个模型"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "搜索控制台（Ctrl K）",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "充值额度 Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "P 个人 充值额度 Ctrl K K 动态 Go 模型 提供商 控制 设置 使用微信支付开通 Go 新功能 使用微信支付开通 Go 使用微信支付订阅 Go，每月自动续订。 阅读更多 忽略 提供商 使用您自己的密钥连接提供商。OpenCode 的托管模型在模型页面。 连接提供商 未连接任何提供商 连接提供商以使用您自己的密钥来调用其模型。 热门提供商 Anthropic 16 个模型 OpenAI 42 个模型 Google 26 个模型"
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

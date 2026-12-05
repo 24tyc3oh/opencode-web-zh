@@ -1,0 +1,784 @@
+{
+  "summary": {
+    "name": "final8-logs",
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity/logs",
+    "title": "日志 | 动态",
+    "ready": true,
+    "lang": "zh-CN",
+    "inject": {
+      "attempted": true,
+      "ok": true,
+      "error": null
+    },
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "counts": {
+      "beforeText": 31,
+      "afterText": 28,
+      "beforeAttrs": 14,
+      "untranslated": 2,
+      "untranslatedAttrs": 2,
+      "hidden": 0
+    },
+    "untranslated": [
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "API",
+        "en": "API",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "API"
+      }
+    ],
+    "untranslatedAttrs": [
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      }
+    ],
+    "beforeTitle": "Logs | Activity"
+  },
+  "before": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity/logs",
+    "title": "Logs | Activity",
+    "lang": "en",
+    "text": "P\nPersonal\nBilling\nCtrl K\nK\nActivity\nGo\nModels\nProviders\nControls\nSettings\nPay for Go with WeChat Pay\n\nWhat’s new\n\nPay for Go with WeChat Pay\n\nSubscribe to Go with WeChat Pay and it renews automatically each month.\n\nRead more\nDismiss\nActivity\nLogs\nLogs\n\nEvery inference request in this workspace, newest first. Kept for 30 days.\n\nInference\nAPI\nView\nLast 7 days\n\nLoading requests...\n\nTime\tStatus\tModel\tUser\tDuration\tTokens\tCost\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t\n\t\t\n\t\n\t\t\t",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Personal",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P Personal"
+      },
+      {
+        "text": "Billing",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "Billing"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-4-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Go",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "Models",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Models"
+      },
+      {
+        "text": "Providers",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Providers"
+      },
+      {
+        "text": "Controls",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Controls"
+      },
+      {
+        "text": "Settings",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Settings"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "What’s new",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "What’s new"
+      },
+      {
+        "text": "Pay for Go with WeChat Pay",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p#cl-7-title<div<div<div[role=group]<div",
+        "context": "Pay for Go with WeChat Pay"
+      },
+      {
+        "text": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "Subscribe to Go with WeChat Pay and it renews automatically each month."
+      },
+      {
+        "text": "Read more",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Read more"
+      },
+      {
+        "text": "Dismiss",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "Dismiss"
+      },
+      {
+        "text": "Activity",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "A",
+        "path": "a<nav<div<div<div",
+        "context": "Activity"
+      },
+      {
+        "text": "Logs",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<nav<div<div<div",
+        "context": "Logs"
+      },
+      {
+        "text": "Logs",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "Logs"
+      },
+      {
+        "text": "Every inference request in this workspace, newest first. Kept for 30 days.",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Every inference request in this workspace, newest first. Kept for 30 days."
+      },
+      {
+        "text": "Inference",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "Inference"
+      },
+      {
+        "text": "API",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "API"
+      },
+      {
+        "text": "View",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "View"
+      },
+      {
+        "text": "Last 7 days",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-12-trigger<div<div<div<div",
+        "context": "Last 7 days"
+      },
+      {
+        "text": "Time",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "TH",
+        "path": "th<tr<thead<table<div",
+        "context": "Time"
+      },
+      {
+        "text": "Status",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "TH",
+        "path": "th<tr<thead<table<div",
+        "context": "Status"
+      },
+      {
+        "text": "Model",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "TH",
+        "path": "th<tr<thead<table<div",
+        "context": "Model"
+      },
+      {
+        "text": "User",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "TH",
+        "path": "th<tr<thead<table<div",
+        "context": "User"
+      },
+      {
+        "text": "Duration",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "TH",
+        "path": "th<tr<thead<table<div",
+        "context": "Duration"
+      },
+      {
+        "text": "Tokens",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "TH",
+        "path": "th<tr<thead<table<div",
+        "context": "Tokens"
+      },
+      {
+        "text": "Cost",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "TH",
+        "path": "th<tr<thead<table<div",
+        "context": "Cost"
+      }
+    ],
+    "hidden": [
+      {
+        "text": "Loading requests...",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "Loading requests..."
+      }
+    ],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "Switch workspace: Personal",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-1-trigger<div<div<nav<div",
+        "context": "P Personal"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Open billing drawer",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<span[role=none]<div<div<nav",
+        "context": "Billing"
+      },
+      {
+        "attr": "title",
+        "value": "Search console (Ctrl K)",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Search console",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "Billing Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "What's new",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<div<div",
+        "context": "Pay for Go with WeChat Pay What’s new Pay for Go with WeChat Pay Subscribe to Go with WeChat Pay and it renews automatically each month. Read more Dismiss"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Breadcrumb",
+        "tag": "NAV",
+        "visible": true,
+        "path": "nav<div<div<div<main",
+        "context": "Activity Logs Logs Every inference request in this workspace, newest first. Kept for 30 days. Inference API View Last 7 days Loading requests... Time Status Model User Duration Tokens Cost"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Request type",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div[role=group]<div<div<div<div",
+        "context": "Inference API View Last 7 days"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Time range",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-12-trigger<div<div<div<div",
+        "context": "Inference API View Last 7 days"
+      },
+      {
+        "attr": "title",
+        "value": "Refresh",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "Inference API View Last 7 days"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Refresh",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<div<div",
+        "context": "Inference API View Last 7 days"
+      },
+      {
+        "attr": "title",
+        "value": "Export",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-14-trigger<div<div<div<div",
+        "context": "Inference API View Last 7 days"
+      },
+      {
+        "attr": "aria-label",
+        "value": "Export",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-14-trigger<div<div<div<div",
+        "context": "Inference API View Last 7 days"
+      }
+    ],
+    "dictSize": 0,
+    "rulesSize": 0,
+    "hasToggle": false
+  },
+  "after": {
+    "url": "https://opencode.ai/console/org_EXAMPLE/activity/logs",
+    "title": "日志 | 动态",
+    "lang": "zh-CN",
+    "text": "P\n个人\n充值额度\nCtrl K\nK\n动态\nGo\n模型\n提供商\n控制\n设置\n使用微信支付开通 Go\n\n新功能\n\n使用微信支付开通 Go\n\n使用微信支付订阅 Go，每月自动续订。\n\n阅读更多\n忽略\n动态\n日志\n日志\n\n此工作区中的每个推理请求，最新在前。保留 30 天。\n\n推理\nAPI\n视图\n最近 7 天\n\n没有推理请求\n\n“最近 7 天”内没有记录。新请求需要几秒才会显示。\n\n回溯 30 天\n中",
+    "nodes": [
+      {
+        "text": "P",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<span<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "个人",
+        "en": "Personal",
+        "zh": "个人",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<button#dropdownmenu-cl-1-trigger<div<div",
+        "context": "P 个人"
+      },
+      {
+        "text": "充值额度",
+        "en": "Add credits",
+        "zh": "充值额度",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<span[role=none]<div<div",
+        "context": "充值额度"
+      },
+      {
+        "text": "k",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div<button#dropdownmenu-cl-4-trigger<div<div<div",
+        "context": "K"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "Go",
+        "en": "Go",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "Go"
+      },
+      {
+        "text": "模型",
+        "en": "Models",
+        "zh": "模型",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "模型"
+      },
+      {
+        "text": "提供商",
+        "en": "Providers",
+        "zh": "提供商",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "提供商"
+      },
+      {
+        "text": "控制",
+        "en": "Controls",
+        "zh": "控制",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "控制"
+      },
+      {
+        "text": "设置",
+        "en": "Settings",
+        "zh": "设置",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<a<div<div<div",
+        "context": "设置"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<div<div[role=group]<div<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "新功能",
+        "en": "What’s new",
+        "zh": "新功能",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "新功能"
+      },
+      {
+        "text": "使用微信支付开通 Go",
+        "en": "Pay for Go with WeChat Pay",
+        "zh": "使用微信支付开通 Go",
+        "translated": true,
+        "tag": "P",
+        "path": "p#cl-7-title<div<div<div[role=group]<div",
+        "context": "使用微信支付开通 Go"
+      },
+      {
+        "text": "使用微信支付订阅 Go，每月自动续订。",
+        "en": "Subscribe to Go with WeChat Pay and it renews automatically each month.",
+        "zh": "使用微信支付订阅 Go，每月自动续订。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div[role=group]<div",
+        "context": "使用微信支付订阅 Go，每月自动续订。"
+      },
+      {
+        "text": "阅读更多",
+        "en": "Read more",
+        "zh": "阅读更多",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "阅读更多"
+      },
+      {
+        "text": "忽略",
+        "en": "Dismiss",
+        "zh": "忽略",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div[role=group]<div",
+        "context": "忽略"
+      },
+      {
+        "text": "动态",
+        "en": "Activity",
+        "zh": "动态",
+        "translated": true,
+        "tag": "A",
+        "path": "a<nav<div<div<div",
+        "context": "动态"
+      },
+      {
+        "text": "日志",
+        "en": "Logs",
+        "zh": "日志",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<nav<div<div<div",
+        "context": "日志"
+      },
+      {
+        "text": "日志",
+        "en": "Logs",
+        "zh": "日志",
+        "translated": true,
+        "tag": "H2",
+        "path": "h2<div<div<div<div",
+        "context": "日志"
+      },
+      {
+        "text": "此工作区中的每个推理请求，最新在前。保留 30 天。",
+        "en": "Every inference request in this workspace, newest first. Kept for 30 days.",
+        "zh": "此工作区中的每个推理请求，最新在前。保留 30 天。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "此工作区中的每个推理请求，最新在前。保留 30 天。"
+      },
+      {
+        "text": "推理",
+        "en": "Inference",
+        "zh": "推理",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "推理"
+      },
+      {
+        "text": "API",
+        "en": "API",
+        "zh": null,
+        "translated": false,
+        "tag": "SPAN",
+        "path": "span<button<div[role=group]<div<div",
+        "context": "API"
+      },
+      {
+        "text": "视图",
+        "en": "View",
+        "zh": "视图",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button<div<div<div<div",
+        "context": "视图"
+      },
+      {
+        "text": "最近 7 天",
+        "en": "Last 7 days",
+        "zh": "最近 7 天",
+        "translated": true,
+        "tag": "BUTTON",
+        "path": "button#dropdownmenu-cl-12-trigger<div<div<div<div",
+        "context": "最近 7 天"
+      },
+      {
+        "text": "没有推理请求",
+        "en": "No inference requests",
+        "zh": "没有推理请求",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "没有推理请求"
+      },
+      {
+        "text": "“最近 7 天”内没有记录。新请求需要几秒才会显示。",
+        "en": "Nothing was recorded in the last 7 days. New requests take a few seconds to appear.",
+        "zh": "“最近 7 天”内没有记录。新请求需要几秒才会显示。",
+        "translated": true,
+        "tag": "P",
+        "path": "p<div<div<div<div",
+        "context": "“最近 7 天”内没有记录。新请求需要几秒才会显示。"
+      },
+      {
+        "text": "回溯 30 天",
+        "en": "Look back 30 days",
+        "zh": "回溯 30 天",
+        "translated": true,
+        "tag": "SPAN",
+        "path": "span<span<button<div<div",
+        "context": "回溯 30 天"
+      },
+      {
+        "text": "中",
+        "en": null,
+        "zh": null,
+        "translated": false,
+        "tag": "DIV",
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "中"
+      }
+    ],
+    "hidden": [],
+    "attrs": [
+      {
+        "attr": "title",
+        "value": "搜索控制台（Ctrl K）",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button<div<div<nav<div",
+        "context": "充值额度 Ctrl K K"
+      },
+      {
+        "attr": "title",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "aria-label",
+        "value": "kiznd@outlook.com",
+        "tag": "BUTTON",
+        "visible": true,
+        "path": "button#dropdownmenu-cl-4-trigger<div<div<div<nav",
+        "context": "K"
+      },
+      {
+        "attr": "title",
+        "value": "OpenCode 控制台汉化：点击切换为英文（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）",
+        "tag": "DIV",
+        "visible": true,
+        "path": "div#oc-zh-toggle<body<html",
+        "context": "P 个人 充值额度 Ctrl K K 动态 Go 模型 提供商 控制 设置 使用微信支付开通 Go 新功能 使用微信支付开通 Go 使用微信支付订阅 Go，每月自动续订。 阅读更多 忽略 动态 日志 日志 此工作区中的每个推理请求，最新在前。保留 30 天。 推理 API 视图 最近 7 天 没有推理请求 “最近 7 天”内没有记录。新请求需要几秒才会显示。 回溯 30 天 中"
+      },
+      {
+        "attr": "aria-label",
+        "value": "通知 alt+T",
+        "tag": "SECTION",
+        "visible": false,
+        "path": "section<div<body<html",
+        "context": ""
+      }
+    ],
+    "dictSize": 4670,
+    "rulesSize": 965,
+    "hasToggle": true
+  }
+}

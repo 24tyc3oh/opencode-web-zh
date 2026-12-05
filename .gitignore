@@ -1,0 +1,29 @@
+# 依赖与运行
+node_modules/
+package-lock.json
+
+# 工作区笔记（不公开）
+.ai/
+
+# 构建中间产物
+audit/build/
+.tmp/
+%SystemDrive%/
+
+# 历史快照与第三方材料（走 Release / 本地归档，不进 git）
+versions/
+canko2 github/
+mok-script/
+
+# 采集数据：只保留 CI 必需的最小集
+audit/data/captures/*
+!audit/data/captures/final8-*.json
+!audit/data/captures/status-page-*.html
+audit/data/catalog-*.json
+
+# 本机与编辑器
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store

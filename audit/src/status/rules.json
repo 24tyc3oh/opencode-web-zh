@@ -1,0 +1,10 @@
+[
+  [
+    "^(.+), status over the last 7 days$",
+    "$1，最近 7 天的状态"
+  ],
+  [
+    "^(Go|Pay-as-you-go|Free inference) models$",
+    "$1 模型"
+  ]
+]
