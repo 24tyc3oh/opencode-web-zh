@@ -1,7 +1,7 @@
 /**
  * OpenCode Console 中文界面（独立版）词库
  *
- * 该文件由 scripts/build-dict.js 生成：
+ * 该文件由 audit/scripts/build-dict.js 生成：
  *   - 保留 pooneyy 原版 v1.3.0 词库与规则（AGPL-3.0）
  *   - 合并 Console 自带的 zh-CN 官方词条（无占位符）
  *   - 从官方带占位符词条生成动态内容规则

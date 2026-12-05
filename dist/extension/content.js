@@ -1,5 +1,5 @@
 /*!
- * OpenCode Console 中文界面（独立版） v0.2.24
+ * OpenCode Console 中文界面（独立版） v0.2.23
  * 独立重写版，不是 pooneyy 原版的更新。
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
@@ -9,7 +9,7 @@
 /**
  * OpenCode Console 中文界面（独立版）词库
  *
- * 该文件由 scripts/build-dict.js 生成：
+ * 该文件由 audit/scripts/build-dict.js 生成：
  *   - 保留 pooneyy 原版 v1.3.0 词库与规则（AGPL-3.0）
  *   - 合并 Console 自带的 zh-CN 官方词条（无占位符）
  *   - 从官方带占位符词条生成动态内容规则
@@ -7082,7 +7082,7 @@ globalThis.OPENCODE_ZH_SCOPES = [
 
   // ── 翻译主链：trCore（只取文本）→ trCoreEx（带缓存与字母预判）→ trCoreUncached。
   // trCoreUncached 的顺序是刻意的：预翻译层（页面层，可认领）→ 单字母跳过 → 词库 →
-  // 分隔符递归 → 值守卫 → 规则。任何改动都要重跑 scripts/test-guards.js。
+  // 分隔符递归 → 值守卫 → 规则。任何改动都要重跑 audit/scripts/test-guards.js。
   function trCore(text) {
     var r = trCoreEx(text);
     return r ? r.text : null;

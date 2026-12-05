@@ -1,7 +1,7 @@
 # opencode-web-zh
 
 [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![version](https://img.shields.io/badge/version-0.2.24-informational.svg)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.2.23-informational.svg)](CHANGELOG.md)
 [![ci](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml/badge.svg)](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml)
 
 把 **opencode.ai 网页界面**（Console 控制台、Status 状态页、更新日志、官网营销页）自动翻译成简体中文的浏览器端汉化层。产物有两种形态，功能一致：
@@ -12,7 +12,18 @@
 
 不是 OpenCode 官方项目，也不是 pooneyy 原版脚本的更新版：本项目有独立的脚本名、`@namespace` 与存储键，可与原版共存；中文词库与语料源自 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh) v1.3.0（AGPL-3.0），翻译引擎为独立实现，详见 [NOTICE](NOTICE)。
 
-**当前版本 0.2.24** — 词条 5,244 条、规则 1,030 条；用户脚本 544,285 字节，SHA-256 `AEA298D423522D032E1281105B3B21D9689DADCBBBCF7486EF615B462A707D57`。
+**当前版本 0.2.23** — 词条 5,244 条、规则 1,030 条；用户脚本 544,297 字节，SHA-256 `f1c11f767ddabd3c0307c71690270668f61de9294499212f74fa772680dcea55`。
+
+## 目录
+
+- [安装](#安装)
+- [覆盖范围](#覆盖范围)
+- [功能](#功能)
+- [开发](#开发)
+- [文档](#文档)
+- [版本与发布](#版本与发布)
+- [贡献](#贡献)
+- [License](#license)
 
 ## 安装
 
@@ -71,10 +82,12 @@ npm run check        # 语法检查 + 元数据校验
 
 ```text
 src/        引擎（main.user.js）、词库（dict.extra.json + local.js）、增补规则（rules.extra.json）、页面清单 pages.json
-scripts/    构建与测试脚本（build.js / build-all.js / test-all.js / …）
+scripts/    构建与校验脚本（build.js / build-all.js / check-terms.js / …）
+test/       Node 测试入口与断言脚本（test-all.js / test-*.js）
 data/       CI 需要的固定数据集（词条统计、页面字符串、状态页快照）
 tools/      采集与扫描工具（真机页面导出、未译清单、残留扫描）
-dist/             构建产物（已提交，CI 校验与源码同步）
+docs/       开发文档（架构、术语、研究与版本规则）
+dist/       构建产物（已提交，CI 校验与源码同步）
 ```
 
 想加词条或规则：先读 [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md)，词条进 `src/dict.extra.json`，整句模板进 `src/rules.extra.json`，然后 `npm run build && npm test`；新增页面改 `src/pages.json`。提交前请确认 `dist/` 与源码一致（CI 会跑 `git diff --exit-code dist/`）。
@@ -83,7 +96,7 @@ dist/             构建产物（已提交，CI 校验与源码同步）
 
 | 文件 | 内容 |
 | --- | --- |
-| [CHANGELOG.md](CHANGELOG.md) | 逐版本变更记录（当前 0.2.24） |
+| [CHANGELOG.md](CHANGELOG.md) | 逐版本变更记录（当前 0.2.23） |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | 构建与运行时数据流、文件职责、新增页面层步骤 |
 | [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md) | 术语表、页面位置、易错点 |
 | [docs/RESEARCH.md](docs/RESEARCH.md) | 同类项目对照（github-chinese 等）与取舍 |
@@ -109,5 +122,3 @@ dist/             构建产物（已提交，CI 校验与源码同步）
 [AGPL-3.0](LICENSE)。本项目中文词库与语料源自 pooneyy/opencode-console-zh v1.3.0（AGPL-3.0），沿用同一许可证；分发或修改后提供网络服务时，请按 AGPL-3.0 开放对应源码。
 
 **免责声明**：本项目为第三方非官方汉化，与 OpenCode 官方无隶属关系，不包含 OpenCode 的源代码或素材；「OpenCode」等名称与商标归其权利人所有。使用本脚本造成的任何问题由使用者自行承担。
-
-
