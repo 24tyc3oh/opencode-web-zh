@@ -12,7 +12,8 @@
   - 脚本显示名（`@name`）改变，Tampermonkey 按其身份规则可能识别为不同脚本；0.2.23 尚未公开发布、无存量安装用户，故无升级影响。`@namespace` 仍为 `oc-zh-web-standalone`。
 - 仓库门面同步（承 0.2.23 的反馈整改）：README 去掉「（独立版）」并把覆盖范围改为规范两列表、安装节只保留安装步骤、免责声明移到文末 License、整体排版重排；仓库 About 描述去掉「（独立版）」；NOTICE 删除关于第三方 github-chinese 的一句。
 - 版本 0.2.23 → 0.2.24；词条 5,244、规则 1,030 不变。
-- 产物：用户脚本 544,064 字节（SHA-256 `eed06dbe5ea86139f750df0d6689ce0de44dd4408c0c0e7904b22dbb2f9dbd5d`）、`content.js` 540,716（`78fec9a2781dcc21ba90dd31c98845051fad0bfd91772cb6123dd1b3b432810f`）、`manifest.json` 2,075（`389fcdd3b9b6c0db625aa236de8c20a38f2b0c05bd248e71e8cb73eee17f9dcd`，version 0.2.24、matches 38）、`extension.zip` 165,333（`564cfff30007ffa97999fd496797c8719ce28a04303477d8b0abe8c3a10b8e53`）。
+- 产物：用户脚本 544,064 字节（SHA-256 `eed06dbe5ea86139f750df0d6689ce0de44dd4408c0c0e7904b22dbb2f9dbd5d`）、`content.js` 540,716（`78fec9a2781dcc21ba90dd31c98845051fad0bfd91772cb6123dd1b3b432810f`）、`manifest.json` 2,075（`389fcdd3b9b6c0db625aa236de8c20a38f2b0c05bd248e71e8cb73eee17f9dcd`，version 0.2.24、matches 38）、`extension.zip` 165,333（`3bf59711b00d55fa918512987038e7e58dda63451084d03a32551b3c774fd1d8`）、`extension.crx` 167,660（`d9e584ca12ed0660ed44788866c3b46f2f5396e0d657ac767e12a4e70ff4737f`，新签名密钥，扩展 ID 变更）。
+- `extension.zip` 打包时间戳不同会导致哈希变化，以本 Release 附件为准。
 - 测试 7 个脚本全绿：`[validate-rules] rules 1030 issues 0`、`[test-rules] cases=9`、`[test-rule-index] matches 988 failures []`、`[metadata] version=0.2.24 pages=console,changelog,status,site matches=38`、`[guards] cases=114`、`[terms] terms=231 violations=0`、`[status] cases=37`。
 
 ## 0.2.23（2026-12-06）
