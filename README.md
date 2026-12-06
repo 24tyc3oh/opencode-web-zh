@@ -3,7 +3,7 @@
 # opencode-web-zh
 
 [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![version](https://img.shields.io/badge/version-0.2.24-informational.svg)](docs/CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.2.25-informational.svg)](docs/CHANGELOG.md)
 [![ci](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml/badge.svg)](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml)
 
 把 **opencode.ai 网页界面**（Console 控制台、Status 状态页、更新日志、官网营销页）自动翻译成简体中文的浏览器端汉化脚本。
@@ -43,7 +43,7 @@
 1. 浏览器安装 [Tampermonkey](https://www.tampermonkey.net/)（Chrome / Edge / Firefox / Safari 均可）。
 2. 打开下面的 raw 链接，Tampermonkey 会弹出安装页，点「安装」：
 
-   <https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js>
+   <https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-console-zh.user.js>
 
 ### 方式二：Chromium MV3 扩展（Chrome / Edge）
 
@@ -79,7 +79,7 @@ dist/       构建产物（已提交，CI 校验与源码同步）
 
 ## 文档
 
-- [docs/CHANGELOG.md](docs/CHANGELOG.md) — 逐版本变更记录（当前 0.2.24）
+- [docs/CHANGELOG.md](docs/CHANGELOG.md) — 逐版本变更记录（当前 0.2.25）
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — 构建与运行时数据流、文件职责、新增页面层步骤
 - [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md) — 术语表、页面位置、易错点
 - [docs/VERSIONING.md](docs/VERSIONING.md) — 版本号规则与发布流程

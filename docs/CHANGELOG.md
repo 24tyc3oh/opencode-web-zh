@@ -2,9 +2,16 @@
 
 格式：版本（日期）— 变更摘要。历史版本的快照与真机回归记录在本地留存，不随仓库公开。
 
-> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.24`。规则见 [`docs/VERSIONING.md`](docs/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
+> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.25`。规则见 [`docs/VERSIONING.md`](docs/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
 
 > 版本号规则：`0.<major>.<minor>`，小改动加 `minor`，大改动才动 `major`。
+
+## 0.2.25（2026-12-06）
+
+- 更新地址切到 GitHub Release 稳定别名（为下一次正式发版做准备）：用户脚本头部 `@updateURL` / `@downloadURL` 由 `raw.githubusercontent.com/.../main/dist/...` 改为 `https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-console-zh.user.js`；README 安装方式一的链接同步改为该别名。
+- 版本 0.2.24 → 0.2.25；翻译行为不变（词条 5,244、规则 1,030 不变）。
+- 产物：用户脚本 544,064 字节（SHA-256 `108acd5fe80ae963ccfd7408e0348bce80ca0ed2cefe19a55d1df3ab232a040c`）、`content.js` 540,716（`d9640b5b4b46844b37b498da849e0bcfb43e2bd2f326a559c89da5841992dd42`）、`manifest.json` 2,075（`1628a21df74bec9a81e4b233acefccf620bb77042b36bb15a1b8cb9fe6fe298f`，version 0.2.25、matches 38）。
+- 测试 7 个脚本全绿。正式发版时仍需按 `docs/VERSIONING.md` 打 tag、上传同名 `.user.js` 资产，GreasyFork 同步才会生效。
 
 ## 0.2.24（2026-12-06）
 

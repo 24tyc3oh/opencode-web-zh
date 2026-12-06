@@ -1,5 +1,5 @@
 /*!
- * OpenCode Console 中文界面 v0.2.24
+ * OpenCode Console 中文界面 v0.2.25
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */

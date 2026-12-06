@@ -55,7 +55,7 @@ https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-co
 
 - `releases/latest/download` 会 302 指向「最新一次 Release」的同名资产，对已安装用户始终稳定。
 - 前提：每次发版都把 `dist/opencode-console-zh.user.js` 以同名资产上传到该 Release；`@version` 递增才会被识别为新版。
-- 用 Release 资产而非 `raw.githubusercontent.com/.../main/...`：往 main push 半成品不会误推给已安装用户。当前源码头仍为 raw main，下次发版切换到此别名。
+- 用 Release 资产而非 `raw.githubusercontent.com/.../main/...`：往 main push 半成品不会误推给已安装用户。源码头已切到此别名（0.2.25 起）。
 
 ### 3.2 GreasyFork 同步
 
