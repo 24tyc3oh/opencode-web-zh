@@ -6,7 +6,7 @@
 // @supportURL   https://github.com/24tyc3oh/opencode-web-zh/issues
 // @updateURL    https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-console-zh.user.js
 // @downloadURL  https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-console-zh.user.js
-// @version      0.2.27
+// @version      0.2.28
 // @description    将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示与报错信息，支持 SPA 动态渲染，可随时一键切换中英文。opencode.ai/changelog（含版本页）只翻译站壳与日期，正文保持英文。词库已内置，无远程依赖。
 // @description:en Translate the opencode.ai/console and opencode.ai/status UI into Simplified Chinese automatically, with SPA support and a one-key toggle. On opencode.ai/changelog (list and version pages) only the site chrome and dates are translated; the English body is kept. The dictionary is bundled; no remote dependency.
 // @author       op-zh-web contributors
@@ -59,7 +59,7 @@
 // ==/UserScript==
 
 /*!
- * OpenCode Web 汉化 v0.2.27
+ * OpenCode Web 汉化 v0.2.28
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */
@@ -6213,7 +6213,7 @@ var OPENCODE_ZH_RULES = [
   [/SSO authentication is required for org (.+)/, "组织 $1 需要 SSO 身份验证"],
   [/SSO connection not found: (.+)/, "未找到 SSO 连接：$1"],
   [/Switch workspace: (.+)/, "切换工作区：$1"],
-  [/Step (\d+)/, "第 $1 步"],
+  [/Step (\d+) of (\d+)/, "第 $1 步（共 $2 步）"],
   [/Switches to Go (.+)/, "切换到 Go，$1 生效"],
   [/The claim on (.+) expired before it was verified\. Add the domain again to restart verification\./, "$1 的验证请求在完成验证前已过期。请重新添加域名以重新开始验证。"],
   [/This will disable (.+) and all its models for your team/, "这将为你的团队禁用 $1 及其所有模型"],
@@ -9425,11 +9425,18 @@ globalThis.OPENCODE_ZH_SCOPES = [
     }
     var active = navActiveTab(scroll);
     if (!ind || !active) return;
-    var label = active.querySelector("span") || active;
     var aRect = active.getBoundingClientRect();
-    var lRect = label.getBoundingClientRect();
-    if (!(aRect.width > 0) || !(lRect.width > 0)) return;
-    var x = Math.round(((active.offsetLeft || 0) + (lRect.left - aRect.left)) * 1000) / 1000;
+    if (!(aRect.width > 0)) return;
+    // 指示条要贴合“文字”宽度，而不是标签盒宽度（盒子含左右内边距，约多 20px，
+    // 某些 DOM 结构里没有内层 span、或内层 span 是块级铺满，直接量盒子就会画成
+    // 横跨整个标签的横线——用户截图里的错位）。这里用 Range 量文本内容盒。
+    var label = active.querySelector("span");
+    var rng = document.createRange();
+    rng.selectNodeContents(label || active);
+    var lRect = rng.getBoundingClientRect();
+    if (!(lRect.width > 0)) return;
+    var sRect = scroll.getBoundingClientRect();
+    var x = Math.round(((lRect.left - sRect.left) + (scroll.scrollLeft || 0)) * 1000) / 1000;
     var w = Math.round(lRect.width * 1000) / 1000;
     // 站点自己会在我们之后重算一次，数值是小数（157.375 vs 157）。差在 1px 内就认为对，
     // 否则会不停改写、来回抖动。

@@ -6146,7 +6146,7 @@ var OPENCODE_ZH_RULES = [
   [/SSO authentication is required for org (.+)/, "组织 $1 需要 SSO 身份验证"],
   [/SSO connection not found: (.+)/, "未找到 SSO 连接：$1"],
   [/Switch workspace: (.+)/, "切换工作区：$1"],
-  [/Step (\d+)/, "第 $1 步"],
+  [/Step (\d+) of (\d+)/, "第 $1 步（共 $2 步）"],
   [/Switches to Go (.+)/, "切换到 Go，$1 生效"],
   [/The claim on (.+) expired before it was verified\. Add the domain again to restart verification\./, "$1 的验证请求在完成验证前已过期。请重新添加域名以重新开始验证。"],
   [/This will disable (.+) and all its models for your team/, "这将为你的团队禁用 $1 及其所有模型"],
