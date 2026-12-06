@@ -113,6 +113,6 @@ dist/       构建产物（已提交，CI 校验与源码同步）
 
 ## License
 
-[AGPL-3.0](LICENSE)。中文词库与规则基线取自 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh) v1.3.0（AGPL-3.0），翻译引擎为独立实现，详见 [NOTICE](NOTICE)；沿用同一许可证，分发或修改后提供网络服务时请按 AGPL-3.0 开放对应源码。
+本项目以 [AGPL-3.0](LICENSE) 发布。部分翻译参考自 [pooneyy/opencode-console-zh](https://github.com/pooneyy/opencode-console-zh)（AGPL-3.0）。
 
-本项目非 OpenCode 官方项目，与 OpenCode 官方无隶属关系，不包含其源代码或素材；「OpenCode」等名称与商标归其权利人所有。使用本脚本造成的任何问题由使用者自行承担。
+本项目非 OpenCode 官方项目，与官方无隶属关系；「OpenCode」等名称与商标归其权利人所有。
