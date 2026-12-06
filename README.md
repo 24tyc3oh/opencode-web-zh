@@ -6,21 +6,9 @@
 [![version](https://img.shields.io/badge/version-0.2.24-informational.svg)](CHANGELOG.md)
 [![ci](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml/badge.svg)](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml)
 
-把 **opencode.ai 网页界面**（Console 控制台、Status 状态页、更新日志、官网营销页）自动翻译成简体中文的浏览器端汉化层。
+把 **opencode.ai 网页界面**（Console 控制台、Status 状态页、更新日志、官网营销页）自动翻译成简体中文的浏览器端汉化脚本。
 
 </div>
-
-## 目录
-
-- [简介](#简介)
-- [安装](#安装)
-- [覆盖范围](#覆盖范围)
-- [功能](#功能)
-- [开发](#开发)
-- [文档](#文档)
-- [版本与发布](#版本与发布)
-- [贡献](#贡献)
-- [License](#license)
 
 ## 简介
 
