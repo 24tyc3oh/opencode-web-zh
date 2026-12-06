@@ -1,12 +1,12 @@
 /*!
- * OpenCode Console 中文界面 v0.2.25
+ * OpenCode Web 中文界面 v0.2.26
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */
 
 /* ==================== 内置词库 ==================== */
 /**
- * OpenCode Console 中文界面词库
+ * OpenCode Web 中文界面词库
  *
  * 该文件由 audit/scripts/build-dict.js 生成：
  *   - 保留 pooneyy 原版 v1.3.0 词库与规则（AGPL-3.0）

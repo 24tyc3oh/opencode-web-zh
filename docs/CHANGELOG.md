@@ -2,9 +2,16 @@
 
 格式：版本（日期）— 变更摘要。历史版本的快照与真机回归记录在本地留存，不随仓库公开。
 
-> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.25`。规则见 [`docs/VERSIONING.md`](docs/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
+> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.26`。规则见 [`docs/VERSIONING.md`](docs/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
 
 > 版本号规则：`0.<major>.<minor>`，小改动加 `minor`，大改动才动 `major`。
+
+## 0.2.26（2026-12-06）
+
+- 脚本显示名与仓库名对齐：用户脚本 `@name` 由「OpenCode Console 中文界面」改为「OpenCode Web 中文界面」，`@name:en` 改为「OpenCode Web Chinese UI」；扩展 `manifest` 的 `name`、产物横幅、`dist/README.md` 一并同步。翻译行为不变（词条 5,244、规则 1,030 不变），`@namespace` 仍为 `oc-zh-web-standalone`。
+- 版本 0.2.25 → 0.2.26。
+- 产物：用户脚本 544,048 字节（SHA-256 `eac09ac3bb1e5522666b1c6bd6fd561f115ecc517aae067e88310078ee4f3278`）、`content.js` 540,708（`15b1f18c3ee58a04b6b0fab84136050909a0c3c613814df33e7e460e30f0e46f`）、`manifest.json` 2,071（`6a3f102cb81d827dc85b487ca3a934f2ba748d53b634098f03179215246ae482`，version 0.2.26、matches 38）、`extension.zip` 165,340（`5fc3d488b3ba0811b3d71bc00a0f1378a325d4e16410577488611f61e146f47c`）、`extension.crx` 167,666（`e7438b6b4ddc2d296699b25bcd9e4cd6e06a88a2c9401d371a1b9626f9aedcf9`，沿用 0.2.25 的签名密钥，扩展 ID 不变）。
+- 测试 7 个脚本全绿。
 
 ## 0.2.25（2026-12-06）
 
