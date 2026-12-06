@@ -3,7 +3,7 @@
 # opencode-web-zh
 
 [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![version](https://img.shields.io/badge/version-0.2.24-informational.svg)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.2.24-informational.svg)](docs/CHANGELOG.md)
 [![ci](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml/badge.svg)](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml)
 
 把 **opencode.ai 网页界面**（Console 控制台、Status 状态页、更新日志、官网营销页）自动翻译成简体中文的浏览器端汉化脚本。
@@ -69,7 +69,7 @@ scripts/    构建与校验脚本（build.js / build-all.js / check-terms.js / �
 test/       Node 测试入口与断言脚本（test-all.js / test-*.js）
 data/       CI 需要的固定数据集（词条统计、页面字符串、状态页快照）
 tools/      采集与扫描工具（真机页面导出、未译清单、残留扫描）
-docs/       开发文档（架构、术语、版本规则）
+docs/       开发文档（架构、术语、版本规则、变更记录、贡献指南）
 dist/       构建产物（已提交，CI 校验与源码同步）
 ```
 
@@ -77,25 +77,16 @@ dist/       构建产物（已提交，CI 校验与源码同步）
 
 ## 文档
 
-- [CHANGELOG.md](CHANGELOG.md) — 逐版本变更记录（当前 0.2.24）
+- [docs/CHANGELOG.md](docs/CHANGELOG.md) — 逐版本变更记录（当前 0.2.24）
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — 构建与运行时数据流、文件职责、新增页面层步骤
 - [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md) — 术语表、页面位置、易错点
 - [docs/VERSIONING.md](docs/VERSIONING.md) — 版本号规则与发布流程
 - [docs/README.md](docs/README.md) — 源码、脚本、数据与工具索引
-- [CONTRIBUTING.md](CONTRIBUTING.md) — 贡献方式与词条/规则改法
-
-## 版本与发布
-
-版本号规则 `0.<major>.<minor>`，小改动加 minor（见 [docs/VERSIONING.md](docs/VERSIONING.md)）。每个版本：
-
-1. 改源码与词条 → `npm run build && npm test && npm run check`；
-2. 重建 `dist/` 并随源码一起提交；
-3. 打 tag 并发 Release，附 `dist/opencode-console-zh.user.js`、`dist/opencode-console-zh-extension.crx` 与 `dist/opencode-console-zh-extension.zip`；
-4. 用户脚本通过 `@updateURL` 自动收到新版本。
+- [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) — 贡献方式与词条/规则改法
 
 ## 贡献
 
-欢迎提 Issue 报告漏译/错译（附页面 URL、截图、浏览器与脚本版本）。词条与规则的改法见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+欢迎提 Issue 报告漏译/错译（附页面 URL、截图、浏览器与脚本版本）。词条与规则的改法见 [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md)。
 
 ## License
 

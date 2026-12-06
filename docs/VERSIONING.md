@@ -23,7 +23,7 @@
 1. `package.json` 的 `version`
 2. `src/main.user.js` 头部的 `@version`
 3. `dist/extension/manifest.json`（由 `npm run build` 生成，不手改）
-4. 文档：`README.md`、`CHANGELOG.md`、`docs/ARCHITECTURE.md`
+4. 文档：根目录 `README.md`、本目录 `CHANGELOG.md` 与 `ARCHITECTURE.md`
 
 `scripts/test-metadata.js` 会校验 1、2、3 三者一致；文档里的版本号靠人工核对（改完用 grep 搜旧号确认清零）。
 

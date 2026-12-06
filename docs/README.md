@@ -18,9 +18,11 @@
 
 | 文件 | 内容 |
 | --- | --- |
+| [CHANGELOG.md](CHANGELOG.md) | 逐版本变更记录 |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | 构建/运行时数据流、文件职责、新增页面层步骤 |
 | [LOCALIZATION-GUIDE.md](LOCALIZATION-GUIDE.md) | 术语表、页面位置、易错点 |
 | [VERSIONING.md](VERSIONING.md) | 版本号规则与发布流程 |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | 贡献方式与词条/规则改法 |
 
 ## 常用命令
 
