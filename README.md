@@ -45,6 +45,8 @@
 
    <https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-console-zh.user.js>
 
+   也可以直接从 GreasyFork 安装（GreasyFork 会随 GitHub 发版自动同步新版本）：<https://greasyfork.org/zh-CN/scripts/609335-opencode-web-中文界面>
+
 ### 方式二：Chromium MV3 扩展（Chrome / Edge）
 
 先到 [Releases](https://github.com/24tyc3oh/opencode-web-zh/releases) 下载扩展文件，下列两种格式**任选其一**（不是各下载一个）：
