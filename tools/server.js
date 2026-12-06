@@ -37,7 +37,7 @@ function safeName(name) {
 function readBundle() {
   const dict = fs.readFileSync(path.join(workspace, "src", "local.js"), "utf8");
   const main = fs.readFileSync(path.join(workspace, "src", "main.user.js"), "utf8");
-  return `/* OpenCode Console 中文界面 test bundle: local.js + main.user.js */\n${dict}\n${main}\n`;
+  return `/* OpenCode Web 中文界面 test bundle: local.js + main.user.js */\n${dict}\n${main}\n`;
 }
 
 const server = http.createServer((req, res) => {
