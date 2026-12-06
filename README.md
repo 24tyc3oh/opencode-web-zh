@@ -45,15 +45,13 @@
 
 ## 覆盖范围
 
-| 范围 | 处理方式 |
-| --- | --- |
-| `/console` 及 `/console/*`（登录、模型、提供商、控制、设置、组织页等） | 整页翻译 |
-| `/status`、`/status/*` | 整页翻译（独立页面层词条与规则） |
-| `/console/changelog` | 整页翻译（含发布说明正文） |
-| `/changelog`、`/changelog/*`（营销版更新日志与 206 个版本页） | 只译站壳：顶栏、侧栏、菜单、工具栏、返回/相邻链接、页脚、日期、分页；正文保持英文 |
-| 官网营销页（首页、`/brand`、`/desktop`、`/mini`、`/mobile`、`/press`、`/sdk`、`/terminal`、`/legal`、`/product*`、`/data*`） | 整页翻译 |
-| 站点自带官方中文的路径（`/zh`、`/zh/*` 等 11 组） | 不翻译，改为语言路由：中文模式跳到官方中文页，英文模式跳回英文页，保留 query 与 hash |
-| `/docs` 文档页 | 不处理 |
+- **`/console` 及 `/console/*`** — 整页翻译：登录、模型、提供商、控制、设置、组织页等。
+- **`/status`、`/status/*`** — 整页翻译（独立页面层词条与规则）。
+- **`/console/changelog`** — 整页翻译（含发布说明正文）。
+- **`/changelog`、`/changelog/*`** — 只译站壳：顶栏、侧栏、菜单、工具栏、返回/相邻链接、页脚、日期、分页；正文（营销版更新日志与 206 个版本页）保持英文。
+- **官网营销页**（首页、`/brand`、`/desktop`、`/mini`、`/mobile`、`/press`、`/sdk`、`/terminal`、`/legal`、`/product*`、`/data*`）— 整页翻译。
+- **站点自带官方中文的路径**（`/zh`、`/zh/*` 等 11 组）— 不翻译，改为语言路由：中文模式跳到官方中文页，英文模式跳回英文页，保留 query 与 hash。
+- **`/docs` 文档页** — 不处理。
 
 设计上的「不译」清单：品牌与产品名（OpenCode、Go、GitHub…）、模型名与型号 ID、邮箱/金额/编号/URL、版本号（`v2.4.1`）、快捷键提示。
 
@@ -93,14 +91,12 @@ dist/       构建产物（已提交，CI 校验与源码同步）
 
 ## 文档
 
-| 文件 | 内容 |
-| --- | --- |
-| [CHANGELOG.md](CHANGELOG.md) | 逐版本变更记录（当前 0.2.24） |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | 构建与运行时数据流、文件职责、新增页面层步骤 |
-| [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md) | 术语表、页面位置、易错点 |
-| [docs/VERSIONING.md](docs/VERSIONING.md) | 版本号规则与发布流程 |
-| [docs/README.md](docs/README.md) | 源码、脚本、数据与工具索引 |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | 贡献方式与词条/规则改法 |
+- [CHANGELOG.md](CHANGELOG.md) — 逐版本变更记录（当前 0.2.24）
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — 构建与运行时数据流、文件职责、新增页面层步骤
+- [docs/LOCALIZATION-GUIDE.md](docs/LOCALIZATION-GUIDE.md) — 术语表、页面位置、易错点
+- [docs/VERSIONING.md](docs/VERSIONING.md) — 版本号规则与发布流程
+- [docs/README.md](docs/README.md) — 源码、脚本、数据与工具索引
+- [CONTRIBUTING.md](CONTRIBUTING.md) — 贡献方式与词条/规则改法
 
 ## 版本与发布
 
