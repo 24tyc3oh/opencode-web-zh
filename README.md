@@ -10,26 +10,14 @@
 
 </div>
 
-## 简介
+## 功能
 
-产物有两种形态，功能一致：
-
-- **Tampermonkey 用户脚本**：`dist/opencode-console-zh.user.js`（单文件，词库内置，无远程依赖）
-- **Chromium MV3 扩展**：`dist/opencode-console-zh-extension.zip`，以及可直接安装的 `dist/opencode-console-zh-extension.crx`
-
-## 安装
-
-### 方式一：Tampermonkey
-
-1. 浏览器安装 [Tampermonkey](https://www.tampermonkey.net/)（Chrome / Edge / Firefox / Safari 均可）。
-2. 打开下面的 raw 链接，Tampermonkey 会弹出安装页，点「安装」：
-
-   <https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js>
-
-### 方式二：Chromium MV3 扩展
-
-1. 到 [Releases](https://github.com/24tyc3oh/opencode-web-zh/releases) 下载 `opencode-console-zh-extension.crx` 或 `opencode-console-zh-extension.zip`。
-2. `.crx`：打开 `chrome://extensions`（Edge 为 `edge://extensions`），开启「开发者模式」，把 `.crx` 拖进页面并按提示确认；`.zip`：解压后点「加载已解压的扩展程序」选择解压出的目录。
+- **SPA 支持**：MutationObserver 跟随 React 渲染，路由切换、懒加载、弹窗、下拉都能继续翻译；首屏在解析期即挂观察器，SSR 英文不会先闪一帧。
+- **一键中英切换**：页面右下角悬浮按钮，状态存 `localStorage`（与 Tampermonkey 存储双向同步），刷新后保持。
+- **词库内置**：单文件零依赖，不请求任何远程词库；整句模板 + 词条替换两层，译文不会「夹生」。
+- **三道守卫**：值守卫（纯数字/日期/价格/ID 不译）、夹生守卫（模板槽像散文就放弃整条规则）、残留英文守卫（整句仍含未译英文则回退原文）。
+- **页面作用域**：`src/pages.json` 声明哪些页面整页翻译、哪些只译站壳、哪些走语言路由；新增页面只改这一处。
+- **顶部标签指示条自愈**：站点按英文宽度写死的下划线，会在译文变窄或 SPA 换页后由脚本重算（含双 rAF 与 `transitionend` 复核）。
 
 ## 覆盖范围
 
@@ -43,14 +31,24 @@
 
 设计上的「不译」清单：品牌与产品名（OpenCode、Go、GitHub…）、模型名与型号 ID、邮箱/金额/编号/URL、版本号（`v2.4.1`）、快捷键提示。
 
-## 功能
+## 安装
 
-- **SPA 支持**：MutationObserver 跟随 React 渲染，路由切换、懒加载、弹窗、下拉都能继续翻译；首屏在解析期即挂观察器，SSR 英文不会先闪一帧。
-- **一键中英切换**：页面右下角悬浮按钮，状态存 `localStorage`（与 Tampermonkey 存储双向同步），刷新后保持。
-- **词库内置**：单文件零依赖，不请求任何远程词库；整句模板 + 词条替换两层，译文不会「夹生」。
-- **三道守卫**：值守卫（纯数字/日期/价格/ID 不译）、夹生守卫（模板槽像散文就放弃整条规则）、残留英文守卫（整句仍含未译英文则回退原文）。
-- **页面作用域**：`src/pages.json` 声明哪些页面整页翻译、哪些只译站壳、哪些走语言路由；新增页面只改这一处。
-- **顶部标签指示条自愈**：站点按英文宽度写死的下划线，会在译文变窄或 SPA 换页后由脚本重算（含双 rAF 与 `transitionend` 复核）。
+产物有两种形态，功能一致：
+
+- **Tampermonkey 用户脚本**：`dist/opencode-console-zh.user.js`（单文件，词库内置，无远程依赖）
+- **Chromium MV3 扩展**：`dist/opencode-console-zh-extension.zip`，以及可直接安装的 `dist/opencode-console-zh-extension.crx`
+
+### 方式一：Tampermonkey
+
+1. 浏览器安装 [Tampermonkey](https://www.tampermonkey.net/)（Chrome / Edge / Firefox / Safari 均可）。
+2. 打开下面的 raw 链接，Tampermonkey 会弹出安装页，点「安装」：
+
+   <https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js>
+
+### 方式二：Chromium MV3 扩展
+
+1. 到 [Releases](https://github.com/24tyc3oh/opencode-web-zh/releases) 下载 `opencode-console-zh-extension.crx` 或 `opencode-console-zh-extension.zip`。
+2. `.crx`：打开 `chrome://extensions`（Edge 为 `edge://extensions`），开启「开发者模式」，把 `.crx` 拖进页面并按提示确认；`.zip`：解压后点「加载已解压的扩展程序」选择解压出的目录。
 
 ## 开发
 
