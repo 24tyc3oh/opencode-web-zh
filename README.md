@@ -33,10 +33,10 @@
 
 ## 安装
 
-产物有两种形态，功能一致：
+本项目提供两种安装方式，任选一种即可，功能一致，都不需要联网下载词库：
 
-- **Tampermonkey 用户脚本**：`dist/opencode-console-zh.user.js`（单文件，词库内置，无远程依赖）
-- **Chromium MV3 扩展**：`dist/opencode-console-zh-extension.zip`，以及可直接安装的 `dist/opencode-console-zh-extension.crx`
+- **方式一：Tampermonkey 用户脚本** —— 单文件，Chrome / Edge / Firefox / Safari 均可，需先装 Tampermonkey。
+- **方式二：Chromium MV3 扩展** —— 适合 Chrome / Edge，无需 Tampermonkey。
 
 ### 方式一：Tampermonkey
 
@@ -45,10 +45,12 @@
 
    <https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js>
 
-### 方式二：Chromium MV3 扩展
+### 方式二：Chromium MV3 扩展（Chrome / Edge）
 
-1. 到 [Releases](https://github.com/24tyc3oh/opencode-web-zh/releases) 下载 `opencode-console-zh-extension.crx` 或 `opencode-console-zh-extension.zip`。
-2. `.crx`：打开 `chrome://extensions`（Edge 为 `edge://extensions`），开启「开发者模式」，把 `.crx` 拖进页面并按提示确认；`.zip`：解压后点「加载已解压的扩展程序」选择解压出的目录。
+先到 [Releases](https://github.com/24tyc3oh/opencode-web-zh/releases) 下载扩展文件，下列两种格式**任选其一**（不是各下载一个）：
+
+- **`.crx`（可直接安装）**：打开 `chrome://extensions`（Edge 为 `edge://extensions`），开启「开发者模式」，把 `opencode-console-zh-extension.crx` 拖进页面，按提示确认即可。
+- **`.zip`（加载已解压）**：把 `opencode-console-zh-extension.zip` 解压到任意目录，打开扩展页并开启「开发者模式」，点「加载已解压的扩展程序」，选择解压出的目录。
 
 ## 开发
 
