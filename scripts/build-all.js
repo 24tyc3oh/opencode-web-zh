@@ -72,11 +72,10 @@ const body = main.slice(headerEnd + "// ==/UserScript==".length).trim();
 
 const version = (header.match(/@version\s+([^\s]+)/) || [])[1] || "0.0.0";
 const description =
-  "独立重写版（非原版更新）：将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示、动态内容与弹窗，支持 SPA 动态渲染，可随时一键切换中英文。词库已内置，无远程依赖。";
+  "将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示、动态内容与弹窗，支持 SPA 动态渲染，可随时一键切换中英文。词库已内置，无远程依赖。";
 
 const banner = `/*!
- * OpenCode Console 中文界面（独立版） v${version}
- * 独立重写版，不是 pooneyy 原版的更新。
+ * OpenCode Console 中文界面 v${version}
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */
@@ -102,8 +101,8 @@ ${body}
 
 const manifest = {
   manifest_version: 3,
-  name: "OpenCode Console 中文界面（独立版）",
-  short_name: "OC 中文独立版",
+  name: "OpenCode Console 中文界面",
+  short_name: "OC 中文",
   version: version.replace(/[^0-9.]/g, "") || "2.1.0",
   description,
   content_scripts: [
@@ -124,13 +123,13 @@ fs.writeFileSync(path.join(distDir, "opencode-console-zh.user.js"), userscript, 
 fs.writeFileSync(path.join(extDir, "content.js"), contentScript, "utf8");
 fs.writeFileSync(path.join(extDir, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n", "utf8");
 
-const readme = `# OpenCode Console 中文界面（独立版） v${version}
+const readme = `# OpenCode Console 中文界面 v${version}
 
-本目录包含独立重写版的两种安装包，共用同一翻译引擎和词库（${stats.finalDict} 条词条、${stats.finalRules} 条动态规则）。本版不是 pooneyy 原版的更新，使用独立名称、命名空间、存储键和按钮 ID，可与原版同时安装。
+本目录包含两种安装包，共用同一翻译引擎和词库（${stats.finalDict} 条词条、${stats.finalRules} 条动态规则）。使用独立的命名空间、存储键和按钮 ID，可与原版同时安装。
 
 ## 与原版共存 / 对比测试
 
-- 油猴脚本在管理器中显示为“OpenCode Console 中文界面（独立版）”，不会覆盖或更新原版。
+- 油猴脚本在管理器中显示为“OpenCode Console 中文界面”，不会覆盖原版。
 - 存储键为 \`oc-zh-web-enabled\` 和 \`oc-zh-web-btn-hidden\`，与原版隔离。
 - 两个脚本同时启用会重复翻译同一页面；做 A/B 对比时请只启用其中一个。
 

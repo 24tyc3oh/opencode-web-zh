@@ -276,7 +276,7 @@ function main() {
   for (const k of Object.keys(dict).sort((a, b) => (a < b ? -1 : a > b ? 1 : 0))) sorted[k] = dict[k]; // 码点序：跨平台稳定，避免 localeCompare 在 Windows/Linux 排序不同导致 CI diff
 
   const header = `/**
- * OpenCode Console 中文界面（独立版）词库
+ * OpenCode Console 中文界面词库
  *
  * 该文件由 audit/scripts/build-dict.js 生成：
  *   - 保留 pooneyy 原版 v1.3.0 词库与规则（AGPL-3.0）

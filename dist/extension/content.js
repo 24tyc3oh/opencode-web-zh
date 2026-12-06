@@ -1,13 +1,12 @@
 /*!
- * OpenCode Console 中文界面（独立版） v0.2.23
- * 独立重写版，不是 pooneyy 原版的更新。
+ * OpenCode Console 中文界面 v0.2.24
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */
 
 /* ==================== 内置词库 ==================== */
 /**
- * OpenCode Console 中文界面（独立版）词库
+ * OpenCode Console 中文界面词库
  *
  * 该文件由 audit/scripts/build-dict.js 生成：
  *   - 保留 pooneyy 原版 v1.3.0 词库与规则（AGPL-3.0）
@@ -9630,7 +9629,7 @@ globalThis.OPENCODE_ZH_SCOPES = [
     btn.id = "oc-zh-web-toggle";
     btn.setAttribute("data-oc-zh-web-skip", "");
     btn.textContent = enabled ? "中" : "EN";
-    btn.title = "OpenCode 中文界面（独立版）：点击切换为" + targetLangLabel() + "（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）";
+    btn.title = "OpenCode 中文界面：点击切换为" + targetLangLabel() + "（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）";
     btn.style.cssText = [
       "position:fixed", "right:12px", "bottom:12px", "z-index:2147483647",
       "min-width:34px", "height:34px", "padding:0 8px",
@@ -9667,7 +9666,7 @@ globalThis.OPENCODE_ZH_SCOPES = [
   function updateBtnLabel() {
     if (!btn) return;
     btn.textContent = enabled ? "中" : "EN";
-    btn.title = "OpenCode 中文界面（独立版）：点击切换为" + targetLangLabel() + "（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）";
+    btn.title = "OpenCode 中文界面：点击切换为" + targetLangLabel() + "（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）";
   }
 
   function showBtn() {

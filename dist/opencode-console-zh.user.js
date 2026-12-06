@@ -1,14 +1,14 @@
 // ==UserScript==
-// @name         OpenCode Console 中文界面（独立版）
-// @name:en      OpenCode Console Chinese UI (Standalone)
+// @name         OpenCode Console 中文界面
+// @name:en      OpenCode Console Chinese UI
 // @namespace    oc-zh-web-standalone
 // @homepageURL  https://github.com/24tyc3oh/opencode-web-zh
 // @supportURL   https://github.com/24tyc3oh/opencode-web-zh/issues
 // @updateURL    https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js
 // @downloadURL  https://raw.githubusercontent.com/24tyc3oh/opencode-web-zh/main/dist/opencode-console-zh.user.js
-// @version      0.2.23
-// @description    独立重写版（非原版更新）：将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示与报错信息，支持 SPA 动态渲染，可随时一键切换中英文。opencode.ai/changelog（含版本页）只翻译站壳与日期，正文保持英文。词库已内置，无远程依赖。
-// @description:en Standalone rewrite, not an update of the original: translate the opencode.ai/console and opencode.ai/status UI into Simplified Chinese automatically, with SPA support and a one-key toggle. On opencode.ai/changelog (list and version pages) only the site chrome and dates are translated; the English body is kept. The dictionary is bundled; no remote dependency.
+// @version      0.2.24
+// @description    将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示与报错信息，支持 SPA 动态渲染，可随时一键切换中英文。opencode.ai/changelog（含版本页）只翻译站壳与日期，正文保持英文。词库已内置，无远程依赖。
+// @description:en Translate the opencode.ai/console and opencode.ai/status UI into Simplified Chinese automatically, with SPA support and a one-key toggle. On opencode.ai/changelog (list and version pages) only the site chrome and dates are translated; the English body is kept. The dictionary is bundled; no remote dependency.
 // @author       op-zh-web contributors
 // @copyright    2026, op-zh-web contributors; original dictionary © pooneyy (AGPL-3.0)
 // @match        https://opencode.ai/console
@@ -59,15 +59,14 @@
 // ==/UserScript==
 
 /*!
- * OpenCode Console 中文界面（独立版） v0.2.23
- * 独立重写版，不是 pooneyy 原版的更新。
+ * OpenCode Console 中文界面 v0.2.24
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */
 
 /* ==================== 内置词库 ==================== */
 /**
- * OpenCode Console 中文界面（独立版）词库
+ * OpenCode Console 中文界面词库
  *
  * 该文件由 audit/scripts/build-dict.js 生成：
  *   - 保留 pooneyy 原版 v1.3.0 词库与规则（AGPL-3.0）
@@ -9690,7 +9689,7 @@ globalThis.OPENCODE_ZH_SCOPES = [
     btn.id = "oc-zh-web-toggle";
     btn.setAttribute("data-oc-zh-web-skip", "");
     btn.textContent = enabled ? "中" : "EN";
-    btn.title = "OpenCode 中文界面（独立版）：点击切换为" + targetLangLabel() + "（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）";
+    btn.title = "OpenCode 中文界面：点击切换为" + targetLangLabel() + "（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）";
     btn.style.cssText = [
       "position:fixed", "right:12px", "bottom:12px", "z-index:2147483647",
       "min-width:34px", "height:34px", "padding:0 8px",
@@ -9727,7 +9726,7 @@ globalThis.OPENCODE_ZH_SCOPES = [
   function updateBtnLabel() {
     if (!btn) return;
     btn.textContent = enabled ? "中" : "EN";
-    btn.title = "OpenCode 中文界面（独立版）：点击切换为" + targetLangLabel() + "（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）";
+    btn.title = "OpenCode 中文界面：点击切换为" + targetLangLabel() + "（Alt+Shift+Z 切换，Alt+Shift+H 显示/隐藏按钮，双击隐藏）";
   }
 
   function showBtn() {

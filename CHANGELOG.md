@@ -2,9 +2,18 @@
 
 格式：版本（日期）— 变更摘要。历史版本的快照与真机回归记录在本地留存，不随仓库公开。
 
-> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.23`。规则见 [`docs/VERSIONING.md`](docs/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
+> **编号说明**：2026-11-22 之前的所有记录（含 `versions/` 里的历史快照与真机回归表）用的是旧编号 `2.6.0`，与 `0.2.6` 是同一份构建，只是小数点前移；当前版本 `0.2.24`。规则见 [`docs/VERSIONING.md`](docs/VERSIONING.md)。开源仓库不包含 `versions/` 快照目录，历史证据仅本地留存。
 
 > 版本号规则：`0.<major>.<minor>`，小改动加 `minor`，大改动才动 `major`。
+
+## 0.2.24（2026-12-06）
+
+- 命名去掉「独立版」：用户脚本 `@name`、扩展 `manifest` 的 `name` / `short_name`、悬浮按钮提示、产物横幅与 `dist/README.md` 均改为「OpenCode Console 中文界面」；说明性描述里「独立重写版（非原版更新）」的措辞一并去掉，改为直接的功能描述。
+  - 脚本显示名（`@name`）改变，Tampermonkey 按其身份规则可能识别为不同脚本；0.2.23 尚未公开发布、无存量安装用户，故无升级影响。`@namespace` 仍为 `oc-zh-web-standalone`。
+- 仓库门面同步（承 0.2.23 的反馈整改）：README 去掉「（独立版）」并把覆盖范围改为规范两列表、安装节只保留安装步骤、免责声明移到文末 License、整体排版重排；仓库 About 描述去掉「（独立版）」；NOTICE 删除关于第三方 github-chinese 的一句。
+- 版本 0.2.23 → 0.2.24；词条 5,244、规则 1,030 不变。
+- 产物：用户脚本 544,064 字节（SHA-256 `eed06dbe5ea86139f750df0d6689ce0de44dd4408c0c0e7904b22dbb2f9dbd5d`）、`content.js` 540,716（`78fec9a2781dcc21ba90dd31c98845051fad0bfd91772cb6123dd1b3b432810f`）、`manifest.json` 2,075（`389fcdd3b9b6c0db625aa236de8c20a38f2b0c05bd248e71e8cb73eee17f9dcd`，version 0.2.24、matches 38）、`extension.zip` 165,333（`564cfff30007ffa97999fd496797c8719ce28a04303477d8b0abe8c3a10b8e53`）。
+- 测试 7 个脚本全绿：`[validate-rules] rules 1030 issues 0`、`[test-rules] cases=9`、`[test-rule-index] matches 988 failures []`、`[metadata] version=0.2.24 pages=console,changelog,status,site matches=38`、`[guards] cases=114`、`[terms] terms=231 violations=0`、`[status] cases=37`。
 
 ## 0.2.23（2026-12-06）
 
