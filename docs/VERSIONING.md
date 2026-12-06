@@ -29,6 +29,8 @@
 
 ## 3. 发布流程
 
+前提：仓库为 Public。GreasyFork 同步和脚本更新都靠公开 URL 拉取，私有仓库会 404。
+
 ```
 改源码 + 改词条（package.json / @version 同步）
   → node scripts/test-all.js        # 全部测试脚本通过
@@ -36,8 +38,30 @@
   → npm run check
   → 真机回归（Tampermonkey 用户脚本或 MV3 扩展）
   → 提交 dist/ 与源码
-  → 打 tag，发 GitHub Release，附 user.js / extension.crx / extension.zip
+  → 打 tag，发 GitHub Release（非草稿），上传三个同名附件：
+       dist/opencode-console-zh.user.js
+       dist/extension.crx
+       dist/opencode-console-zh-extension.zip
   → 下载附件校验 SHA-256
 ```
+
+### 3.1 更新地址：用 Releases 稳定别名
+
+脚本头的 `@updateURL` / `@downloadURL` 统一写 Release 别名，而不是分支 raw：
+
+```
+https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-console-zh.user.js
+```
+
+- `releases/latest/download` 会 302 指向「最新一次 Release」的同名资产，对已安装用户始终稳定。
+- 前提：每次发版都把 `dist/opencode-console-zh.user.js` 以同名资产上传到该 Release；`@version` 递增才会被识别为新版。
+- 用 Release 资产而非 `raw.githubusercontent.com/.../main/...`：往 main push 半成品不会误推给已安装用户。当前源码头仍为 raw main，下次发版切换到此别名。
+
+### 3.2 GreasyFork 同步
+
+- GreasyFork 只收 `.user.js`；扩展（`.crx`/`.zip`）走 Chrome 应用商店 / Edge 加载项，不能传 GreasyFork。
+- 在 GreasyFork 脚本后台「同步」填上面的 `releases/latest/download` 别名，sync type 选 `webhook`（或 `automatic` 轮询）。
+- webhook：GreasyFork 给出 Webhook URL + Secret → GitHub 仓库 Settings → Webhooks 添加，Content type 选 `application/json`，事件选 push（可再加 releases）。之后 push/release 且 `@version` 递增，会自动拉取生成新版本。
+- GreasyFork 会把托管版脚本的 `@updateURL`/`@downloadURL` 改写为经它更新；GitHub 直装用户仍走脚本头里的 Release 别名。
 
 历史版本的快照与真机证据在本地维护，不随仓库公开。
