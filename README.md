@@ -3,7 +3,7 @@
 # opencode-web-zh
 
 [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![version](https://img.shields.io/badge/version-0.2.26-informational.svg)](docs/CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.2.27-informational.svg)](docs/CHANGELOG.md)
 [![ci](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml/badge.svg)](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml)
 
 把 **opencode.ai 网页界面**（Console 控制台、Status 状态页、更新日志、官网营销页）自动翻译成简体中文的浏览器端汉化脚本。

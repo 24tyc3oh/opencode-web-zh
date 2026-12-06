@@ -1,5 +1,5 @@
 /*
- * OpenCode Web 中文界面性能探针（页面内运行）
+ * OpenCode Web 汉化性能探针（页面内运行）
  *
  * 用法：
  *   window.__OC_PERF_OPTS = {
