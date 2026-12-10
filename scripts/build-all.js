@@ -72,7 +72,7 @@ const body = main.slice(headerEnd + "// ==/UserScript==".length).trim();
 
 const version = (header.match(/@version\s+([^\s]+)/) || [])[1] || "0.0.0";
 const description =
-  "官方现已原生支持简体中文（opencode.ai/zh），本项目为历史保留；仍可把 opencode.ai 的 Console、Status、Changelog 界面汉化，支持 SPA 动态渲染与一键中英切换，词库内置无远程依赖。";
+  "opencode.ai 官方现已原生支持简体中文（opencode.ai/zh）；本扩展仍可把 Console、Status、Changelog 界面汉化，支持 SPA 动态渲染与一键中英切换，词库内置无远程依赖。";
 
 const banner = `/*!
  * OpenCode Web 汉化 v${version}

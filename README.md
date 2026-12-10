@@ -3,7 +3,7 @@
 # opencode-web-zh
 
 [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![version](https://img.shields.io/badge/version-0.2.29-informational.svg)](docs/CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.2.30-informational.svg)](docs/CHANGELOG.md)
 [![ci](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml/badge.svg)](https://github.com/24tyc3oh/opencode-web-zh/actions/workflows/ci.yml)
 
 把 **opencode.ai 网页界面**（Console 控制台、Status 状态页、更新日志、官网营销页）自动翻译成简体中文的浏览器端汉化脚本。
@@ -11,9 +11,8 @@
 </div>
 
 > [!IMPORTANT]
-> **官方已原生支持简体中文，本项目作历史保留。**
+> **官方已原生支持简体中文。**
 > opencode.ai 现已自带简体中文界面——在站点语言菜单里选「简体中文」，或直接访问 <https://opencode.ai/zh>（另有繁體中文、한국어、日本語等十余种语言），**无需安装任何脚本**。
-> 本仓库的汉化脚本仅作为早期方案和备用补充保留（官方中文尚未覆盖的页面仍可用它翻译）。新用户建议优先使用官方中文。
 
 ## 功能
 
@@ -38,7 +37,7 @@
 
 ## 安装
 
-> 只想看中文界面的话**不必安装本脚本**：请优先使用官方中文 <https://opencode.ai/zh>。以下方式仅在你仍需本脚本补充时使用。
+> 只想看中文界面的话**不必安装本脚本**：请优先使用官方中文 <https://opencode.ai/zh>。
 
 本项目提供两种安装方式，任选一种即可，功能一致，都不需要联网下载词库：
 

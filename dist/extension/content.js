@@ -1,5 +1,5 @@
 /*!
- * OpenCode Web 汉化 v0.2.29
+ * OpenCode Web 汉化 v0.2.30
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */
@@ -9865,7 +9865,7 @@ globalThis.OPENCODE_ZH_SCOPES = [
       boot.noticeShown = true;
       try {
         if (typeof console !== "undefined" && console.info) {
-          console.info("[oc-zh-web] 提示：opencode.ai 官方现已原生支持简体中文（https://opencode.ai/zh），可在站点语言菜单切换；本脚本为历史保留，仅在官方中文未覆盖处作补充。");
+          console.info("[oc-zh-web] 提示：opencode.ai 官方现已原生支持简体中文（https://opencode.ai/zh），可在站点语言菜单切换，无需安装脚本。");
         }
       } catch (e) {
         // ignore
