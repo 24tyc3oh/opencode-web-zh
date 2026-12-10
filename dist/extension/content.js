@@ -1,5 +1,5 @@
 /*!
- * OpenCode Web 汉化 v0.2.28
+ * OpenCode Web 汉化 v0.2.29
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */
@@ -9860,6 +9860,17 @@ globalThis.OPENCODE_ZH_SCOPES = [
 
   function boot() {
     stopEarlyTitle();
+    // 官方已原生支持简体中文：给使用脚本的用户一句明确的提示（只打印一次）。
+    if (!boot.noticeShown) {
+      boot.noticeShown = true;
+      try {
+        if (typeof console !== "undefined" && console.info) {
+          console.info("[oc-zh-web] 提示：opencode.ai 官方现已原生支持简体中文（https://opencode.ai/zh），可在站点语言菜单切换；本脚本为历史保留，仅在官方中文未覆盖处作补充。");
+        }
+      } catch (e) {
+        // ignore
+      }
+    }
     originalLang = document.documentElement.getAttribute("lang");
     // 官方中文页（/zh、/zh/data/* …）：不翻译、不接管标题、不挂观察器与路由钩子，
     // 只放一个开关用于切回英文。否则站点自己的 SPA pushState 会触发 fullPass，

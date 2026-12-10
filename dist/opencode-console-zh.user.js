@@ -6,9 +6,9 @@
 // @supportURL   https://github.com/24tyc3oh/opencode-web-zh/issues
 // @updateURL    https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-console-zh.user.js
 // @downloadURL  https://github.com/24tyc3oh/opencode-web-zh/releases/latest/download/opencode-console-zh.user.js
-// @version      0.2.28
-// @description    将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示与报错信息，支持 SPA 动态渲染，可随时一键切换中英文。opencode.ai/changelog（含版本页）只翻译站壳与日期，正文保持英文。词库已内置，无远程依赖。
-// @description:en Translate the opencode.ai/console and opencode.ai/status UI into Simplified Chinese automatically, with SPA support and a one-key toggle. On opencode.ai/changelog (list and version pages) only the site chrome and dates are translated; the English body is kept. The dictionary is bundled; no remote dependency.
+// @version      0.2.29
+// @description    ⚠ 官方现已原生支持简体中文（opencode.ai/zh），本项目为历史保留，仅在官方中文未覆盖的页面作补充。仍可将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，支持 SPA 动态渲染与一键中英切换。changelog 只译站壳与日期。词库内置，无远程依赖。
+// @description:en ⚠ opencode.ai now ships a native Simplified Chinese UI (opencode.ai/zh); this project is kept for historical reference and only fills pages the official Chinese does not cover. It can still translate the opencode.ai console and status UI into Chinese, with SPA support and a one-key toggle. The dictionary is bundled; no remote dependency.
 // @author       op-zh-web contributors
 // @copyright    2026, op-zh-web contributors; original dictionary © pooneyy (AGPL-3.0)
 // @match        https://opencode.ai/console
@@ -59,7 +59,7 @@
 // ==/UserScript==
 
 /*!
- * OpenCode Web 汉化 v0.2.28
+ * OpenCode Web 汉化 v0.2.29
  * 词库与翻译引擎已打包在本文件中，不依赖任何远程脚本。
  * 词库来源：pooneyy 原版词库（AGPL-3.0）与 Console 官方 zh-CN 词条。
  */
@@ -9920,6 +9920,17 @@ globalThis.OPENCODE_ZH_SCOPES = [
 
   function boot() {
     stopEarlyTitle();
+    // 官方已原生支持简体中文：给使用脚本的用户一句明确的提示（只打印一次）。
+    if (!boot.noticeShown) {
+      boot.noticeShown = true;
+      try {
+        if (typeof console !== "undefined" && console.info) {
+          console.info("[oc-zh-web] 提示：opencode.ai 官方现已原生支持简体中文（https://opencode.ai/zh），可在站点语言菜单切换；本脚本为历史保留，仅在官方中文未覆盖处作补充。");
+        }
+      } catch (e) {
+        // ignore
+      }
+    }
     originalLang = document.documentElement.getAttribute("lang");
     // 官方中文页（/zh、/zh/data/* …）：不翻译、不接管标题、不挂观察器与路由钩子，
     // 只放一个开关用于切回英文。否则站点自己的 SPA pushState 会触发 fullPass，

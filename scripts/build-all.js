@@ -72,7 +72,7 @@ const body = main.slice(headerEnd + "// ==/UserScript==".length).trim();
 
 const version = (header.match(/@version\s+([^\s]+)/) || [])[1] || "0.0.0";
 const description =
-  "将 opencode.ai/console 与 opencode.ai/status 界面自动翻译为简体中文，覆盖导航、按钮、表单、提示、动态内容与弹窗，支持 SPA 动态渲染，可随时一键切换中英文。词库已内置，无远程依赖。";
+  "官方现已原生支持简体中文（opencode.ai/zh），本项目为历史保留；仍可把 opencode.ai 的 Console、Status、Changelog 界面汉化，支持 SPA 动态渲染与一键中英切换，词库内置无远程依赖。";
 
 const banner = `/*!
  * OpenCode Web 汉化 v${version}
